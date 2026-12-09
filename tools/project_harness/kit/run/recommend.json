@@ -1,0 +1,165 @@
+﻿{
+ "model": {
+  "file": "D:\\Strata\\models\\Qwen3.6-35B-A3B-UD-IQ3_S.gguf",
+  "quant": "iq2_s+iq4_xs,q6_K",
+  "arch": "qwen35moe",
+  "block_count": 41,
+  "expert_count": 256,
+  "expert_gib": 12.29,
+  "dense_gib": 1.99,
+  "gdn_mib_total": 62.8,
+  "kv_bytes_per_token": {
+   "f32": 45056.0,
+   "f16": 22528.0,
+   "bf16": 22528.0,
+   "q8_0": 11968.0,
+   "q8_1": 12672.0,
+   "q5_1": 8448.0,
+   "q5_0": 7744.0,
+   "q4_1": 7040.0,
+   "q4_0": 6336.0,
+   "iq4_nl": 6336.0
+  }
+ },
+ "vram_mib": 8192.0,
+ "window": 229376,
+ "engine": "strata",
+ "basis": "formula",
+ "rule": {
+  "window": 229376,
+  "att_mb": 256,
+  "reserve_mib": 512,
+  "super_chunk": 8,
+  "mtp": 0,
+  "src": "harness/config/strata-coder-224k.json"
+ },
+ "fit": {
+  "window": 229376,
+  "kv_mib": 1386.0,
+  "att_mib": 256.0,
+  "reserve_mib": 512.0,
+  "gdn_mib": 62.8,
+  "weights_mib": 2035.0,
+  "remainder_mib": 0.0,
+  "total_mib": 4251.8,
+  "parts": {
+   "kv_per_token_bytes": 6336.0,
+   "dense_mib": 2035.0,
+   "experts_on_gpu_mib": 0.0,
+   "expert_layers_on_gpu": 0,
+   "expert_layers_in_ram": 41,
+   "n_layer": 41,
+   "weights_note": "плотная часть: эксперты маршрута q36 стримятся из RAM",
+   "src": "harness/config/strata-coder-224k.json",
+   "engine": "strata"
+  }
+ },
+ "asked": false,
+ "fits": true,
+ "fits_optimistic": true,
+ "launch": {
+  "exe": "C:\\Projects\\Strata-3060Ti\\harness\\kit\\bin\\strata-q36.exe",
+  "args": [
+   "C:\\Projects\\Strata-3060Ti\\harness\\kit\\bin\\strata-q36.exe",
+   "--native",
+   "D:\\Strata\\models\\Qwen3.6-35B-A3B-UD-IQ3_S.gguf",
+   "--max-context",
+   "229376",
+   "--chunk",
+   "128",
+   "--batch",
+   "1",
+   "--no-graph",
+   "--prefill",
+   "2048",
+   "--mtp",
+   "0",
+   "--draft-vocab",
+   "8192",
+   "--kv-type",
+   "q4_0",
+   "--vram-reserve-mib",
+   "512",
+   "--att-mb",
+   "256"
+  ],
+  "env": {
+   "STRATA_Q36_FA_LAYER": "all",
+   "STRATA_Q36_SUPER_CHUNK": "8"
+  },
+  "port": 8082
+ },
+ "remainder_mib": {
+  "min_mib": 536,
+  "median_mib": 1306,
+  "max_mib": 1518,
+  "src": "docs/measurements/vram-audit-ncmoe-2026-11-09.md:14-20,27-33,41-44,63-66,70-74 (14 точек, остаток = VRAM max - (плотная часть + эксперты слоёв >= ncmoe + KV по фактическим токенам + GDN))"
+ },
+ "alternatives": [
+  {
+   "engine": "strata",
+   "window": 229376,
+   "basis": "formula",
+   "measured": false
+  },
+  {
+   "engine": "llama",
+   "window": 163840,
+   "basis": "measured",
+   "measured": true
+  }
+ ],
+ "measured": false,
+ "model_link": {
+  "gguf": "Qwen3.6-35B-A3B-UD-IQ3_S.gguf",
+  "hf_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF/resolve/main/Qwen3.6-35B-A3B-UD-IQ3_S.gguf",
+  "note": "IQ3_S: самая лёгкая линия (эксперты 12,29 ГиБ), 41 слой, из них 39 IQ2_S"
+ },
+ "ladder": [
+  65536,
+  81920,
+  98304,
+  131072,
+  163840,
+  229376
+ ],
+ "warnings": [
+  "доказательства сборки нет (elf-proof.json не найден около C:\\Projects\\Strata-3060Ti\\harness\\kit): берётся константа KIT_ARCHS=86, 89, 120",
+  "strata: разложения видеопамяти по окнам для маршрута q36 (эксперты стримятся из RAM) мы не мерили - предсказано по слагаемым KV+attention+reserve+GDN+плотная часть, а не по факту VRAM max; окно 256k ограничено временем (88 мин при 45 pp), а не памятью",
+  "llama: предложено 163840 токенов - следующая ступень не влезает в 8192 МиБ по слагаемым {'window': 163840, 'kv_mib': 990.0, 'att_mib': 0.0, 'reserve_mib': 0.0, 'gdn_mib': 62.8, 'weights_mib': 4725.0, 'remainder_mib': 1518.0, 'total_mib': 7295.8, 'parts': {'kv_per_token_bytes': 6336.0, 'dense_mib': 2035.0, 'experts_on_gpu_mib': 2690.0, 'expert_layers_on_gpu': 8, 'expert_layers_in_ram': 33, 'n_layer': 41, 'remainder_src': 'docs/measurements/vram-audit-ncmoe-2026-11-09.md:14-20,27-33,41-44,63-66,70-74 (14 точек, остаток = VRAM max - (плотная часть + эксперты слоёв >= ncmoe + KV по фактическим токенам + GDN))', 'src': 'harness/scripts/run_llama_heretic-q4km_160k.bat', 'engine': 'llama'}}",
+  "окно 229376 для этой модели не мерилось: это расчёт по формуле, направление проверено на нашей базе, точность - ступень лесенки"
+ ],
+ "classification": {
+  "class": "equal",
+  "label": "не ниже нашей базы",
+  "axes": {
+   "vram_mib": {
+    "ours": 8192,
+    "yours": 8192,
+    "relation": "equal"
+   },
+   "compute_capability": {
+    "ours": "86",
+    "yours": "86",
+    "relation": "equal"
+   },
+   "ram_gib": {
+    "ours": 31.87,
+    "yours": 31.87,
+    "relation": "equal"
+   },
+   "cpu_physical": {
+    "ours": 4,
+    "yours": 4,
+    "relation": "equal",
+    "measured": "physical"
+   },
+   "disk_media": {
+    "ours": "SSD",
+    "yours": "SSD",
+    "relation": "equal"
+   }
+  },
+  "limits": []
+ }
+}

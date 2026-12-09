@@ -1,0 +1,5707 @@
+{
+  "a branch": {
+    "t": "ramus",
+    "p": "n",
+    "source": "lm"
+  },
+  "a commit": {
+    "t": "committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "a file": {
+    "t": "fasciculus",
+    "p": "n",
+    "source": "lm"
+  },
+  "a fork": {
+    "t": "furca",
+    "p": "n",
+    "source": "lm"
+  },
+  "a git": {
+    "t": "gitus",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "a language": {
+    "t": "lingua",
+    "p": "n",
+    "source": "lm"
+  },
+  "a local": {
+    "t": "localis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "a merge": {
+    "t": "mergus",
+    "p": "n",
+    "source": "lm"
+  },
+  "a new": {
+    "t": "novus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "a newer": {
+    "t": "novior",
+    "p": "adj",
+    "source": "lm"
+  },
+  "a newer build": {
+    "t": "nova editio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a pull": {
+    "t": "trahere",
+    "p": "v",
+    "source": "lm"
+  },
+  "a repository": {
+    "t": "repositorium",
+    "p": "n",
+    "source": "lm"
+  },
+  "a translation": {
+    "t": "translatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "a valid": {
+    "t": "validus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "ability": {
+    "t": "potentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "ability to": {
+    "t": "facultas",
+    "p": "n",
+    "source": "lm"
+  },
+  "able": {
+    "t": "capax",
+    "p": "adj",
+    "source": "lm"
+  },
+  "able to": {
+    "t": "posse",
+    "p": "v",
+    "source": "lm"
+  },
+  "abort": {
+    "t": "desistere",
+    "p": "v",
+    "source": "lm"
+  },
+  "about": {
+    "t": "circa",
+    "p": "prep",
+    "source": "lm"
+  },
+  "access": {
+    "t": "aditus",
+    "p": "n",
+    "source": "lm"
+  },
+  "access to": {
+    "t": "aditus ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "access your": {
+    "t": "aditus ad tuum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "account": {
+    "t": "sessio",
+    "source": "curated"
+  },
+  "account to": {
+    "t": "aditus ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "accounts": {
+    "t": "numeri",
+    "p": "n",
+    "source": "lm"
+  },
+  "active": {
+    "t": "activus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "active resizable": {
+    "t": "activus et resizabilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "add": {
+    "t": "addere",
+    "p": "v",
+    "source": "lm"
+  },
+  "add a": {
+    "t": "addere",
+    "p": "v",
+    "source": "lm"
+  },
+  "add an": {
+    "t": "addere",
+    "p": "v",
+    "source": "lm"
+  },
+  "add local": {
+    "t": "addere localem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "add repository": {
+    "t": "addere repositorium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "add to": {
+    "t": "addere ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "added": {
+    "t": "additus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "added as": {
+    "t": "additus ut",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "added to": {
+    "t": "additus ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "adding": {
+    "t": "additio",
+    "p": "n",
+    "source": "lm"
+  },
+  "adding untrusted": {
+    "t": "additio non credita",
+    "p": "n",
+    "source": "lm"
+  },
+  "address": {
+    "t": "adversus",
+    "p": "n",
+    "source": "lm"
+  },
+  "administrator": {
+    "t": "praefectus",
+    "p": "n",
+    "source": "lm"
+  },
+  "advanced": {
+    "t": "profundus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "after": {
+    "t": "post",
+    "p": "prep",
+    "source": "lm"
+  },
+  "after s": {
+    "t": "post s",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "agree": {
+    "t": "consentire",
+    "p": "v",
+    "source": "lm"
+  },
+  "agreement": {
+    "t": "conventio",
+    "p": "n",
+    "source": "lm"
+  },
+  "agreement between": {
+    "t": "conventio inter",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "agreements": {
+    "t": "conventiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "ahead": {
+    "t": "ante",
+    "p": "adv",
+    "source": "lm"
+  },
+  "ahead of": {
+    "t": "ante",
+    "p": "adv",
+    "source": "lm"
+  },
+  "ai": {
+    "t": "intelligentia artificialis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "ai credits": {
+    "t": "credita AI",
+    "p": "n",
+    "source": "lm"
+  },
+  "alias": {
+    "t": "pseudonymum",
+    "p": "n",
+    "source": "lm"
+  },
+  "all changes": {
+    "t": "omnes mutationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "all checks": {
+    "t": "omnes inspectiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "all commits": {
+    "t": "omnes committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "allow": {
+    "t": "permittere",
+    "p": "v",
+    "source": "lm"
+  },
+  "allowed": {
+    "t": "permissus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "allows": {
+    "t": "permittit",
+    "p": "v",
+    "source": "lm"
+  },
+  "allows you": {
+    "t": "permittit tibi",
+    "p": "v",
+    "source": "lm"
+  },
+  "already exists": {
+    "t": "iam existit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "already up": {
+    "t": "iam adactum",
+    "p": "adj",
+    "source": "lm"
+  },
+  "always available": {
+    "t": "semper accessibile",
+    "p": "adj",
+    "source": "lm"
+  },
+  "always available in": {
+    "t": "semper accessibile in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "always use": {
+    "t": "semper utere",
+    "p": "v",
+    "source": "lm"
+  },
+  "always use copilot": {
+    "t": "semper utere Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "amend": {
+    "t": "emendare",
+    "p": "v",
+    "source": "lm"
+  },
+  "an account": {
+    "t": "una computatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "an editor": {
+    "t": "unus redactor",
+    "p": "n",
+    "source": "lm"
+  },
+  "an exception": {
+    "t": "una exceptio",
+    "p": "n",
+    "source": "lm"
+  },
+  "an existing": {
+    "t": "unus iam existens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "ancestry": {
+    "t": "origo",
+    "p": "n",
+    "source": "lm"
+  },
+  "ancestry path": {
+    "t": "iter genealogicum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and collaborate": {
+    "t": "et collabora",
+    "p": "v",
+    "source": "lm"
+  },
+  "and commit": {
+    "t": "et committas",
+    "p": "v",
+    "source": "lm"
+  },
+  "and conditions": {
+    "t": "et conditiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "and contact": {
+    "t": "et contacta",
+    "p": "v",
+    "source": "lm"
+  },
+  "and continue": {
+    "t": "et continua",
+    "p": "v",
+    "source": "lm"
+  },
+  "and github": {
+    "t": "et GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and merge": {
+    "t": "et mergere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and open": {
+    "t": "et aperire",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and restart": {
+    "t": "et rursus incipere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and select": {
+    "t": "et eligere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and try": {
+    "t": "et iterare",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "another": {
+    "t": "alius",
+    "p": "adj",
+    "source": "lm"
+  },
+  "another user": {
+    "t": "alius usus",
+    "p": "n",
+    "source": "lm"
+  },
+  "anthropic": {
+    "t": "Anthropic",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "anyway": {
+    "t": "tamen",
+    "p": "adv",
+    "source": "lm"
+  },
+  "api": {
+    "t": "interfacium",
+    "p": "n",
+    "source": "lm"
+  },
+  "api key": {
+    "t": "clavis API",
+    "p": "n",
+    "source": "lm"
+  },
+  "app": {
+    "t": "applicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "appear": {
+    "t": "appareo",
+    "p": "v",
+    "source": "lm"
+  },
+  "appear to": {
+    "t": "videtur esse",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "appears to": {
+    "t": "videtur esse",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "applicable": {
+    "t": "applicabilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "application": {
+    "t": "applicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "application terms": {
+    "t": "termini applicationis",
+    "p": "n",
+    "source": "lm"
+  },
+  "applications": {
+    "t": "applicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "applications folder": {
+    "t": "fasciculus applicationum",
+    "p": "n",
+    "source": "lm"
+  },
+  "applied": {
+    "t": "applicatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "apply": {
+    "t": "applico",
+    "p": "v",
+    "source": "lm"
+  },
+  "applying": {
+    "t": "applicans",
+    "p": "adj",
+    "source": "lm"
+  },
+  "are using": {
+    "t": "uti",
+    "p": "v",
+    "source": "lm"
+  },
+  "are you sure": {
+    "t": "certus esne",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "arguments": {
+    "t": "argumenta",
+    "p": "n",
+    "source": "lm"
+  },
+  "associated": {
+    "t": "associatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "at work": {
+    "t": "in officio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "atom": {
+    "t": "Atom",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "attempt": {
+    "t": "conatus",
+    "p": "n",
+    "source": "lm"
+  },
+  "attribution": {
+    "t": "attributio",
+    "p": "n",
+    "source": "lm"
+  },
+  "authentication": {
+    "t": "authenticatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "author": {
+    "t": "auctor",
+    "p": "n",
+    "source": "lm"
+  },
+  "automatically execute": {
+    "t": "automate exsequi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "available": {
+    "t": "disponibilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "available for": {
+    "t": "disponibile pro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "available in": {
+    "t": "disponibile in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "avatar": {
+    "t": "avatar",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "azure": {
+    "t": "Azure",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "back": {
+    "t": "retro",
+    "p": "adv",
+    "source": "lm"
+  },
+  "back to": {
+    "t": "reverti ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "base": {
+    "t": "basis",
+    "p": "n",
+    "source": "lm"
+  },
+  "base url": {
+    "t": "URL fundamentalis",
+    "p": "n",
+    "source": "lm"
+  },
+  "based": {
+    "t": "fundatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "based on": {
+    "t": "fundatum super",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "be able": {
+    "t": "posse",
+    "p": "v",
+    "source": "lm"
+  },
+  "be added": {
+    "t": "addi",
+    "p": "v",
+    "source": "lm"
+  },
+  "be based": {
+    "t": "fundari super",
+    "p": "v",
+    "source": "lm"
+  },
+  "be committed": {
+    "t": "committi",
+    "p": "v",
+    "source": "lm"
+  },
+  "be created": {
+    "t": "creandum",
+    "p": "v",
+    "source": "lm"
+  },
+  "be displayed": {
+    "t": "exhibendum",
+    "p": "v",
+    "source": "lm"
+  },
+  "be installed": {
+    "t": "installandum",
+    "p": "v",
+    "source": "lm"
+  },
+  "be owned": {
+    "t": "possideri",
+    "p": "v",
+    "source": "lm"
+  },
+  "be removed": {
+    "t": "removendum",
+    "p": "v",
+    "source": "lm"
+  },
+  "be unrecoverable": {
+    "t": "irreparabilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "bearer": {
+    "t": "token",
+    "p": "n",
+    "source": "lm"
+  },
+  "bearer token": {
+    "t": "tokenum beareri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "because": {
+    "t": "quia",
+    "p": "adv",
+    "source": "lm"
+  },
+  "been replaced": {
+    "t": "substitutus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "been reported": {
+    "t": "reportatum",
+    "p": "adj",
+    "source": "lm"
+  },
+  "behalf": {
+    "t": "nomine",
+    "p": "adv",
+    "source": "lm"
+  },
+  "behalf of": {
+    "t": "nomine",
+    "p": "adv",
+    "source": "lm"
+  },
+  "behind": {
+    "t": "posterus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "between": {
+    "t": "inter",
+    "p": "prep",
+    "source": "lm"
+  },
+  "between you": {
+    "t": "inter vos",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "billing": {
+    "t": "taxatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "branch": {
+    "t": "ramus",
+    "source": "curated"
+  },
+  "branch and": {
+    "t": "ramus et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch from": {
+    "t": "ramus ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch is": {
+    "t": "ramus est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch name": {
+    "t": "nomen rami",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch on": {
+    "t": "ramus in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch to": {
+    "t": "ramus ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch will": {
+    "t": "ramus erit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branches": {
+    "t": "rami",
+    "p": "n",
+    "source": "lm"
+  },
+  "bring": {
+    "t": "ferre",
+    "p": "v",
+    "source": "lm"
+  },
+  "browser": {
+    "t": "narigator",
+    "source": "curated"
+  },
+  "build": {
+    "t": "constructio",
+    "source": "curated"
+  },
+  "build of": {
+    "t": "constructio ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "built": {
+    "t": "constructus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "button": {
+    "t": "pulsus",
+    "p": "n",
+    "source": "lm"
+  },
+  "by another": {
+    "t": "ab alio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "by hyphens": {
+    "t": "per hyphenas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "bypass": {
+    "t": "circumire",
+    "p": "v",
+    "source": "lm"
+  },
+  "bypass them": {
+    "t": "eludere ea",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can add": {
+    "t": "addere potest",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can bypass": {
+    "t": "eludere potest",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can reveal": {
+    "t": "revelare potest",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can try": {
+    "t": "posse conare",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "cancel": {
+    "t": "abrogare",
+    "source": "curated"
+  },
+  "cannot be": {
+    "t": "non potest fieri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "caution": {
+    "t": "cautio",
+    "p": "n",
+    "source": "lm"
+  },
+  "change": {
+    "t": "mutatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "changed": {
+    "t": "mutatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "changed files": {
+    "t": "mutati fīliae",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "changes": {
+    "t": "mutationes",
+    "source": "curated"
+  },
+  "changes and": {
+    "t": "mutationes et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes from": {
+    "t": "mutationes ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes in": {
+    "t": "mutationes in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes on": {
+    "t": "mutationes super",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes that": {
+    "t": "mutationes quae",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes to": {
+    "t": "mutationes ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes will": {
+    "t": "mutationes erunt",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "characters": {
+    "t": "characteres",
+    "p": "n",
+    "source": "lm"
+  },
+  "characters have": {
+    "t": "litterae habent",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check": {
+    "t": "signum",
+    "p": "n",
+    "source": "lm"
+  },
+  "check for": {
+    "t": "inspicere pro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check out": {
+    "t": "inspicere et educere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check run": {
+    "t": "examino",
+    "source": "curated"
+  },
+  "check that": {
+    "t": "inspicere ut",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checked": {
+    "t": "inspectus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "checked out": {
+    "t": "inspectum et ductum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checking": {
+    "t": "inspicere",
+    "p": "v",
+    "source": "lm"
+  },
+  "checking for": {
+    "t": "inspicitur pro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checking out": {
+    "t": "inspicitur et educitur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checkout": {
+    "t": "exspectare",
+    "p": "v",
+    "source": "lm"
+  },
+  "checkout commit": {
+    "t": "educere committum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checks": {
+    "t": "signa",
+    "p": "n",
+    "source": "lm"
+  },
+  "checks that": {
+    "t": "inspicit ut",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "choice": {
+    "t": "electio",
+    "p": "n",
+    "source": "lm"
+  },
+  "choose": {
+    "t": "eligere",
+    "p": "v",
+    "source": "lm"
+  },
+  "choose a": {
+    "t": "eligere unum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "choose a resolution": {
+    "t": "eligere resolutionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "click": {
+    "t": "impellere",
+    "p": "v",
+    "source": "lm"
+  },
+  "clone": {
+    "t": "clonare",
+    "source": "curated"
+  },
+  "clone a": {
+    "t": "clonare unum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "clone a repository": {
+    "t": "clonare repositōrium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "close": {
+    "t": "claudere",
+    "source": "curated"
+  },
+  "code": {
+    "t": "codex",
+    "p": "n",
+    "source": "lm"
+  },
+  "collaborate": {
+    "t": "collaborare",
+    "p": "v",
+    "source": "lm"
+  },
+  "collaborate with": {
+    "t": "collaborāre cum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "collaborating": {
+    "t": "collaboratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "collaborator": {
+    "t": "socius",
+    "source": "curated"
+  },
+  "collapse": {
+    "t": "collapsio",
+    "p": "n",
+    "source": "lm"
+  },
+  "command": {
+    "t": "imperium",
+    "p": "n",
+    "source": "lm"
+  },
+  "command line": {
+    "t": "līnea imperiōrum",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "comments": {
+    "t": "commenta",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit": {
+    "t": "commitus",
+    "source": "curated"
+  },
+  "commit are": {
+    "t": "committuntur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit details": {
+    "t": "detalia committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit from": {
+    "t": "a committus ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit in": {
+    "t": "in committum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "commit message": {
+    "t": "mens committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit messages": {
+    "t": "mensae committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit summary": {
+    "t": "summarium committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit these": {
+    "t": "committere haec",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit to": {
+    "t": "in committum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "commits": {
+    "t": "committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "commits from": {
+    "t": "a committus ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commits on": {
+    "t": "super committus",
+    "p": "prep",
+    "source": "lm"
+  },
+  "commits to": {
+    "t": "in committum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "committed": {
+    "t": "committus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "committing": {
+    "t": "committere",
+    "p": "v",
+    "source": "lm"
+  },
+  "committing changes": {
+    "t": "committere mutationes",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "compare": {
+    "t": "comparatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "completed": {
+    "t": "perfectus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "conditions": {
+    "t": "condicio",
+    "p": "n",
+    "source": "lm"
+  },
+  "config": {
+    "t": "configuratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "configuration": {
+    "t": "configuratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "configure": {
+    "t": "configurare",
+    "p": "v",
+    "source": "lm"
+  },
+  "configure custom": {
+    "t": "configurare editorium proprium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "configured": {
+    "t": "configuratus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "configured in": {
+    "t": "in configuratum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "configured to": {
+    "t": "ad configuratum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "confirm": {
+    "t": "confirmare",
+    "p": "v",
+    "source": "lm"
+  },
+  "conflict": {
+    "t": "conflictus",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflict resolution": {
+    "t": "resolutio conflictus",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicted": {
+    "t": "conflictus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "conflicted files": {
+    "t": "fasciculi conflictuati",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicts": {
+    "t": "conflictus",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicts to": {
+    "t": "in conflictum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "contact": {
+    "t": "contactus",
+    "p": "n",
+    "source": "lm"
+  },
+  "contact github": {
+    "t": "contingere GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "contains": {
+    "t": "continet",
+    "p": "v",
+    "source": "lm"
+  },
+  "context": {
+    "t": "contextus",
+    "p": "n",
+    "source": "lm"
+  },
+  "continue": {
+    "t": "pergere",
+    "source": "curated"
+  },
+  "contribute": {
+    "t": "contribuere",
+    "p": "v",
+    "source": "lm"
+  },
+  "contribute to": {
+    "t": "ad conferendum",
+    "p": "prep",
+    "source": "lm"
+  },
+  "copied": {
+    "t": "transcriptus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "copilot": {
+    "t": "Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "copilot in": {
+    "t": "in Copilot",
+    "p": "prep",
+    "source": "lm"
+  },
+  "copilot license": {
+    "t": "licentia Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "copilot settings": {
+    "t": "regulae Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "copy": {
+    "t": "scribere",
+    "p": "v",
+    "source": "lm"
+  },
+  "copy relative": {
+    "t": "transcribere viam relatiuam",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy repo": {
+    "t": "transcribere nomen repertorii",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy the": {
+    "t": "copia",
+    "p": "v",
+    "source": "lm"
+  },
+  "copy the full": {
+    "t": "copia totam",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy worktree": {
+    "t": "copia worktree",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "could run": {
+    "t": "posse exsequi",
+    "p": "v",
+    "source": "lm"
+  },
+  "create": {
+    "t": "creare",
+    "source": "curated"
+  },
+  "create a": {
+    "t": "creare",
+    "p": "v",
+    "source": "lm"
+  },
+  "create a new": {
+    "t": "creare novum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create branch": {
+    "t": "creare rami",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create pull": {
+    "t": "creare petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create pull request": {
+    "t": "creare petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create repository": {
+    "t": "creare repositum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "created": {
+    "t": "creatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "created as": {
+    "t": "factus est ut",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "created at": {
+    "t": "factus est in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "creating": {
+    "t": "creatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "creating a": {
+    "t": "creando",
+    "p": "adv",
+    "source": "lm"
+  },
+  "credentials": {
+    "t": "credentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "credits": {
+    "t": "creditus",
+    "p": "n",
+    "source": "lm"
+  },
+  "current": {
+    "t": "praesens",
+    "source": "curated"
+  },
+  "current branch": {
+    "t": "ramus praesens",
+    "p": "n",
+    "source": "lm"
+  },
+  "current repository": {
+    "t": "repositum praesens",
+    "p": "n",
+    "source": "lm"
+  },
+  "current worktree": {
+    "t": "worktree praesens",
+    "p": "n",
+    "source": "lm"
+  },
+  "currently checked": {
+    "t": "nunc inspectus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "custom": {
+    "t": "configuratio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "custom provider": {
+    "t": "fornitor proprius",
+    "p": "n",
+    "source": "lm"
+  },
+  "damages": {
+    "t": "damnum",
+    "p": "n",
+    "source": "lm"
+  },
+  "data": {
+    "t": "datum",
+    "p": "n",
+    "source": "lm"
+  },
+  "date": {
+    "t": "dies",
+    "p": "n",
+    "source": "lm"
+  },
+  "date with": {
+    "t": "datatum cum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "default": {
+    "t": "ordinatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "default branch": {
+    "t": "ramus praedefinitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "delete": {
+    "t": "delere",
+    "source": "curated"
+  },
+  "delete the": {
+    "t": "delere",
+    "p": "v",
+    "source": "lm"
+  },
+  "delete worktree": {
+    "t": "delere worktree",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "deleted": {
+    "t": "delictio",
+    "p": "n",
+    "source": "lm"
+  },
+  "deleting": {
+    "t": "delictio",
+    "p": "n",
+    "source": "lm"
+  },
+  "description": {
+    "t": "descriptio",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop": {
+    "t": "computus",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop has": {
+    "t": "Desktop habet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop is": {
+    "t": "Desktop est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop issue": {
+    "t": "error Desktop",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop permission": {
+    "t": "permissio desktopi",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop to": {
+    "t": "ad desktopum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop will": {
+    "t": "desktopus",
+    "p": "v",
+    "source": "lm"
+  },
+  "detached": {
+    "t": "separatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "detached head": {
+    "t": "caput detasum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "details": {
+    "t": "particulae",
+    "p": "n",
+    "source": "lm"
+  },
+  "detected": {
+    "t": "detectio",
+    "p": "n",
+    "source": "lm"
+  },
+  "detected from": {
+    "t": "a detectio ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "development": {
+    "t": "operatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "dialog": {
+    "t": "dialogus",
+    "p": "n",
+    "source": "lm"
+  },
+  "diff": {
+    "t": "differentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "different": {
+    "t": "diversitas",
+    "p": "n",
+    "source": "lm"
+  },
+  "directly": {
+    "t": "directe",
+    "p": "adv",
+    "source": "lm"
+  },
+  "directly could": {
+    "t": "directe potest",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory": {
+    "t": "directorium",
+    "p": "n",
+    "source": "lm"
+  },
+  "directory appears": {
+    "t": "directorium videtur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory in": {
+    "t": "directorium in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory you": {
+    "t": "directorium tuum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "disabled": {
+    "t": "inhibitus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "discard": {
+    "t": "abiicere",
+    "source": "curated"
+  },
+  "discard all": {
+    "t": "omnia discere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "discard changes": {
+    "t": "mutationes discere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "discarding": {
+    "t": "reiectio",
+    "p": "n",
+    "source": "lm"
+  },
+  "disk": {
+    "t": "discus",
+    "p": "n",
+    "source": "lm"
+  },
+  "dismiss": {
+    "t": "dissimulatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "display": {
+    "t": "ostensio",
+    "p": "n",
+    "source": "lm"
+  },
+  "displayed": {
+    "t": "ostensus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "do not show": {
+    "t": "non ostendere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "do you want": {
+    "t": "visne",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "documentation": {
+    "t": "documentatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "done": {
+    "t": "factum",
+    "p": "n",
+    "source": "lm"
+  },
+  "download": {
+    "t": "descensus",
+    "p": "n",
+    "source": "lm"
+  },
+  "drag": {
+    "t": "tractus",
+    "p": "n",
+    "source": "lm"
+  },
+  "e": {
+    "t": "exitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "edit": {
+    "t": "emendatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "editor": {
+    "t": "editor",
+    "source": "curated"
+  },
+  "either": {
+    "t": "uterque",
+    "p": "adj",
+    "source": "lm"
+  },
+  "email": {
+    "t": "epistula",
+    "p": "n",
+    "source": "lm"
+  },
+  "email address": {
+    "t": "adscriptio electronica",
+    "p": "n",
+    "source": "lm"
+  },
+  "empty": {
+    "t": "vacuus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "enable": {
+    "t": "adhibere",
+    "p": "v",
+    "source": "lm"
+  },
+  "enabled": {
+    "t": "habitus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "encounter": {
+    "t": "incursum",
+    "p": "n",
+    "source": "lm"
+  },
+  "encounter this": {
+    "t": "hoc incurrere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "encountered": {
+    "t": "incursum",
+    "p": "n",
+    "source": "lm"
+  },
+  "encountered an": {
+    "t": "incurrit",
+    "p": "v",
+    "source": "lm"
+  },
+  "end": {
+    "t": "terminus",
+    "p": "n",
+    "source": "lm"
+  },
+  "enter": {
+    "t": "introitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "enter a": {
+    "t": "inscribere",
+    "p": "v",
+    "source": "lm"
+  },
+  "enter to": {
+    "t": "admittere",
+    "p": "v",
+    "source": "lm"
+  },
+  "enterprise": {
+    "t": "res publica",
+    "p": "n",
+    "source": "lm"
+  },
+  "enterprise at": {
+    "t": "intra praedium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "environment": {
+    "t": "circumstantia",
+    "p": "n",
+    "source": "lm"
+  },
+  "environment variables": {
+    "t": "variabiles circumstantiae",
+    "p": "n",
+    "source": "lm"
+  },
+  "error": {
+    "t": "error",
+    "source": "curated"
+  },
+  "escape": {
+    "t": "fuga",
+    "p": "n",
+    "source": "lm"
+  },
+  "escape to": {
+    "t": "fugere ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "example": {
+    "t": "exemplum",
+    "p": "n",
+    "source": "lm"
+  },
+  "exceeded": {
+    "t": "superatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "exception": {
+    "t": "exemptio",
+    "p": "n",
+    "source": "lm"
+  },
+  "exception for": {
+    "t": "exceptio propter",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "excluded": {
+    "t": "exclusus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "executable": {
+    "t": "executabilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "execute": {
+    "t": "exsequor",
+    "p": "v",
+    "source": "lm"
+  },
+  "execute files": {
+    "t": "executio scriptorum",
+    "p": "n",
+    "source": "lm"
+  },
+  "exist": {
+    "t": "esse",
+    "p": "v",
+    "source": "lm"
+  },
+  "exist on": {
+    "t": "esse in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "existing": {
+    "t": "existentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "existing repository": {
+    "t": "repositorium iam existentem",
+    "p": "n",
+    "source": "lm"
+  },
+  "exists": {
+    "t": "esse",
+    "p": "v",
+    "source": "lm"
+  },
+  "exit": {
+    "t": "exire",
+    "p": "v",
+    "source": "lm"
+  },
+  "exit tutorial": {
+    "t": "exitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "expand": {
+    "t": "expandere",
+    "p": "v",
+    "source": "lm"
+  },
+  "expected": {
+    "t": "expectatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "expiration": {
+    "t": "expiratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "expiry": {
+    "t": "expiratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "explorer": {
+    "t": "explorator",
+    "p": "n",
+    "source": "lm"
+  },
+  "external": {
+    "t": "externus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "external editor": {
+    "t": "editor externus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "failed": {
+    "t": "fallitus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "failed checks": {
+    "t": "verificatio defectuosa",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "failed to": {
+    "t": "non potuit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "fails": {
+    "t": "fallere",
+    "p": "v",
+    "source": "lm"
+  },
+  "feature": {
+    "t": "facultas",
+    "p": "n",
+    "source": "lm"
+  },
+  "features": {
+    "t": "facultates",
+    "p": "n",
+    "source": "lm"
+  },
+  "fetch": {
+    "t": "arcessere",
+    "source": "curated"
+  },
+  "field": {
+    "t": "campus",
+    "p": "n",
+    "source": "lm"
+  },
+  "file": {
+    "t": "fasciculus",
+    "p": "n",
+    "source": "lm"
+  },
+  "file already": {
+    "t": "fasciculus iam praesens est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file does": {
+    "t": "fasciculus non existit in disco",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file does not": {
+    "t": "fasciculus non existit in disco",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file explorer": {
+    "t": "explorator fasciculorum",
+    "p": "n",
+    "source": "lm"
+  },
+  "file from": {
+    "t": "fasciculus ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file in": {
+    "t": "apertio fasciculi in programma externo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file is": {
+    "t": "fasciculus in conflictu est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file list": {
+    "t": "enumeratio fasciculorum",
+    "p": "n",
+    "source": "lm"
+  },
+  "file manager": {
+    "t": "gestor fasciculorum",
+    "p": "n",
+    "source": "lm"
+  },
+  "file path": {
+    "t": "via fasciculi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "files": {
+    "t": "fasciculi",
+    "p": "n",
+    "source": "lm"
+  },
+  "files in": {
+    "t": "fasciculi in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "files to": {
+    "t": "fasciculi ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "filter": {
+    "t": "filtrum",
+    "p": "n",
+    "source": "lm"
+  },
+  "filters": {
+    "t": "filtra",
+    "p": "n",
+    "source": "lm"
+  },
+  "find": {
+    "t": "invenire",
+    "p": "v",
+    "source": "lm"
+  },
+  "find that": {
+    "t": "non repertum est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "finder": {
+    "t": "inventor",
+    "p": "n",
+    "source": "lm"
+  },
+  "finished": {
+    "t": "perfectus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "first be": {
+    "t": "primum esse",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "folder": {
+    "t": "theca",
+    "source": "curated"
+  },
+  "following": {
+    "t": "sequens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "for example": {
+    "t": "ut exempli gratia",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "for updates": {
+    "t": "pro emendationibus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "force": {
+    "t": "impellere",
+    "p": "v",
+    "source": "lm"
+  },
+  "force push": {
+    "t": "impulsus vi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "fork": {
+    "t": "furca",
+    "source": "curated"
+  },
+  "fork is": {
+    "t": "furca est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "form": {
+    "t": "forma",
+    "p": "n",
+    "source": "lm"
+  },
+  "format": {
+    "t": "formatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "found": {
+    "t": "invenire",
+    "p": "v",
+    "source": "lm"
+  },
+  "found and": {
+    "t": "repertum et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "free": {
+    "t": "liber",
+    "p": "adj",
+    "source": "lm"
+  },
+  "from commit": {
+    "t": "ex committu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "from github": {
+    "t": "ex GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "full": {
+    "t": "plenus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "full sha": {
+    "t": "integritas plena",
+    "p": "n",
+    "source": "lm"
+  },
+  "generate": {
+    "t": "generare",
+    "p": "v",
+    "source": "lm"
+  },
+  "generate commit": {
+    "t": "generare commitum",
+    "p": "v",
+    "source": "lm"
+  },
+  "generate commit message": {
+    "t": "generare titulum commiti",
+    "p": "v",
+    "source": "lm"
+  },
+  "generated": {
+    "t": "generatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "generating": {
+    "t": "generans",
+    "p": "n",
+    "source": "lm"
+  },
+  "generating commit": {
+    "t": "generandum commitum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "get": {
+    "t": "accipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "get access": {
+    "t": "admittere",
+    "p": "v",
+    "source": "lm"
+  },
+  "get started": {
+    "t": "incipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "git": {
+    "t": "furca",
+    "p": "n",
+    "source": "lm"
+  },
+  "git config": {
+    "t": "configuratio globalis Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "git configuration": {
+    "t": "configuratio Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "git is": {
+    "t": "Git est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "git lfs": {
+    "t": "Git LFS",
+    "p": "n",
+    "source": "lm"
+  },
+  "git repository": {
+    "t": "repositorium Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "git settings": {
+    "t": "configuratio Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "github": {
+    "t": "GitHub",
+    "p": "n",
+    "source": "lm"
+  },
+  "github and": {
+    "t": "GitHub et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github copilot": {
+    "t": "Copilot GitHub",
+    "p": "n",
+    "source": "lm"
+  },
+  "github desktop": {
+    "t": "GitHub Desktop",
+    "p": "n",
+    "source": "lm"
+  },
+  "github desktop has": {
+    "t": "GitHub Desktop habet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github desktop is": {
+    "t": "GitHub Desktop est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github enterprise": {
+    "t": "GitHub Enterprise",
+    "p": "n",
+    "source": "lm"
+  },
+  "github for": {
+    "t": "GitHub pro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github to": {
+    "t": "ad GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github will": {
+    "t": "GitHub erit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github you": {
+    "t": "GitHub tu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "gitignore": {
+    "t": "gitignore",
+    "p": "n",
+    "source": "lm"
+  },
+  "global": {
+    "t": "universus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "global git": {
+    "t": "configuratio globalis Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "go": {
+    "t": "ire",
+    "p": "v",
+    "source": "lm"
+  },
+  "go to": {
+    "t": "ire ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "grant": {
+    "t": "concedere",
+    "p": "v",
+    "source": "lm"
+  },
+  "grant github": {
+    "t": "admittere GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "h": {
+    "t": "occultare",
+    "p": "v",
+    "source": "lm"
+  },
+  "hang": {
+    "t": "pendere",
+    "p": "v",
+    "source": "lm"
+  },
+  "have changes": {
+    "t": "mutatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "have local": {
+    "t": "localis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "head": {
+    "t": "caput",
+    "p": "n",
+    "source": "lm"
+  },
+  "help": {
+    "t": "auxilium",
+    "source": "curated"
+  },
+  "help you": {
+    "t": "adiuvare",
+    "p": "v",
+    "source": "lm"
+  },
+  "hidden": {
+    "t": "absconditus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "hide": {
+    "t": "celare",
+    "source": "curated"
+  },
+  "histories": {
+    "t": "historiae",
+    "p": "n",
+    "source": "lm"
+  },
+  "history": {
+    "t": "historia",
+    "source": "curated"
+  },
+  "history on": {
+    "t": "historia",
+    "p": "n",
+    "source": "lm"
+  },
+  "hook": {
+    "t": "uncus",
+    "p": "n",
+    "source": "lm"
+  },
+  "hook environment": {
+    "t": "ambitus uncus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "hook failed": {
+    "t": "uncus non succedit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "hooks": {
+    "t": "unci",
+    "p": "n",
+    "source": "lm"
+  },
+  "hyphens": {
+    "t": "hypheni",
+    "p": "n",
+    "source": "lm"
+  },
+  "i find": {
+    "t": "inuenio",
+    "p": "v",
+    "source": "lm"
+  },
+  "identifier": {
+    "t": "signum",
+    "p": "n",
+    "source": "lm"
+  },
+  "if you are": {
+    "t": "si es",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "ignore": {
+    "t": "ignoratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "improve": {
+    "t": "melioro",
+    "p": "v",
+    "source": "lm"
+  },
+  "in again": {
+    "t": "iterum in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in browser": {
+    "t": "in navigatore",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in commit": {
+    "t": "in committu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in external": {
+    "t": "in externo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in file": {
+    "t": "in archivo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in finder": {
+    "t": "in repertorio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in github": {
+    "t": "in GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in order": {
+    "t": "in ordine",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in progress": {
+    "t": "in cursu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "include": {
+    "t": "includo",
+    "p": "v",
+    "source": "lm"
+  },
+  "included": {
+    "t": "inclusus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "included in": {
+    "t": "inclusus in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "including": {
+    "t": "inclusus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "incoming": {
+    "t": "adveniens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "information": {
+    "t": "notitia",
+    "source": "curated"
+  },
+  "information in": {
+    "t": "informatio in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "initialize": {
+    "t": "initio",
+    "p": "v",
+    "source": "lm"
+  },
+  "input": {
+    "t": "inputus",
+    "p": "n",
+    "source": "lm"
+  },
+  "insert": {
+    "t": "insertio",
+    "p": "n",
+    "source": "lm"
+  },
+  "install": {
+    "t": "instituere",
+    "source": "curated"
+  },
+  "installed": {
+    "t": "installatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "installed at": {
+    "t": "installatus in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "instance": {
+    "t": "instancia",
+    "p": "n",
+    "source": "lm"
+  },
+  "instead": {
+    "t": "pro",
+    "p": "adv",
+    "source": "lm"
+  },
+  "interface": {
+    "t": "interfacium",
+    "p": "n",
+    "source": "lm"
+  },
+  "interface is": {
+    "t": "interfacies est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "interface language": {
+    "t": "lingua interfacies",
+    "p": "n",
+    "source": "lm"
+  },
+  "into current": {
+    "t": "in rami praesenti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "invalid": {
+    "t": "invalidus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "invalid characters": {
+    "t": "characteres invalidi",
+    "p": "n",
+    "source": "lm"
+  },
+  "is already": {
+    "t": "iam est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is already up": {
+    "t": "est iam in actus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is available": {
+    "t": "disponibilis est",
+    "p": "adj",
+    "source": "lm"
+  },
+  "is currently": {
+    "t": "nunc",
+    "p": "adv",
+    "source": "lm"
+  },
+  "is disabled": {
+    "t": "deactivatus est",
+    "p": "v",
+    "source": "lm"
+  },
+  "issue": {
+    "t": "quaestio",
+    "p": "n",
+    "source": "lm"
+  },
+  "issue to": {
+    "t": "ad defectum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "issue tracker": {
+    "t": "defectus",
+    "p": "n",
+    "source": "lm"
+  },
+  "it directly": {
+    "t": "ipsam directe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "its tracked": {
+    "t": "tractata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "keep": {
+    "t": "servo",
+    "p": "v",
+    "source": "lm"
+  },
+  "key": {
+    "t": "clavis",
+    "p": "n",
+    "source": "lm"
+  },
+  "keys": {
+    "t": "claves",
+    "p": "n",
+    "source": "lm"
+  },
+  "know": {
+    "t": "cognosco",
+    "p": "v",
+    "source": "lm"
+  },
+  "language": {
+    "t": "lingua",
+    "p": "n",
+    "source": "lm"
+  },
+  "language code": {
+    "t": "linguae codex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "languages": {
+    "t": "linguae",
+    "p": "n",
+    "source": "lm"
+  },
+  "large": {
+    "t": "magnus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "latest": {
+    "t": "novissimus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "launch": {
+    "t": "impello",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn": {
+    "t": "disco",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn more": {
+    "t": "plura discere",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn more about": {
+    "t": "plura de ... discere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "leave": {
+    "t": "relinquio",
+    "p": "v",
+    "source": "lm"
+  },
+  "length": {
+    "t": "longitudo",
+    "p": "n",
+    "source": "lm"
+  },
+  "lfs": {
+    "t": "LFS",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "lfs filters": {
+    "t": "filtri LFS",
+    "p": "n",
+    "source": "lm"
+  },
+  "lfs to": {
+    "t": "ad LFS",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "license": {
+    "t": "licentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "licenses": {
+    "t": "licentiae",
+    "p": "n",
+    "source": "lm"
+  },
+  "like to": {
+    "t": "cupio ... facere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "limit": {
+    "t": "limitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "limited": {
+    "t": "limitatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "line": {
+    "t": "linea",
+    "p": "n",
+    "source": "lm"
+  },
+  "line tool": {
+    "t": "instrumentum linearis",
+    "p": "n",
+    "source": "lm"
+  },
+  "lines": {
+    "t": "linae",
+    "p": "n",
+    "source": "lm"
+  },
+  "links": {
+    "t": "ligamenta",
+    "p": "n",
+    "source": "lm"
+  },
+  "list": {
+    "t": "enumeratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "load": {
+    "t": "impono",
+    "p": "v",
+    "source": "lm"
+  },
+  "loaded": {
+    "t": "impositus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "loading": {
+    "t": "evulgatio",
+    "source": "curated"
+  },
+  "local": {
+    "t": "localis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "local branch": {
+    "t": "ramus localis",
+    "p": "n",
+    "source": "lm"
+  },
+  "local changes": {
+    "t": "mutationes locales",
+    "p": "n",
+    "source": "lm"
+  },
+  "local commits": {
+    "t": "committus locales",
+    "p": "n",
+    "source": "lm"
+  },
+  "local machine": {
+    "t": "machina localis",
+    "p": "n",
+    "source": "lm"
+  },
+  "local path": {
+    "t": "iter locale",
+    "p": "n",
+    "source": "lm"
+  },
+  "local repository": {
+    "t": "repositorium locale",
+    "p": "n",
+    "source": "lm"
+  },
+  "locate": {
+    "t": "invenio",
+    "p": "v",
+    "source": "lm"
+  },
+  "locate git": {
+    "t": "Git invenire",
+    "p": "v",
+    "source": "lm"
+  },
+  "location": {
+    "t": "locus",
+    "p": "n",
+    "source": "lm"
+  },
+  "locations": {
+    "t": "loci",
+    "p": "n",
+    "source": "lm"
+  },
+  "lock": {
+    "t": "claustrum",
+    "p": "n",
+    "source": "lm"
+  },
+  "lock file": {
+    "t": "clavis scriptum",
+    "p": "n",
+    "source": "lm"
+  },
+  "logos": {
+    "t": "loga",
+    "p": "n",
+    "source": "lm"
+  },
+  "logs": {
+    "t": "registri",
+    "p": "n",
+    "source": "lm"
+  },
+  "logs in": {
+    "t": "in diarium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "longer": {
+    "t": "diuturnior",
+    "p": "adj",
+    "source": "lm"
+  },
+  "longer be": {
+    "t": "iam non esse",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "looks": {
+    "t": "aspectus",
+    "p": "n",
+    "source": "lm"
+  },
+  "machine": {
+    "t": "machina",
+    "p": "n",
+    "source": "lm"
+  },
+  "machine adding": {
+    "t": "additio machinae",
+    "p": "n",
+    "source": "lm"
+  },
+  "machine and": {
+    "t": "et machina",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "make": {
+    "t": "facio",
+    "p": "v",
+    "source": "lm"
+  },
+  "manager": {
+    "t": "gestor",
+    "p": "n",
+    "source": "lm"
+  },
+  "manually": {
+    "t": "manualiter",
+    "p": "adv",
+    "source": "lm"
+  },
+  "markdown": {
+    "t": "markdown",
+    "p": "n",
+    "source": "lm"
+  },
+  "match": {
+    "t": "consonat",
+    "p": "v",
+    "source": "lm"
+  },
+  "match your": {
+    "t": "consonare cum tuo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "matches": {
+    "t": "consonantia",
+    "p": "n",
+    "source": "lm"
+  },
+  "may automatically": {
+    "t": "potest automaticē",
+    "p": "adv",
+    "source": "lm"
+  },
+  "me": {
+    "t": "ego",
+    "p": "pron",
+    "source": "lm"
+  },
+  "menu": {
+    "t": "menus",
+    "p": "n",
+    "source": "lm"
+  },
+  "merge": {
+    "t": "coalescere",
+    "source": "curated"
+  },
+  "merge commit": {
+    "t": "committus coniunctio",
+    "p": "n",
+    "source": "lm"
+  },
+  "merge into": {
+    "t": "in coniunctionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merged": {
+    "t": "mergitur",
+    "p": "v",
+    "source": "lm"
+  },
+  "merging": {
+    "t": "mergendo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merging into": {
+    "t": "coniungendo in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "message": {
+    "t": "mensa",
+    "p": "n",
+    "source": "lm"
+  },
+  "message again": {
+    "t": "iterum nuntium",
+    "p": "n",
+    "source": "lm"
+  },
+  "message with": {
+    "t": "cum nuntio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "messages": {
+    "t": "mensae",
+    "p": "n",
+    "source": "lm"
+  },
+  "minutes": {
+    "t": "minuta",
+    "p": "n",
+    "source": "lm"
+  },
+  "missing": {
+    "t": "defectus",
+    "p": "n",
+    "source": "lm"
+  },
+  "model": {
+    "t": "modellum",
+    "p": "n",
+    "source": "lm"
+  },
+  "model identifier": {
+    "t": "signum modeli",
+    "p": "n",
+    "source": "lm"
+  },
+  "models": {
+    "t": "modella",
+    "p": "n",
+    "source": "lm"
+  },
+  "modified": {
+    "t": "mutatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "modify": {
+    "t": "mutare",
+    "p": "v",
+    "source": "lm"
+  },
+  "more about": {
+    "t": "plura de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "most recent": {
+    "t": "recentissimus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "move": {
+    "t": "movere",
+    "p": "v",
+    "source": "lm"
+  },
+  "move github": {
+    "t": "GitHub Desktop in locum transferre",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "my changes": {
+    "t": "mutatio mea",
+    "p": "n",
+    "source": "lm"
+  },
+  "name": {
+    "t": "nomen",
+    "p": "n",
+    "source": "lm"
+  },
+  "name is": {
+    "t": "nomen est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "named": {
+    "t": "nominatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "named already": {
+    "t": "iam nominatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "need": {
+    "t": "opus est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "need to": {
+    "t": "opus est ut",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "new": {
+    "t": "novus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "new branch": {
+    "t": "ramus novus",
+    "p": "n",
+    "source": "lm"
+  },
+  "new location": {
+    "t": "locus novus",
+    "p": "n",
+    "source": "lm"
+  },
+  "new repository": {
+    "t": "repositorium novum",
+    "p": "n",
+    "source": "lm"
+  },
+  "newer": {
+    "t": "novior",
+    "p": "adj",
+    "source": "lm"
+  },
+  "newer build": {
+    "t": "constructio recentior",
+    "p": "n",
+    "source": "lm"
+  },
+  "no copilot": {
+    "t": "nullus Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "no longer": {
+    "t": "iam non",
+    "p": "adv",
+    "source": "lm"
+  },
+  "no repositories": {
+    "t": "nulla repositoria",
+    "p": "n",
+    "source": "lm"
+  },
+  "none": {
+    "t": "nullum",
+    "p": "n",
+    "source": "lm"
+  },
+  "not able": {
+    "t": "non potest",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not appear": {
+    "t": "non apparet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not currently": {
+    "t": "nunc non",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not exist": {
+    "t": "non existit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not included": {
+    "t": "non inclusus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "not show": {
+    "t": "non ostendatur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "notes": {
+    "t": "notae",
+    "p": "n",
+    "source": "lm"
+  },
+  "notices": {
+    "t": "noticiae",
+    "p": "n",
+    "source": "lm"
+  },
+  "notification": {
+    "t": "nuntiatio",
+    "source": "curated"
+  },
+  "notifications": {
+    "t": "notificationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "number": {
+    "t": "numerus",
+    "p": "n",
+    "source": "lm"
+  },
+  "obtained": {
+    "t": "acquisitus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "of github": {
+    "t": "de GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on behalf": {
+    "t": "in nomine",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on disk": {
+    "t": "in disco",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on github": {
+    "t": "in GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on top": {
+    "t": "super",
+    "p": "adv",
+    "source": "lm"
+  },
+  "onto": {
+    "t": "in",
+    "p": "adv",
+    "source": "lm"
+  },
+  "open": {
+    "t": "aperire",
+    "p": "v",
+    "source": "lm"
+  },
+  "open a": {
+    "t": "aperire",
+    "p": "v",
+    "source": "lm"
+  },
+  "open git": {
+    "t": "aperire Git",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open git settings": {
+    "t": "aperire praeparationes Git",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open in": {
+    "t": "aperire in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open in browser": {
+    "t": "aperire in navigatore",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open pull": {
+    "t": "aperire petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open pull request": {
+    "t": "aperire petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open repository": {
+    "t": "aperire repositum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open source": {
+    "t": "liberum",
+    "p": "adj",
+    "source": "lm"
+  },
+  "open the": {
+    "t": "aperire",
+    "p": "v",
+    "source": "lm"
+  },
+  "open this": {
+    "t": "aperire hoc",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "opening": {
+    "t": "apertio",
+    "p": "n",
+    "source": "lm"
+  },
+  "opening it": {
+    "t": "apertio eius",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "opening it directly": {
+    "t": "apertio eius directe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "operating": {
+    "t": "operans",
+    "p": "adj",
+    "source": "lm"
+  },
+  "operating system": {
+    "t": "systema operationis",
+    "p": "n",
+    "source": "lm"
+  },
+  "options": {
+    "t": "optiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "or escape": {
+    "t": "vel fugere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "order": {
+    "t": "ordo",
+    "p": "n",
+    "source": "lm"
+  },
+  "order to": {
+    "t": "ad ordinem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "original": {
+    "t": "originalis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "others": {
+    "t": "alii",
+    "p": "adj",
+    "source": "lm"
+  },
+  "out branch": {
+    "t": "ramus exiens",
+    "p": "n",
+    "source": "lm"
+  },
+  "override": {
+    "t": "superponere",
+    "p": "v",
+    "source": "lm"
+  },
+  "overwrite": {
+    "t": "rescribere",
+    "p": "v",
+    "source": "lm"
+  },
+  "overwritten": {
+    "t": "rescriptus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "owned": {
+    "t": "proprius",
+    "p": "adj",
+    "source": "lm"
+  },
+  "owned by": {
+    "t": "ab domino",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "owner": {
+    "t": "dominus",
+    "p": "n",
+    "source": "lm"
+  },
+  "owner of": {
+    "t": "dominus",
+    "p": "n",
+    "source": "lm"
+  },
+  "packages": {
+    "t": "paquagae",
+    "p": "n",
+    "source": "lm"
+  },
+  "page": {
+    "t": "pagina",
+    "p": "n",
+    "source": "lm"
+  },
+  "parent": {
+    "t": "genitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "parent repository": {
+    "t": "repositorium genitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "part": {
+    "t": "pars",
+    "p": "n",
+    "source": "lm"
+  },
+  "passphrase": {
+    "t": "passphrasis",
+    "p": "n",
+    "source": "lm"
+  },
+  "password": {
+    "t": "clavis",
+    "p": "n",
+    "source": "lm"
+  },
+  "path": {
+    "t": "iter",
+    "p": "n",
+    "source": "lm"
+  },
+  "path of": {
+    "t": "iter per",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "path to": {
+    "t": "iter ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "paths": {
+    "t": "iterum",
+    "p": "n",
+    "source": "lm"
+  },
+  "per": {
+    "t": "per",
+    "p": "adv",
+    "source": "lm"
+  },
+  "performance": {
+    "t": "celeritas",
+    "p": "n",
+    "source": "lm"
+  },
+  "permission": {
+    "t": "permissio",
+    "p": "n",
+    "source": "lm"
+  },
+  "permission to": {
+    "t": "permissio ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "personal": {
+    "t": "personale",
+    "p": "adj",
+    "source": "lm"
+  },
+  "pick": {
+    "t": "eligere",
+    "p": "v",
+    "source": "lm"
+  },
+  "pick this": {
+    "t": "hanc eligere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "place": {
+    "t": "locus",
+    "p": "n",
+    "source": "lm"
+  },
+  "please check": {
+    "t": "desine et inspice",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "please enter": {
+    "t": "insere",
+    "p": "v",
+    "source": "lm"
+  },
+  "please enter a": {
+    "t": "insere",
+    "p": "v",
+    "source": "lm"
+  },
+  "please report": {
+    "t": "denuntia",
+    "p": "v",
+    "source": "lm"
+  },
+  "preferences": {
+    "t": "praefectura",
+    "p": "n",
+    "source": "lm"
+  },
+  "preferred": {
+    "t": "optatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "press": {
+    "t": "premere",
+    "p": "v",
+    "source": "lm"
+  },
+  "press enter": {
+    "t": "premere Enter",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "press to": {
+    "t": "premere",
+    "p": "v",
+    "source": "lm"
+  },
+  "preview": {
+    "t": "praevia",
+    "p": "n",
+    "source": "lm"
+  },
+  "preview pull": {
+    "t": "praevide trahere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "preview pull request": {
+    "t": "praevide petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "prior": {
+    "t": "prior",
+    "p": "adj",
+    "source": "lm"
+  },
+  "privacy": {
+    "t": "secretus",
+    "source": "curated"
+  },
+  "privacy statement": {
+    "t": "declaratio de secreto",
+    "p": "n",
+    "source": "lm"
+  },
+  "private": {
+    "t": "privatum",
+    "p": "adj",
+    "source": "lm"
+  },
+  "proceed": {
+    "t": "procedere",
+    "p": "v",
+    "source": "lm"
+  },
+  "proceed with": {
+    "t": "procedere cum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "program": {
+    "t": "programma",
+    "p": "n",
+    "source": "lm"
+  },
+  "progress": {
+    "t": "progressus",
+    "p": "n",
+    "source": "lm"
+  },
+  "project": {
+    "t": "opus",
+    "p": "n",
+    "source": "lm"
+  },
+  "projects": {
+    "t": "opera",
+    "p": "n",
+    "source": "lm"
+  },
+  "protip": {
+    "t": "consilium",
+    "p": "n",
+    "source": "lm"
+  },
+  "provider": {
+    "t": "praebitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "providers": {
+    "t": "praebitores",
+    "p": "n",
+    "source": "lm"
+  },
+  "publish": {
+    "t": "publicare",
+    "source": "curated"
+  },
+  "publish branch": {
+    "t": "publicare ramum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "publish repository": {
+    "t": "publicare repositorium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "published": {
+    "t": "publicatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "publishing": {
+    "t": "publicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "pull": {
+    "t": "trahere",
+    "p": "v",
+    "source": "lm"
+  },
+  "pull request": {
+    "t": "petitio iungendi",
+    "source": "curated"
+  },
+  "pull requests": {
+    "t": "petitiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "push": {
+    "t": "pellere",
+    "source": "curated"
+  },
+  "push commits": {
+    "t": "impellere committa",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "pushed": {
+    "t": "impulsus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "pushed to": {
+    "t": "impulsus ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "pushing": {
+    "t": "impellere",
+    "p": "v",
+    "source": "lm"
+  },
+  "quit": {
+    "t": "exire",
+    "source": "curated"
+  },
+  "quota": {
+    "t": "quotum",
+    "p": "n",
+    "source": "lm"
+  },
+  "read": {
+    "t": "lectio",
+    "p": "n",
+    "source": "lm"
+  },
+  "reasoning": {
+    "t": "ratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "rebase": {
+    "t": "repositio",
+    "p": "n",
+    "source": "lm"
+  },
+  "rebased": {
+    "t": "repositus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "rebasing": {
+    "t": "repositio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "recent": {
+    "t": "proximus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "recent commit": {
+    "t": "committum recens",
+    "p": "n",
+    "source": "lm"
+  },
+  "refresh": {
+    "t": "renovatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "rejected": {
+    "t": "reiectus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "related": {
+    "t": "relatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "relative": {
+    "t": "relativus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "release": {
+    "t": "editio",
+    "p": "n",
+    "source": "lm"
+  },
+  "release notes": {
+    "t": "notae emissionis",
+    "p": "n",
+    "source": "lm"
+  },
+  "reload": {
+    "t": "recaricatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "remote": {
+    "t": "repositorium remotum",
+    "source": "curated"
+  },
+  "remote branch": {
+    "t": "ramus remota",
+    "p": "n",
+    "source": "lm"
+  },
+  "remove": {
+    "t": "removere",
+    "p": "v",
+    "source": "lm"
+  },
+  "removed": {
+    "t": "relictus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "removed from": {
+    "t": "exemptus a",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "removing": {
+    "t": "removendo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "rename": {
+    "t": "renominare",
+    "p": "v",
+    "source": "lm"
+  },
+  "reorder": {
+    "t": "ordinatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "repeatedly": {
+    "t": "iterum",
+    "p": "adv",
+    "source": "lm"
+  },
+  "repeatedly please": {
+    "t": "iterum obsecro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "replaced": {
+    "t": "substitutus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "replaced by": {
+    "t": "substitutus ab",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repo": {
+    "t": "repositorium",
+    "p": "n",
+    "source": "lm"
+  },
+  "report": {
+    "t": "denuntiare",
+    "p": "v",
+    "source": "lm"
+  },
+  "report this": {
+    "t": "hanc rem nuntia",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reported": {
+    "t": "denuntiatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "reported to": {
+    "t": "nuntiatum ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repositories": {
+    "t": "repositoria",
+    "p": "n",
+    "source": "lm"
+  },
+  "repositories may": {
+    "t": "repositoria possint",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository": {
+    "t": "repositorium",
+    "source": "curated"
+  },
+  "repository and": {
+    "t": "repositorium et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository at": {
+    "t": "repositorium in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository from": {
+    "t": "repositorium ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository here": {
+    "t": "repositorium hic",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository in": {
+    "t": "repositorium in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository is": {
+    "t": "repositorium est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository list": {
+    "t": "enumerus repositoriorum",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository on": {
+    "t": "repositorium in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository path": {
+    "t": "iter repositorii",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository settings": {
+    "t": "praefectura repositorii",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository to": {
+    "t": "repositorium ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository will": {
+    "t": "repositorium erit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository would": {
+    "t": "repositorium vellet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "request": {
+    "t": "petitio",
+    "p": "n",
+    "source": "lm"
+  },
+  "request on": {
+    "t": "petitio in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "request timeout": {
+    "t": "tempus expectandi petitionem",
+    "p": "n",
+    "source": "lm"
+  },
+  "requesting": {
+    "t": "petendo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "requests": {
+    "t": "petitio",
+    "p": "n",
+    "source": "lm"
+  },
+  "require": {
+    "t": "requirere",
+    "p": "v",
+    "source": "lm"
+  },
+  "required": {
+    "t": "necessarius",
+    "p": "adj",
+    "source": "lm"
+  },
+  "reset": {
+    "t": "restitutio",
+    "p": "n",
+    "source": "lm"
+  },
+  "reset to": {
+    "t": "restitui ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "resets": {
+    "t": "restitutiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "resets in": {
+    "t": "restituatur in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "resizable": {
+    "t": "resizable",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "resolution": {
+    "t": "resolutio",
+    "p": "n",
+    "source": "lm"
+  },
+  "resolutions": {
+    "t": "resolutiones",
+    "p": "n",
+    "source": "lm"
+  },
+  "resolve": {
+    "t": "solvere",
+    "p": "v",
+    "source": "lm"
+  },
+  "resolve conflicts": {
+    "t": "soluere conflictus",
+    "p": "v",
+    "source": "lm"
+  },
+  "resolve conflicts to": {
+    "t": "soluere conflictus ad",
+    "p": "v",
+    "source": "lm"
+  },
+  "resolved": {
+    "t": "solutus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "restart": {
+    "t": "reinitium",
+    "p": "n",
+    "source": "lm"
+  },
+  "restore": {
+    "t": "restaurare",
+    "p": "v",
+    "source": "lm"
+  },
+  "restricted": {
+    "t": "restrictus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "result": {
+    "t": "res",
+    "p": "n",
+    "source": "lm"
+  },
+  "result in": {
+    "t": "ducere in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "results": {
+    "t": "res",
+    "p": "n",
+    "source": "lm"
+  },
+  "retry": {
+    "t": "iterare",
+    "source": "curated"
+  },
+  "return": {
+    "t": "revertere",
+    "p": "v",
+    "source": "lm"
+  },
+  "return to": {
+    "t": "revertere ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal": {
+    "t": "manifestare",
+    "p": "v",
+    "source": "lm"
+  },
+  "reveal and": {
+    "t": "aperire et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal in": {
+    "t": "aperire in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal repository": {
+    "t": "aperire repertorium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal repository in": {
+    "t": "aperire repertorium in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "revert": {
+    "t": "revertere",
+    "p": "v",
+    "source": "lm"
+  },
+  "review": {
+    "t": "examinare",
+    "p": "v",
+    "source": "lm"
+  },
+  "right": {
+    "t": "ius",
+    "p": "n",
+    "source": "lm"
+  },
+  "risk": {
+    "t": "periculum",
+    "p": "n",
+    "source": "lm"
+  },
+  "rule": {
+    "t": "regula",
+    "p": "n",
+    "source": "lm"
+  },
+  "rules": {
+    "t": "regulae",
+    "p": "n",
+    "source": "lm"
+  },
+  "run": {
+    "t": "exsequi",
+    "p": "v",
+    "source": "lm"
+  },
+  "run software": {
+    "t": "exsecere programmata",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "running": {
+    "t": "in actu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "s": {
+    "t": "signum",
+    "p": "n",
+    "source": "lm"
+  },
+  "save": {
+    "t": "salvare",
+    "p": "v",
+    "source": "lm"
+  },
+  "saved": {
+    "t": "salvatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "screen": {
+    "t": "pagina",
+    "p": "n",
+    "source": "lm"
+  },
+  "search": {
+    "t": "quaerere",
+    "p": "v",
+    "source": "lm"
+  },
+  "seconds": {
+    "t": "secunda",
+    "p": "n",
+    "source": "lm"
+  },
+  "secret": {
+    "t": "secretum",
+    "p": "n",
+    "source": "lm"
+  },
+  "see": {
+    "t": "videre",
+    "p": "v",
+    "source": "lm"
+  },
+  "see changes": {
+    "t": "videre mutationes",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "see the": {
+    "t": "videre",
+    "p": "v",
+    "source": "lm"
+  },
+  "select": {
+    "t": "eligere",
+    "p": "v",
+    "source": "lm"
+  },
+  "select a": {
+    "t": "eligere unum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "select all": {
+    "t": "eligere omnia",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "select it": {
+    "t": "eligere id",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "selected": {
+    "t": "electus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "selected branch": {
+    "t": "ramus electus",
+    "p": "n",
+    "source": "lm"
+  },
+  "selected commit": {
+    "t": "committus electus",
+    "p": "n",
+    "source": "lm"
+  },
+  "selected files": {
+    "t": "fasciculi electi",
+    "p": "n",
+    "source": "lm"
+  },
+  "selection": {
+    "t": "electio",
+    "p": "n",
+    "source": "lm"
+  },
+  "server": {
+    "t": "servator",
+    "p": "n",
+    "source": "lm"
+  },
+  "service": {
+    "t": "servitium",
+    "p": "n",
+    "source": "lm"
+  },
+  "service is": {
+    "t": "servitium est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "service will": {
+    "t": "servitium erit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "services": {
+    "t": "servitia",
+    "p": "n",
+    "source": "lm"
+  },
+  "session": {
+    "t": "sessio",
+    "p": "n",
+    "source": "lm"
+  },
+  "set": {
+    "t": "constituere",
+    "p": "v",
+    "source": "lm"
+  },
+  "settings": {
+    "t": "optiones",
+    "source": "curated"
+  },
+  "sha": {
+    "t": "SHA",
+    "p": "n",
+    "source": "lm"
+  },
+  "shell": {
+    "t": "concha",
+    "p": "n",
+    "source": "lm"
+  },
+  "show": {
+    "t": "monstrare",
+    "source": "curated"
+  },
+  "show in": {
+    "t": "ostendere in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "show this": {
+    "t": "ostendere hoc",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "show worktrees": {
+    "t": "ostendere arbores operis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "showing": {
+    "t": "ostendens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "showing changes": {
+    "t": "ostendens mutationes",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "showing changes from": {
+    "t": "ostendens mutationes ex",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "shows": {
+    "t": "ostendere",
+    "p": "v",
+    "source": "lm"
+  },
+  "shows the": {
+    "t": "ostendit",
+    "p": "v",
+    "source": "lm"
+  },
+  "sign": {
+    "t": "signare",
+    "p": "v",
+    "source": "lm"
+  },
+  "sign in": {
+    "t": "inire",
+    "source": "curated"
+  },
+  "sign in to": {
+    "t": "admittere ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sign into": {
+    "t": "admittere ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sign out": {
+    "t": "exire",
+    "source": "curated"
+  },
+  "signed": {
+    "t": "signatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "signed in": {
+    "t": "admissus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "single": {
+    "t": "unicus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "size": {
+    "t": "magnitudo",
+    "p": "n",
+    "source": "lm"
+  },
+  "software": {
+    "t": "software",
+    "p": "n",
+    "source": "lm"
+  },
+  "software is": {
+    "t": "software est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "software that": {
+    "t": "software quae",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "software you": {
+    "t": "software quod",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sorry": {
+    "t": "doleo",
+    "p": "v",
+    "source": "lm"
+  },
+  "sorry i": {
+    "t": "doleo quod",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sorry i find": {
+    "t": "doleo quod non invenio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "source": {
+    "t": "licentia et notae apertae",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "source code": {
+    "t": "codex fontium",
+    "p": "n",
+    "source": "lm"
+  },
+  "source licenses": {
+    "t": "licentiae fontium",
+    "p": "n",
+    "source": "lm"
+  },
+  "source notices": {
+    "t": "notae fontium",
+    "p": "n",
+    "source": "lm"
+  },
+  "source software": {
+    "t": "software fontium",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "squash": {
+    "t": "conglutinare",
+    "p": "v",
+    "source": "lm"
+  },
+  "ssh": {
+    "t": "clavis SSH",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "start": {
+    "t": "incipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "started": {
+    "t": "initium factum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "stash": {
+    "t": "condere",
+    "source": "curated"
+  },
+  "stash all": {
+    "t": "omnes in depositum ponere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "stashed": {
+    "t": "depositus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "stashed changes": {
+    "t": "mutationes depositae",
+    "p": "n",
+    "source": "lm"
+  },
+  "statement": {
+    "t": "declaratio",
+    "p": "n",
+    "source": "lm"
+  },
+  "still": {
+    "t": "adhuc",
+    "p": "adv",
+    "source": "lm"
+  },
+  "stop": {
+    "t": "desistere",
+    "p": "v",
+    "source": "lm"
+  },
+  "string": {
+    "t": "series litterarum",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "string has": {
+    "t": "stringa habet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "strings": {
+    "t": "series litterarum",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "submodule": {
+    "t": "submodulus",
+    "p": "n",
+    "source": "lm"
+  },
+  "suggestions": {
+    "t": "consilia",
+    "p": "n",
+    "source": "lm"
+  },
+  "summary": {
+    "t": "summarium",
+    "source": "curated"
+  },
+  "supported": {
+    "t": "adiutus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "sure you": {
+    "t": "certus esne",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "switch": {
+    "t": "commutare",
+    "p": "v",
+    "source": "lm"
+  },
+  "switch to": {
+    "t": "mutare ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "system": {
+    "t": "sistema",
+    "p": "n",
+    "source": "lm"
+  },
+  "system is": {
+    "t": "sistema est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "tab": {
+    "t": "tabula",
+    "p": "n",
+    "source": "lm"
+  },
+  "tag": {
+    "t": "signum",
+    "p": "n",
+    "source": "lm"
+  },
+  "tags": {
+    "t": "signa",
+    "p": "n",
+    "source": "lm"
+  },
+  "team": {
+    "t": "cohors",
+    "p": "n",
+    "source": "lm"
+  },
+  "team but": {
+    "t": "societas sed",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms": {
+    "t": "leges et conditiones",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms and": {
+    "t": "leges et",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms of": {
+    "t": "leges quibus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms of service": {
+    "t": "conditiones usus",
+    "source": "curated"
+  },
+  "test": {
+    "t": "probare",
+    "p": "v",
+    "source": "lm"
+  },
+  "text": {
+    "t": "textus",
+    "p": "n",
+    "source": "lm"
+  },
+  "that cannot": {
+    "t": "quae non possunt",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "that pull": {
+    "t": "illa trahere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the ancestry": {
+    "t": "genus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the app": {
+    "t": "applicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the application": {
+    "t": "applicatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the applications": {
+    "t": "applicationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "the branch": {
+    "t": "ramus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the changes": {
+    "t": "mutationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "the check": {
+    "t": "inspectio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the commit": {
+    "t": "commitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the commits": {
+    "t": "committus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the current": {
+    "t": "praesens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the current branch": {
+    "t": "ramus praesens",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the currently": {
+    "t": "nunc",
+    "p": "adv",
+    "source": "lm"
+  },
+  "the currently checked": {
+    "t": "nunc inspectus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the default": {
+    "t": "praedefinitio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the diff": {
+    "t": "differentia",
+    "p": "n",
+    "source": "lm"
+  },
+  "the directory": {
+    "t": "directoriu",
+    "p": "n",
+    "source": "lm"
+  },
+  "the directory appears": {
+    "t": "directoriu apparet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the file": {
+    "t": "fasciculus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the following": {
+    "t": "sequens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the fork": {
+    "t": "furca",
+    "p": "n",
+    "source": "lm"
+  },
+  "the full": {
+    "t": "plenus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the git": {
+    "t": "gitus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the git repository": {
+    "t": "repositorium gitus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the github": {
+    "t": "GitHub",
+    "p": "n",
+    "source": "lm"
+  },
+  "the history": {
+    "t": "historia",
+    "p": "n",
+    "source": "lm"
+  },
+  "the interface": {
+    "t": "interfacies",
+    "p": "n",
+    "source": "lm"
+  },
+  "the last": {
+    "t": "ultimus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the latest": {
+    "t": "novissimus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the next": {
+    "t": "proximus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the open": {
+    "t": "apertus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the original": {
+    "t": "originalis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the owner": {
+    "t": "dominus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the parent": {
+    "t": "genitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "the pull": {
+    "t": "trahere",
+    "p": "v",
+    "source": "lm"
+  },
+  "the remote": {
+    "t": "remotus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the repository": {
+    "t": "repositorium",
+    "p": "n",
+    "source": "lm"
+  },
+  "the secret": {
+    "t": "secretum",
+    "p": "n",
+    "source": "lm"
+  },
+  "the selected": {
+    "t": "electus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the service": {
+    "t": "servitium",
+    "p": "n",
+    "source": "lm"
+  },
+  "the software": {
+    "t": "software",
+    "p": "n",
+    "source": "lm"
+  },
+  "the submodule": {
+    "t": "submodulus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the tag": {
+    "t": "signum",
+    "p": "n",
+    "source": "lm"
+  },
+  "the team": {
+    "t": "cohors",
+    "p": "n",
+    "source": "lm"
+  },
+  "the terms": {
+    "t": "termini",
+    "p": "n",
+    "source": "lm"
+  },
+  "the toolbar": {
+    "t": "instrumentum",
+    "p": "n",
+    "source": "lm"
+  },
+  "the translation": {
+    "t": "translatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the use": {
+    "t": "usus",
+    "p": "n",
+    "source": "lm"
+  },
+  "the worktree": {
+    "t": "arboris operatio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "there are no": {
+    "t": "nulla sunt",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "these application": {
+    "t": "haec applicatio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "these changes": {
+    "t": "haec mutatio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this branch": {
+    "t": "haec rama",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this commit": {
+    "t": "haec committio",
+    "p": "n",
+    "source": "lm"
+  },
+  "this directory": {
+    "t": "hic directorium",
+    "p": "n",
+    "source": "lm"
+  },
+  "this email": {
+    "t": "haec epistola",
+    "p": "n",
+    "source": "lm"
+  },
+  "this email address": {
+    "t": "hoc epistolarum indicium",
+    "p": "n",
+    "source": "lm"
+  },
+  "this file": {
+    "t": "hic liber",
+    "p": "n",
+    "source": "lm"
+  },
+  "this fork": {
+    "t": "haec furca",
+    "p": "n",
+    "source": "lm"
+  },
+  "this issue": {
+    "t": "haec quaestio",
+    "p": "n",
+    "source": "lm"
+  },
+  "this message": {
+    "t": "haec nuntiatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "this path": {
+    "t": "hoc iter",
+    "p": "n",
+    "source": "lm"
+  },
+  "this provider": {
+    "t": "hic praebitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "this repeatedly": {
+    "t": "iterum iterumque",
+    "p": "adv",
+    "source": "lm"
+  },
+  "this repository": {
+    "t": "haec repositio",
+    "p": "n",
+    "source": "lm"
+  },
+  "this repository is": {
+    "t": "haec repositio est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this string": {
+    "t": "haec series litterarum",
+    "p": "n",
+    "source": "lm"
+  },
+  "this string has": {
+    "t": "haec series litterarum habet",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this submodule": {
+    "t": "hic submodulus",
+    "p": "n",
+    "source": "lm"
+  },
+  "time": {
+    "t": "tempus",
+    "p": "n",
+    "source": "lm"
+  },
+  "timeout": {
+    "t": "tempus",
+    "p": "n",
+    "source": "lm"
+  },
+  "to access": {
+    "t": "adire",
+    "p": "v",
+    "source": "lm"
+  },
+  "to add": {
+    "t": "addere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to cancel": {
+    "t": "annullare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to change": {
+    "t": "mutare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to choose": {
+    "t": "eligere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to commit": {
+    "t": "committere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to compare": {
+    "t": "comparare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to confirm": {
+    "t": "confirmare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to continue": {
+    "t": "persequi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to contribute": {
+    "t": "contribuere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to create": {
+    "t": "creare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to date": {
+    "t": "datare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to delete": {
+    "t": "delere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to discard": {
+    "t": "reiciere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to display": {
+    "t": "monstrare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to get": {
+    "t": "accipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to github": {
+    "t": "ad GitHub ire",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "to gitignore": {
+    "t": "in .gitignore ponere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "to grant": {
+    "t": "permittere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to launch": {
+    "t": "incipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to locate": {
+    "t": "reperire",
+    "p": "v",
+    "source": "lm"
+  },
+  "to match": {
+    "t": "aequare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to merge": {
+    "t": "iungere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to open": {
+    "t": "aperire",
+    "p": "v",
+    "source": "lm"
+  },
+  "to push": {
+    "t": "impellere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to remove": {
+    "t": "auferre",
+    "p": "v",
+    "source": "lm"
+  },
+  "to see": {
+    "t": "videre",
+    "p": "v",
+    "source": "lm"
+  },
+  "to sign": {
+    "t": "signare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to start": {
+    "t": "incipere",
+    "p": "v",
+    "source": "lm"
+  },
+  "to switch": {
+    "t": "commutare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to update": {
+    "t": "emendare",
+    "p": "v",
+    "source": "lm"
+  },
+  "to use": {
+    "t": "uti",
+    "p": "v",
+    "source": "lm"
+  },
+  "toggle": {
+    "t": "commutatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "token": {
+    "t": "signaculum",
+    "p": "n",
+    "source": "lm"
+  },
+  "token expiration": {
+    "t": "expiratio tokenis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "too large": {
+    "t": "nimis magnus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "tool": {
+    "t": "instrumentum",
+    "p": "n",
+    "source": "lm"
+  },
+  "toolbar": {
+    "t": "barra instrumentorum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "top": {
+    "t": "summus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "top of": {
+    "t": "summitum",
+    "p": "n",
+    "source": "lm"
+  },
+  "tracked": {
+    "t": "sequens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "tracked branch": {
+    "t": "ramus tractus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "tracker": {
+    "t": "sequitor",
+    "p": "n",
+    "source": "lm"
+  },
+  "trademarks": {
+    "t": "signa proprietatis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "translated": {
+    "t": "translatus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "translation": {
+    "t": "translatio",
+    "p": "n",
+    "source": "lm"
+  },
+  "translations": {
+    "t": "translationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "trust": {
+    "t": "fides",
+    "p": "n",
+    "source": "lm"
+  },
+  "trust the": {
+    "t": "fidem habere",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "try": {
+    "t": "conare",
+    "p": "v",
+    "source": "lm"
+  },
+  "try again": {
+    "t": "iterare",
+    "p": "v",
+    "source": "lm"
+  },
+  "tutorial": {
+    "t": "eruditio",
+    "source": "curated"
+  },
+  "unable to": {
+    "t": "inops esse",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "unable to open": {
+    "t": "apertio inops",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "undo": {
+    "t": "reverti",
+    "p": "v",
+    "source": "lm"
+  },
+  "undo commit": {
+    "t": "remittere commitum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "undone": {
+    "t": "reversus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unicode": {
+    "t": "unicebicus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unknown": {
+    "t": "incertus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unreachable": {
+    "t": "inaccessibilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unrecoverable": {
+    "t": "irreparabilis",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unrecoverable error": {
+    "t": "error irrecuperabilis",
+    "p": "n",
+    "source": "lm"
+  },
+  "untracked": {
+    "t": "non sequens",
+    "p": "adj",
+    "source": "lm"
+  },
+  "untrusted": {
+    "t": "infidus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "untrusted repositories": {
+    "t": "respositorya non credita",
+    "p": "n",
+    "source": "lm"
+  },
+  "update": {
+    "t": "nova versio",
+    "source": "curated"
+  },
+  "update existing": {
+    "t": "renovare existentia",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "update the": {
+    "t": "renovare",
+    "p": "v",
+    "source": "lm"
+  },
+  "updates": {
+    "t": "emendationes",
+    "p": "n",
+    "source": "lm"
+  },
+  "upstream": {
+    "t": "suprafluens",
+    "source": "curated"
+  },
+  "url": {
+    "t": "locus",
+    "p": "n",
+    "source": "lm"
+  },
+  "url or": {
+    "t": "url vel",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "usage": {
+    "t": "usus",
+    "p": "n",
+    "source": "lm"
+  },
+  "use": {
+    "t": "adhibere",
+    "p": "v",
+    "source": "lm"
+  },
+  "use a": {
+    "t": "uti",
+    "p": "v",
+    "source": "lm"
+  },
+  "use copilot": {
+    "t": "uti Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use git": {
+    "t": "uti Git",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use my": {
+    "t": "uti meum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use of": {
+    "t": "uti",
+    "p": "v",
+    "source": "lm"
+  },
+  "use the": {
+    "t": "uti",
+    "p": "v",
+    "source": "lm"
+  },
+  "use this": {
+    "t": "uti hoc",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "used": {
+    "t": "adhibitus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "user": {
+    "t": "user",
+    "p": "n",
+    "source": "lm"
+  },
+  "user on": {
+    "t": "homo in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "username": {
+    "t": "nomen_useris",
+    "p": "n",
+    "source": "lm"
+  },
+  "users": {
+    "t": "useri",
+    "p": "n",
+    "source": "lm"
+  },
+  "uses": {
+    "t": "adhibet",
+    "p": "v",
+    "source": "lm"
+  },
+  "using": {
+    "t": "adhibens",
+    "p": "adv",
+    "source": "lm"
+  },
+  "using github": {
+    "t": "GitHub uti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "valid": {
+    "t": "validus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "variables": {
+    "t": "variabiles",
+    "p": "n",
+    "source": "lm"
+  },
+  "version": {
+    "t": "versio",
+    "p": "n",
+    "source": "lm"
+  },
+  "version is": {
+    "t": "versio est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "version of": {
+    "t": "versio",
+    "p": "n",
+    "source": "lm"
+  },
+  "view": {
+    "t": "spectare",
+    "source": "curated"
+  },
+  "view branch": {
+    "t": "ramum spectare",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view branch on": {
+    "t": "ramum in",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view on": {
+    "t": "inspice",
+    "p": "v",
+    "source": "lm"
+  },
+  "view on github": {
+    "t": "inspice",
+    "p": "v",
+    "source": "lm"
+  },
+  "view pull": {
+    "t": "inspice petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view pull request": {
+    "t": "inspice petitionem",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "want to": {
+    "t": "cupio",
+    "p": "v",
+    "source": "lm"
+  },
+  "warning": {
+    "t": "monitio",
+    "source": "curated"
+  },
+  "we were unable": {
+    "t": "non potuimus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "website": {
+    "t": "site_webis",
+    "p": "n",
+    "source": "lm"
+  },
+  "welcome": {
+    "t": "benevenire",
+    "p": "v",
+    "source": "lm"
+  },
+  "welcome to": {
+    "t": "bene venias ad",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "welcome to github": {
+    "t": "bene venias ad GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "were unable": {
+    "t": "non potuimus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "when enabled": {
+    "t": "cum activum est",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "while": {
+    "t": "dum",
+    "p": "adv",
+    "source": "lm"
+  },
+  "whitespace": {
+    "t": "spatium_album",
+    "p": "n",
+    "source": "lm"
+  },
+  "whitespace changes": {
+    "t": "mutationes spatii albi",
+    "p": "n",
+    "source": "lm"
+  },
+  "will be created": {
+    "t": "creabitur",
+    "p": "v",
+    "source": "lm"
+  },
+  "will create": {
+    "t": "creabit",
+    "p": "v",
+    "source": "lm"
+  },
+  "will need": {
+    "t": "opus erit",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with caution": {
+    "t": "cum cautela",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with copilot": {
+    "t": "cum Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with github": {
+    "t": "cum GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with others": {
+    "t": "cum aliis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "within": {
+    "t": "intra",
+    "p": "adv",
+    "source": "lm"
+  },
+  "within the": {
+    "t": "intra",
+    "p": "adv",
+    "source": "lm"
+  },
+  "without opening": {
+    "t": "sine apertione",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "work": {
+    "t": "opus",
+    "p": "n",
+    "source": "lm"
+  },
+  "work on": {
+    "t": "labora super",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "work sign": {
+    "t": "signa laboris",
+    "p": "n",
+    "source": "lm"
+  },
+  "workflow": {
+    "t": "fluxus_operis",
+    "p": "n",
+    "source": "lm"
+  },
+  "worktree": {
+    "t": "laboris arbor",
+    "source": "curated"
+  },
+  "worktree failed": {
+    "t": "arbustum operis non est factum",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "worktree name": {
+    "t": "nomen arboris operis",
+    "p": "n",
+    "source": "lm"
+  },
+  "worktrees": {
+    "t": "arbores_operae",
+    "p": "n",
+    "source": "lm"
+  },
+  "would you like": {
+    "t": "cupisne",
+    "p": "v",
+    "source": "lm"
+  },
+  "write": {
+    "t": "scribere",
+    "p": "v",
+    "source": "lm"
+  },
+  "written": {
+    "t": "scriptus",
+    "p": "adj",
+    "source": "lm"
+  },
+  "yet": {
+    "t": "hactenus",
+    "p": "adv",
+    "source": "lm"
+  },
+  "you agree": {
+    "t": "convenis",
+    "p": "v",
+    "source": "lm"
+  },
+  "you back": {
+    "t": "revertis",
+    "p": "v",
+    "source": "lm"
+  },
+  "you can try": {
+    "t": "potes conare",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you encounter": {
+    "t": "incurris",
+    "p": "v",
+    "source": "lm"
+  },
+  "you have changes": {
+    "t": "muta habes",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you like": {
+    "t": "cupis",
+    "p": "v",
+    "source": "lm"
+  },
+  "you need": {
+    "t": "indiges",
+    "p": "v",
+    "source": "lm"
+  },
+  "you sure": {
+    "t": "certus es",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you trust": {
+    "t": "fidem habes",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you want": {
+    "t": "cupis",
+    "p": "v",
+    "source": "lm"
+  },
+  "your account": {
+    "t": "accens tuus",
+    "p": "n",
+    "source": "lm"
+  },
+  "your branch": {
+    "t": "ramus tuus",
+    "p": "n",
+    "source": "lm"
+  },
+  "your browser": {
+    "t": "navigatior tuus",
+    "p": "n",
+    "source": "lm"
+  },
+  "your changes": {
+    "t": "muta tua",
+    "p": "n",
+    "source": "lm"
+  },
+  "your current": {
+    "t": "praesens tuum",
+    "p": "adj",
+    "source": "lm"
+  },
+  "your file": {
+    "t": "fasciculus tuus",
+    "p": "n",
+    "source": "lm"
+  },
+  "your github": {
+    "t": "GitHub tuus",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "your global": {
+    "t": "configuratio globalis tua",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "your local": {
+    "t": "machina tua",
+    "p": "n",
+    "source": "lm"
+  },
+  "your machine": {
+    "t": "machina tua",
+    "p": "n",
+    "source": "lm"
+  },
+  "your repositories": {
+    "t": "repositoria tua",
+    "p": "n",
+    "source": "lm"
+  },
+  "your repository": {
+    "t": "repositorium tuum",
+    "p": "n",
+    "source": "lm"
+  },
+  "your selection": {
+    "t": "electio tua",
+    "p": "n",
+    "source": "lm"
+  },
+  "your system": {
+    "t": "sistema tuum",
+    "p": "n",
+    "source": "lm"
+  },
+  "your use": {
+    "t": "usus tuus",
+    "p": "n",
+    "source": "lm"
+  },
+  "zoom": {
+    "t": "zuumare",
+    "p": "v",
+    "source": "lm"
+  }
+}

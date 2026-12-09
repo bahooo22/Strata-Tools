@@ -1,0 +1,5713 @@
+{
+  "a branch": {
+    "t": "ramo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a commit": {
+    "t": "komito",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a file": {
+    "t": "dosiero",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a fork": {
+    "t": "forko",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a git": {
+    "t": "Git-repozejo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a language": {
+    "t": "lingvo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a local": {
+    "t": "loka",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a merge": {
+    "t": "kunfandiĝo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a new": {
+    "t": "nova",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a newer": {
+    "t": "pli nova",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a newer build": {
+    "t": "pli nova versio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "a pull": {
+    "t": "petro",
+    "p": "n",
+    "source": "lm"
+  },
+  "a repository": {
+    "t": "reposejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "a translation": {
+    "t": "traduko",
+    "p": "n",
+    "source": "lm"
+  },
+  "a valid": {
+    "t": "valida",
+    "p": "adj",
+    "source": "lm"
+  },
+  "ability": {
+    "t": "kapablo",
+    "p": "n",
+    "source": "lm"
+  },
+  "ability to": {
+    "t": "kapablo por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "able": {
+    "t": "kapabla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "able to": {
+    "t": "kapabla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "abort": {
+    "t": "aborti",
+    "p": "v",
+    "source": "lm"
+  },
+  "about": {
+    "t": "pri",
+    "source": "curated"
+  },
+  "access": {
+    "t": "aliri",
+    "p": "v",
+    "source": "lm"
+  },
+  "access to": {
+    "t": "aliro al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "access your": {
+    "t": "aliri vian",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "account": {
+    "t": "konto",
+    "source": "curated"
+  },
+  "account to": {
+    "t": "aliri vian",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "accounts": {
+    "t": "kontoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "active": {
+    "t": "aktiva",
+    "p": "adj",
+    "source": "lm"
+  },
+  "active resizable": {
+    "t": "aktiva redimensionebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "add": {
+    "t": "aldoni",
+    "p": "v",
+    "source": "lm"
+  },
+  "add a": {
+    "t": "aldoni",
+    "p": "v",
+    "source": "lm"
+  },
+  "add an": {
+    "t": "aldoni",
+    "p": "v",
+    "source": "lm"
+  },
+  "add local": {
+    "t": "aldoni lokan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "add repository": {
+    "t": "aldoni repozitorion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "add to": {
+    "t": "aldoni al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "added": {
+    "t": "aldonita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "added as": {
+    "t": "aldonita kiel",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "added to": {
+    "t": "aldonita al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "adding": {
+    "t": "aldonado",
+    "p": "n",
+    "source": "lm"
+  },
+  "adding untrusted": {
+    "t": "aldoni nesekurigitan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "address": {
+    "t": "adreso",
+    "p": "n",
+    "source": "lm"
+  },
+  "administrator": {
+    "t": "administranto",
+    "p": "n",
+    "source": "lm"
+  },
+  "advanced": {
+    "t": "avangarda",
+    "p": "adj",
+    "source": "lm"
+  },
+  "after": {
+    "t": "post",
+    "p": "adv",
+    "source": "lm"
+  },
+  "after s": {
+    "t": "post s",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "agree": {
+    "t": "akcepti",
+    "p": "v",
+    "source": "lm"
+  },
+  "agreement": {
+    "t": "konsento",
+    "p": "n",
+    "source": "lm"
+  },
+  "agreement between": {
+    "t": "interkonsento inter",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "agreements": {
+    "t": "konsentoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "ahead": {
+    "t": "antaŭe",
+    "p": "adv",
+    "source": "lm"
+  },
+  "ahead of": {
+    "t": "antaŭe de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "ai": {
+    "t": "artificiala inteligenteco",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "ai credits": {
+    "t": "artificiaj kreditoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "alias": {
+    "t": "aliulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "all changes": {
+    "t": "ĉiuj ŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "all checks": {
+    "t": "ĉiuj kontroloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "all commits": {
+    "t": "ĉiuj komitoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "allow": {
+    "t": "permesi",
+    "p": "v",
+    "source": "lm"
+  },
+  "allowed": {
+    "t": "permesita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "allows": {
+    "t": "permesas",
+    "p": "v",
+    "source": "lm"
+  },
+  "allows you": {
+    "t": "permesas al vi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "already exists": {
+    "t": "jam ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "already up": {
+    "t": "jam aktualiĝis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "always available": {
+    "t": "ĉiam disponebla",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "always available in": {
+    "t": "ĉiam disponebla en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "always use": {
+    "t": "ĉiam uzu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "always use copilot": {
+    "t": "ĉiam uzu Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "amend": {
+    "t": "amendi",
+    "source": "curated"
+  },
+  "an account": {
+    "t": "konto",
+    "p": "n",
+    "source": "lm"
+  },
+  "an editor": {
+    "t": "redaktilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "an exception": {
+    "t": "ekscupo",
+    "p": "n",
+    "source": "lm"
+  },
+  "an existing": {
+    "t": "ekzistanta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "ancestry": {
+    "t": "origino",
+    "p": "n",
+    "source": "lm"
+  },
+  "ancestry path": {
+    "t": "patrara vojo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and collaborate": {
+    "t": "kaj kunlaboru",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and commit": {
+    "t": "kaj komitu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and conditions": {
+    "t": "kaj kondiĉoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and contact": {
+    "t": "kaj kontaktu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and continue": {
+    "t": "kaj daŭrigu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and github": {
+    "t": "kaj GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and merge": {
+    "t": "kaj kunfandu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and open": {
+    "t": "kaj malfermu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and restart": {
+    "t": "kaj restartigu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and select": {
+    "t": "kaj elektu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "and try": {
+    "t": "kaj provu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "another": {
+    "t": "alia",
+    "p": "adj",
+    "source": "lm"
+  },
+  "another user": {
+    "t": "alia uzanto",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "anthropic": {
+    "t": "Anthropic",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "anyway": {
+    "t": "tamen",
+    "p": "adv",
+    "source": "lm"
+  },
+  "api": {
+    "t": "API",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "api key": {
+    "t": "API-suro",
+    "p": "n",
+    "source": "lm"
+  },
+  "app": {
+    "t": "aplikaĵo",
+    "p": "n",
+    "source": "lm"
+  },
+  "appear": {
+    "t": "aperi",
+    "p": "v",
+    "source": "lm"
+  },
+  "appear to": {
+    "t": "ŝajnas esti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "appears to": {
+    "t": "ŝajnas esti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "applicable": {
+    "t": "aplikinda",
+    "p": "adj",
+    "source": "lm"
+  },
+  "application": {
+    "t": "aplikado",
+    "p": "n",
+    "source": "lm"
+  },
+  "application terms": {
+    "t": "aplikaciaj kondiĉoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "applications": {
+    "t": "aplikaĵoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "applications folder": {
+    "t": "dosierujo de aplikaĵoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "applied": {
+    "t": "aplikita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "apply": {
+    "t": "apliki",
+    "p": "v",
+    "source": "lm"
+  },
+  "applying": {
+    "t": "aplikante",
+    "p": "adv",
+    "source": "lm"
+  },
+  "are using": {
+    "t": "uzas",
+    "p": "v",
+    "source": "lm"
+  },
+  "are you sure": {
+    "t": "ĉu vi certas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "arguments": {
+    "t": "argumentoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "associated": {
+    "t": "asociita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "at work": {
+    "t": "en la laboro",
+    "p": "adv",
+    "source": "lm"
+  },
+  "atom": {
+    "t": "Atom",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "attempt": {
+    "t": "tenti",
+    "p": "v",
+    "source": "lm"
+  },
+  "attribution": {
+    "t": "atribuado",
+    "p": "n",
+    "source": "lm"
+  },
+  "authentication": {
+    "t": "aŭtentigo",
+    "p": "n",
+    "source": "lm"
+  },
+  "author": {
+    "t": "aŭtoro",
+    "p": "n",
+    "source": "lm"
+  },
+  "automatically execute": {
+    "t": "aŭtomate ekzekuti",
+    "p": "v",
+    "source": "lm"
+  },
+  "available": {
+    "t": "havebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "available for": {
+    "t": "disponebla por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "available in": {
+    "t": "disponebla en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "avatar": {
+    "t": "avataro",
+    "p": "n",
+    "source": "lm"
+  },
+  "azure": {
+    "t": "Azure",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "back": {
+    "t": "reiri",
+    "p": "v",
+    "source": "lm"
+  },
+  "back to": {
+    "t": "reveni al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "base": {
+    "t": "bazo",
+    "p": "n",
+    "source": "lm"
+  },
+  "base url": {
+    "t": "baza URL",
+    "p": "n",
+    "source": "lm"
+  },
+  "based": {
+    "t": "bazita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "based on": {
+    "t": "baziĝanta sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "be able": {
+    "t": "povi",
+    "p": "v",
+    "source": "lm"
+  },
+  "be added": {
+    "t": "esti aldonita",
+    "p": "v",
+    "source": "lm"
+  },
+  "be based": {
+    "t": "baziĝi sur",
+    "p": "v",
+    "source": "lm"
+  },
+  "be committed": {
+    "t": "esti komitita",
+    "p": "v",
+    "source": "lm"
+  },
+  "be created": {
+    "t": "esti kreita",
+    "p": "v",
+    "source": "lm"
+  },
+  "be displayed": {
+    "t": "montriĝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "be installed": {
+    "t": "instaliĝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "be owned": {
+    "t": "posediĝi de",
+    "p": "v",
+    "source": "lm"
+  },
+  "be removed": {
+    "t": "esti forigita",
+    "p": "v",
+    "source": "lm"
+  },
+  "be unrecoverable": {
+    "t": "esti ne rekuperigebla",
+    "p": "v",
+    "source": "lm"
+  },
+  "bearer": {
+    "t": "portanto",
+    "p": "n",
+    "source": "lm"
+  },
+  "bearer token": {
+    "t": "portema jetono",
+    "p": "n",
+    "source": "lm"
+  },
+  "because": {
+    "t": "pro tio ke",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "been replaced": {
+    "t": "estis anstataŭigita",
+    "p": "v",
+    "source": "lm"
+  },
+  "been reported": {
+    "t": "raportita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "behalf": {
+    "t": "por",
+    "p": "prep",
+    "source": "lm"
+  },
+  "behalf of": {
+    "t": "de la nomo de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "behind": {
+    "t": "malantaŭe",
+    "p": "adv",
+    "source": "lm"
+  },
+  "between": {
+    "t": "inter",
+    "p": "prep",
+    "source": "lm"
+  },
+  "between you": {
+    "t": "inter vi kaj mi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "billing": {
+    "t": "pagado",
+    "p": "n",
+    "source": "lm"
+  },
+  "binary file": {
+    "t": "binara dosiero",
+    "source": "curated"
+  },
+  "branch": {
+    "t": "branĉo",
+    "source": "curated"
+  },
+  "branch and": {
+    "t": "ramo kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch from": {
+    "t": "ramo el",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch is": {
+    "t": "la nuna ramo estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch list": {
+    "t": "listo de branĉoj",
+    "source": "curated"
+  },
+  "branch name": {
+    "t": "nomo de la ramo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch on": {
+    "t": "ramo en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch to": {
+    "t": "ramon al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branch will": {
+    "t": "la nova ramo estos",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "branches": {
+    "t": "ramoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "bring": {
+    "t": "porti",
+    "p": "v",
+    "source": "lm"
+  },
+  "browser": {
+    "t": "retumilo",
+    "source": "curated"
+  },
+  "build": {
+    "t": "kompilaĵo",
+    "source": "curated"
+  },
+  "build of": {
+    "t": "kompilaĵo de",
+    "source": "curated"
+  },
+  "built": {
+    "t": "konstruita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "button": {
+    "t": "butono",
+    "p": "n",
+    "source": "lm"
+  },
+  "by another": {
+    "t": "de alia uzanto",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "by hyphens": {
+    "t": "per krucetoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "bypass": {
+    "t": "salti",
+    "p": "v",
+    "source": "lm"
+  },
+  "bypass them": {
+    "t": "salti ilin",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can add": {
+    "t": "eblas aldoni",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can bypass": {
+    "t": "eblas salti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can reveal": {
+    "t": "eblas montri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "can try": {
+    "t": "eblas provi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "cancel": {
+    "t": "nuligi",
+    "source": "curated"
+  },
+  "cannot be": {
+    "t": "ne eblas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "caution": {
+    "t": "prudente",
+    "p": "adv",
+    "source": "lm"
+  },
+  "change": {
+    "t": "ŝanĝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "changed": {
+    "t": "ŝanĝita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "changed files": {
+    "t": "modifitaj dosieroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "changes": {
+    "t": "ŝanĝoj",
+    "source": "curated"
+  },
+  "changes and": {
+    "t": "ŝanĝoj kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes from": {
+    "t": "ŝanĝoj el",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes in": {
+    "t": "ŝanĝoj en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes on": {
+    "t": "ŝanĝoj sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes that": {
+    "t": "ŝanĝoj, kiuj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes to": {
+    "t": "ŝanĝoj al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "changes will": {
+    "t": "ŝanĝoj estos",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "characters": {
+    "t": "karakteroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "characters have": {
+    "t": "karakteroj estis anstataŭigitaj per ciferaj signoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check": {
+    "t": "kontroli",
+    "p": "v",
+    "source": "lm"
+  },
+  "check for": {
+    "t": "kontroli por ĝisdatigoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check out": {
+    "t": "elĉeki",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "check run": {
+    "t": "ekzameno",
+    "source": "curated"
+  },
+  "check that": {
+    "t": "kontroli, ke",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checked": {
+    "t": "kontrolita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "checked out": {
+    "t": "elĉekita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "checking": {
+    "t": "kontrolo",
+    "p": "n",
+    "source": "lm"
+  },
+  "checking for": {
+    "t": "kontrolado de ĝisdatigoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checking out": {
+    "t": "elĉekado",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checkout": {
+    "t": "ekŝaltado",
+    "p": "n",
+    "source": "lm"
+  },
+  "checkout commit": {
+    "t": "elĉeki komiton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "checks": {
+    "t": "kontroloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "checks that": {
+    "t": "kontroloj, ke",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "choice": {
+    "t": "elekto",
+    "p": "n",
+    "source": "lm"
+  },
+  "choose": {
+    "t": "elekti",
+    "p": "v",
+    "source": "lm"
+  },
+  "choose a": {
+    "t": "elekti",
+    "p": "v",
+    "source": "lm"
+  },
+  "click": {
+    "t": "klaki",
+    "p": "v",
+    "source": "lm"
+  },
+  "clone": {
+    "t": "kloni",
+    "source": "curated"
+  },
+  "clone a": {
+    "t": "kloni",
+    "p": "v",
+    "source": "lm"
+  },
+  "clone a repository": {
+    "t": "kloni reponitorion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "close": {
+    "t": "fermi",
+    "source": "curated"
+  },
+  "code": {
+    "t": "kodo",
+    "p": "n",
+    "source": "lm"
+  },
+  "collaborate": {
+    "t": "kunlabori",
+    "p": "v",
+    "source": "lm"
+  },
+  "collaborate with": {
+    "t": "kunlabori kun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "collaborating": {
+    "t": "kunlaborado",
+    "p": "n",
+    "source": "lm"
+  },
+  "collaborator": {
+    "t": "kunlaboranto",
+    "source": "curated"
+  },
+  "collapse": {
+    "t": "malfermi",
+    "p": "v",
+    "source": "lm"
+  },
+  "command": {
+    "t": "komandoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "command line": {
+    "t": "komandlinio",
+    "p": "n",
+    "source": "lm"
+  },
+  "comments": {
+    "t": "kommentoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit": {
+    "t": "komito",
+    "source": "curated"
+  },
+  "commit are": {
+    "t": "komitoj estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit details": {
+    "t": "detaloj de komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit from": {
+    "t": "komito de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit in": {
+    "t": "komito en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit message": {
+    "t": "komita mesaĝo",
+    "source": "curated"
+  },
+  "commit messages": {
+    "t": "mesaĝoj de komitoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit summary": {
+    "t": "resumo de komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "commit these": {
+    "t": "komiti tiujn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commit to": {
+    "t": "transpreni al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commits": {
+    "t": "komitadoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "commits from": {
+    "t": "komitoj de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commits on": {
+    "t": "komitoj sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "commits to": {
+    "t": "alifaruigi al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "committed": {
+    "t": "komititaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "committing": {
+    "t": "komitadon",
+    "p": "adv",
+    "source": "lm"
+  },
+  "committing changes": {
+    "t": "komitado de ŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "compare": {
+    "t": "kondiĉi",
+    "p": "v",
+    "source": "lm"
+  },
+  "completed": {
+    "t": "kompletigitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "conditions": {
+    "t": "kondiĉoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "config": {
+    "t": "konfiguracio",
+    "p": "n",
+    "source": "lm"
+  },
+  "configuration": {
+    "t": "konfiguracio",
+    "p": "n",
+    "source": "lm"
+  },
+  "configure": {
+    "t": "konfiguri",
+    "p": "v",
+    "source": "lm"
+  },
+  "configure custom": {
+    "t": "konfiguri propran",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "configured": {
+    "t": "konfigurita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "configured in": {
+    "t": "konfigurita en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "configured to": {
+    "t": "konfigurita al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "confirm": {
+    "t": "konfirmi",
+    "p": "v",
+    "source": "lm"
+  },
+  "conflict": {
+    "t": "konflikto",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflict resolution": {
+    "t": "solvo de konfliktoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicted": {
+    "t": "konfliktaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "conflicted files": {
+    "t": "konfliktaj dosieroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicts": {
+    "t": "konfliktoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "conflicts to": {
+    "t": "solvi konfliktojn por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "contact": {
+    "t": "kontakti",
+    "p": "v",
+    "source": "lm"
+  },
+  "contact github": {
+    "t": "kontakti GitHub-servon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "contains": {
+    "t": "enhavas",
+    "p": "v",
+    "source": "lm"
+  },
+  "context": {
+    "t": "kunteksto",
+    "p": "n",
+    "source": "lm"
+  },
+  "continue": {
+    "t": "daŭrigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "contribute": {
+    "t": "kontribui",
+    "p": "v",
+    "source": "lm"
+  },
+  "contribute to": {
+    "t": "kontribui al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copied": {
+    "t": "kopitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "copilot": {
+    "t": "GitHub Copilot",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "copilot in": {
+    "t": "Copilot en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copilot license": {
+    "t": "licenco de Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "copilot settings": {
+    "t": "agordo de Copilot",
+    "p": "n",
+    "source": "lm"
+  },
+  "copy": {
+    "t": "kopi",
+    "p": "v",
+    "source": "lm"
+  },
+  "copy relative": {
+    "t": "kopii relativan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy repo": {
+    "t": "kopii reponomon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy the": {
+    "t": "kopii la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy the full": {
+    "t": "kopii la tutan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "copy worktree": {
+    "t": "kopii nomon de laborarbo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "could run": {
+    "t": "eblus lanĉi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create": {
+    "t": "krei",
+    "source": "curated"
+  },
+  "create a": {
+    "t": "krei novan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create a new": {
+    "t": "krei novan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create branch": {
+    "t": "krei ŝanĝobrandon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create pull": {
+    "t": "krei peton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create pull request": {
+    "t": "krei peton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "create repository": {
+    "t": "krei repon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "created": {
+    "t": "kreitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "created as": {
+    "t": "kreiita kiel",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "created at": {
+    "t": "kreita ĉe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "creating": {
+    "t": "kreado",
+    "p": "v",
+    "source": "lm"
+  },
+  "creating a": {
+    "t": "kreado de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "credentials": {
+    "t": "kredoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "credits": {
+    "t": "kreditoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "current": {
+    "t": "nuntempa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "current branch": {
+    "t": "nuntempa branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "current repository": {
+    "t": "nuntempa deponejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "current worktree": {
+    "t": "nuntempa laborarbo",
+    "p": "n",
+    "source": "lm"
+  },
+  "currently checked": {
+    "t": "nuntempe kontrolita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "custom": {
+    "t": "propra",
+    "p": "adj",
+    "source": "lm"
+  },
+  "custom provider": {
+    "t": "providanto de propra API",
+    "p": "n",
+    "source": "lm"
+  },
+  "damages": {
+    "t": "damaĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "data": {
+    "t": "datenoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "date": {
+    "t": "dato",
+    "p": "n",
+    "source": "lm"
+  },
+  "date with": {
+    "t": "datumita kun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "default": {
+    "t": "defaŭlta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "default branch": {
+    "t": "defaŭlta branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "delete": {
+    "t": "forstribi",
+    "source": "curated"
+  },
+  "delete the": {
+    "t": "forigi la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "delete worktree": {
+    "t": "forigi laborarbon",
+    "p": "v",
+    "source": "lm"
+  },
+  "deleted": {
+    "t": "forigitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "deleting": {
+    "t": "forigo",
+    "p": "n",
+    "source": "lm"
+  },
+  "description": {
+    "t": "priskribo",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop": {
+    "t": "komputila",
+    "p": "adj",
+    "source": "lm"
+  },
+  "desktop has": {
+    "t": "GitHub Desktop havas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop is": {
+    "t": "GitHub Desktop estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop issue": {
+    "t": "problemo de GitHub Desktop",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop permission": {
+    "t": "permeso de GitHub Desktop",
+    "p": "n",
+    "source": "lm"
+  },
+  "desktop to": {
+    "t": "transloki GitHub Desktop al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "desktop will": {
+    "t": "GitHub Desktop faros",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "detached": {
+    "t": "senligita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "detached head": {
+    "t": "senbranĉa stato",
+    "p": "n",
+    "source": "lm"
+  },
+  "details": {
+    "t": "detaloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "detected": {
+    "t": "detektita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "detected from": {
+    "t": "detektita de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "development": {
+    "t": "evoluo",
+    "p": "n",
+    "source": "lm"
+  },
+  "dialog": {
+    "t": "fenestro",
+    "p": "n",
+    "source": "lm"
+  },
+  "diff": {
+    "t": "diferenco",
+    "source": "curated"
+  },
+  "different": {
+    "t": "diferenca",
+    "p": "adj",
+    "source": "lm"
+  },
+  "directly": {
+    "t": "direkte",
+    "p": "adv",
+    "source": "lm"
+  },
+  "directly could": {
+    "t": "malfermi ĝin rekte povas lanĉi programon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory": {
+    "t": "dosierujo",
+    "p": "n",
+    "source": "lm"
+  },
+  "directory appears": {
+    "t": "la direktorio ŝajnas esti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory in": {
+    "t": "la direktorio troviĝas en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "directory you": {
+    "t": "la direktorio, kiun vi elektis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "disabled": {
+    "t": "malaktivigita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "discard": {
+    "t": "forĵeti",
+    "source": "curated"
+  },
+  "discard all": {
+    "t": "forigi ĉiujn ŝanĝojn",
+    "p": "v",
+    "source": "lm"
+  },
+  "discard changes": {
+    "t": "forĵetu ŝanĝojn",
+    "p": "v",
+    "source": "lm"
+  },
+  "discarding": {
+    "t": "forĵetado",
+    "p": "n",
+    "source": "lm"
+  },
+  "disk": {
+    "t": "disko",
+    "p": "n",
+    "source": "lm"
+  },
+  "dismiss": {
+    "t": "kaŝi",
+    "source": "curated"
+  },
+  "display": {
+    "t": "montrado",
+    "p": "n",
+    "source": "lm"
+  },
+  "displayed": {
+    "t": "montrataj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "do not show": {
+    "t": "ne montru",
+    "p": "v",
+    "source": "lm"
+  },
+  "do you want": {
+    "t": "ĉu vi volas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "documentation": {
+    "t": "dokumentado",
+    "p": "n",
+    "source": "lm"
+  },
+  "done": {
+    "t": "Finita",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "download": {
+    "t": "Elŝuti",
+    "p": "v",
+    "source": "lm"
+  },
+  "drag": {
+    "t": "Tragi",
+    "p": "v",
+    "source": "lm"
+  },
+  "e": {
+    "t": "Eksi",
+    "p": "v",
+    "source": "lm"
+  },
+  "edit": {
+    "t": "Redakti",
+    "p": "v",
+    "source": "lm"
+  },
+  "editor": {
+    "t": "redaktilo",
+    "source": "curated"
+  },
+  "either": {
+    "t": "aŭ",
+    "p": "adv",
+    "source": "lm"
+  },
+  "email": {
+    "t": "Retpoŝto",
+    "p": "n",
+    "source": "lm"
+  },
+  "email address": {
+    "t": "retpoŝta adreso",
+    "p": "n",
+    "source": "lm"
+  },
+  "empty": {
+    "t": "malplena",
+    "p": "adj",
+    "source": "lm"
+  },
+  "enable": {
+    "t": "Ebligi",
+    "p": "v",
+    "source": "lm"
+  },
+  "enabled": {
+    "t": "ebligita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "encounter": {
+    "t": "renkonti",
+    "p": "v",
+    "source": "lm"
+  },
+  "encounter this": {
+    "t": "renkonti tion",
+    "p": "v",
+    "source": "lm"
+  },
+  "encountered": {
+    "t": "renkontita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "encountered an": {
+    "t": "renkontis eraron",
+    "p": "v",
+    "source": "lm"
+  },
+  "end": {
+    "t": "fino",
+    "p": "n",
+    "source": "lm"
+  },
+  "enter": {
+    "t": "enmeti",
+    "p": "v",
+    "source": "lm"
+  },
+  "enter a": {
+    "t": "enmetu",
+    "p": "v",
+    "source": "lm"
+  },
+  "enter to": {
+    "t": "premu Enter por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "enterprise": {
+    "t": "Enterprise",
+    "p": "n",
+    "source": "lm"
+  },
+  "enterprise at": {
+    "t": "uzas GitHub Enterprise ĉe la laboro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "environment": {
+    "t": "medio",
+    "p": "n",
+    "source": "lm"
+  },
+  "environment variables": {
+    "t": "variabloj de la medio",
+    "p": "n",
+    "source": "lm"
+  },
+  "error": {
+    "t": "eraro",
+    "source": "curated"
+  },
+  "escape": {
+    "t": "forfuĝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "escape to": {
+    "t": "premu Esc por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "example": {
+    "t": "ekzemplo",
+    "p": "n",
+    "source": "lm"
+  },
+  "exceeded": {
+    "t": "superlimita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "exception": {
+    "t": "ekscipo",
+    "p": "n",
+    "source": "lm"
+  },
+  "exception for": {
+    "t": "ekscipo por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "excluded": {
+    "t": "ekskludita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "executable": {
+    "t": "ekzekutebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "execute": {
+    "t": "ekzekuti",
+    "p": "v",
+    "source": "lm"
+  },
+  "execute files": {
+    "t": "ekzekutu dosierojn",
+    "p": "v",
+    "source": "lm"
+  },
+  "exist": {
+    "t": "ekzistas",
+    "p": "v",
+    "source": "lm"
+  },
+  "exist on": {
+    "t": "ekzistas sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "existing": {
+    "t": "ekzistanta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "existing repository": {
+    "t": "ekzistanta reponitorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "exists": {
+    "t": "ekzistas",
+    "p": "v",
+    "source": "lm"
+  },
+  "exit": {
+    "t": "eliri",
+    "p": "v",
+    "source": "lm"
+  },
+  "exit tutorial": {
+    "t": "forlasi la lecionaron",
+    "p": "v",
+    "source": "lm"
+  },
+  "expand": {
+    "t": "etendi",
+    "p": "v",
+    "source": "lm"
+  },
+  "expected": {
+    "t": "atendata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "expiration": {
+    "t": "ekspiraĵo",
+    "p": "n",
+    "source": "lm"
+  },
+  "expiry": {
+    "t": "ekspiro",
+    "p": "n",
+    "source": "lm"
+  },
+  "explorer": {
+    "t": "Esplorilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "external": {
+    "t": "ekstera",
+    "p": "adj",
+    "source": "lm"
+  },
+  "external editor": {
+    "t": "ekstera redaktilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "failed": {
+    "t": "malsukcesinta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "failed checks": {
+    "t": "malreĝis kontroloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "failed to": {
+    "t": "ne sukcesis",
+    "p": "v",
+    "source": "lm"
+  },
+  "fails": {
+    "t": "ne sukcesas",
+    "p": "v",
+    "source": "lm"
+  },
+  "feature": {
+    "t": "funkcio",
+    "p": "n",
+    "source": "lm"
+  },
+  "features": {
+    "t": "funkcioj",
+    "p": "n",
+    "source": "lm"
+  },
+  "fetch": {
+    "t": "preni",
+    "source": "curated"
+  },
+  "field": {
+    "t": "kampo",
+    "p": "n",
+    "source": "lm"
+  },
+  "file": {
+    "t": "dosiero",
+    "source": "curated"
+  },
+  "file already": {
+    "t": "dosiero jam ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file does": {
+    "t": "dosiero ne ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file does not": {
+    "t": "dosiero ne ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file explorer": {
+    "t": "Dosierumilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "file from": {
+    "t": "dosiero el",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file in": {
+    "t": "malfermu dosieron en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file is": {
+    "t": "dosiero estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "file list": {
+    "t": "listo de dosieroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "file manager": {
+    "t": "dosieradministrilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "file path": {
+    "t": "vojo al dosiero",
+    "p": "n",
+    "source": "lm"
+  },
+  "files": {
+    "t": "dosieroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "files in": {
+    "t": "dosieroj en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "files to": {
+    "t": "dosieroj por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "filter": {
+    "t": "filtrilo",
+    "source": "curated"
+  },
+  "filters": {
+    "t": "filtroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "find": {
+    "t": "serĉi",
+    "p": "v",
+    "source": "lm"
+  },
+  "find that": {
+    "t": "trovi tion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "finder": {
+    "t": "Serĉilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "finished": {
+    "t": "finita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "first be": {
+    "t": "unue esti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "folder": {
+    "t": "dosierujo",
+    "source": "curated"
+  },
+  "following": {
+    "t": "sekvaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "for example": {
+    "t": "ekzemple",
+    "p": "adv",
+    "source": "lm"
+  },
+  "for updates": {
+    "t": "por ĝisdatigoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "force": {
+    "t": "forigi blokon",
+    "p": "v",
+    "source": "lm"
+  },
+  "force push": {
+    "t": "forta puŝo",
+    "source": "curated"
+  },
+  "fork": {
+    "t": "forko",
+    "source": "curated"
+  },
+  "fork is": {
+    "t": "forko estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "form": {
+    "t": "formo",
+    "p": "n",
+    "source": "lm"
+  },
+  "format": {
+    "t": "formo",
+    "p": "n",
+    "source": "lm"
+  },
+  "found": {
+    "t": "trovitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "found and": {
+    "t": "trovita kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "free": {
+    "t": "senpaga",
+    "p": "adj",
+    "source": "lm"
+  },
+  "from commit": {
+    "t": "de komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "from github": {
+    "t": "de GitHub",
+    "p": "n",
+    "source": "lm"
+  },
+  "full": {
+    "t": "plena ekrano",
+    "p": "n",
+    "source": "lm"
+  },
+  "full sha": {
+    "t": "plena SHA",
+    "p": "n",
+    "source": "lm"
+  },
+  "generate": {
+    "t": "generi",
+    "p": "v",
+    "source": "lm"
+  },
+  "generate commit": {
+    "t": "generi komiton",
+    "p": "v",
+    "source": "lm"
+  },
+  "generate commit message": {
+    "t": "generi mesaĝon de komito",
+    "p": "v",
+    "source": "lm"
+  },
+  "generated": {
+    "t": "generita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "generating": {
+    "t": "generanta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "generating commit": {
+    "t": "generado de komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "get": {
+    "t": "akiri",
+    "p": "v",
+    "source": "lm"
+  },
+  "get access": {
+    "t": "akiri aliron",
+    "p": "v",
+    "source": "lm"
+  },
+  "get started": {
+    "t": "komenci",
+    "p": "v",
+    "source": "lm"
+  },
+  "git": {
+    "t": "Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "git config": {
+    "t": "Git-konfiguro",
+    "p": "n",
+    "source": "lm"
+  },
+  "git configuration": {
+    "t": "Git-konfigurado",
+    "p": "n",
+    "source": "lm"
+  },
+  "git is": {
+    "t": "Git estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "git lfs": {
+    "t": "Git LFS",
+    "p": "n",
+    "source": "lm"
+  },
+  "git repository": {
+    "t": "Git-repozitorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "git settings": {
+    "t": "agordo de Git",
+    "p": "n",
+    "source": "lm"
+  },
+  "github": {
+    "t": "GitHub",
+    "p": "n",
+    "source": "lm"
+  },
+  "github and": {
+    "t": "GitHub kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github copilot": {
+    "t": "GitHub Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github desktop": {
+    "t": "GitHub Desktop",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github desktop has": {
+    "t": "GitHub Desktop ne havas permeson montri anoncojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github desktop is": {
+    "t": "GitHub Desktop estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github enterprise": {
+    "t": "GitHub Enterprise",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github for": {
+    "t": "GitHub por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github to": {
+    "t": "GitHub al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github will": {
+    "t": "GitHub faros",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "github you": {
+    "t": "GitHub vi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "gitignore": {
+    "t": ".gitignore",
+    "p": "n",
+    "source": "lm"
+  },
+  "global": {
+    "t": "globa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "global git": {
+    "t": "globa Git-konfiguro",
+    "p": "n",
+    "source": "lm"
+  },
+  "go": {
+    "t": "ir",
+    "p": "v",
+    "source": "lm"
+  },
+  "go to": {
+    "t": "iri al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "grant": {
+    "t": "doni permeson",
+    "p": "v",
+    "source": "lm"
+  },
+  "grant github": {
+    "t": "doni permeson al GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "h": {
+    "t": "kondiĉigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "hang": {
+    "t": "atendi",
+    "p": "v",
+    "source": "lm"
+  },
+  "have changes": {
+    "t": "havi ŝanĝojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "have local": {
+    "t": "havi lokajn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "head": {
+    "t": "kapo",
+    "p": "n",
+    "source": "lm"
+  },
+  "help": {
+    "t": "helpo",
+    "source": "curated"
+  },
+  "help you": {
+    "t": "helpi vin",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "hidden": {
+    "t": "kaŝita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "hide": {
+    "t": "kaŝi",
+    "source": "curated"
+  },
+  "histories": {
+    "t": "historioj",
+    "p": "n",
+    "source": "lm"
+  },
+  "history": {
+    "t": "historio",
+    "source": "curated"
+  },
+  "history on": {
+    "t": "historio sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "hook": {
+    "t": "guko",
+    "p": "n",
+    "source": "lm"
+  },
+  "hook environment": {
+    "t": "variabloj de la ĉirkaŭaĵo de Git-hooko",
+    "p": "n",
+    "source": "lm"
+  },
+  "hook failed": {
+    "t": "la hooko {hookName} malsukcesis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "hooks": {
+    "t": "gukoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "hyphens": {
+    "t": "hifenoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "i find": {
+    "t": "mi ne trovis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "identifier": {
+    "t": "identigilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "if you are": {
+    "t": "se vi uzas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "ignore": {
+    "t": "neatenti",
+    "p": "v",
+    "source": "lm"
+  },
+  "improve": {
+    "t": "plibonigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "in again": {
+    "t": "denove en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in browser": {
+    "t": "en la retumilo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in commit": {
+    "t": "en la mesaĝo de la komito",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in external": {
+    "t": "en ekstera programo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in file": {
+    "t": "en dosierujo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in finder": {
+    "t": "montri en Finder",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in github": {
+    "t": "en GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in order": {
+    "t": "en la sekvenco",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "in progress": {
+    "t": "daŭre daŭras",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "include": {
+    "t": "inkluzivi",
+    "p": "v",
+    "source": "lm"
+  },
+  "included": {
+    "t": "inkluzivita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "included in": {
+    "t": "inkluzivita en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "including": {
+    "t": "inkluzive",
+    "p": "adv",
+    "source": "lm"
+  },
+  "incoming": {
+    "t": "envendata",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "information": {
+    "t": "informaĵo",
+    "p": "n",
+    "source": "lm"
+  },
+  "information in": {
+    "t": "informoj en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "initialize": {
+    "t": "inicii",
+    "p": "v",
+    "source": "lm"
+  },
+  "input": {
+    "t": "enigo",
+    "p": "n",
+    "source": "lm"
+  },
+  "insert": {
+    "t": "enmeti",
+    "p": "v",
+    "source": "lm"
+  },
+  "install": {
+    "t": "instali",
+    "p": "v",
+    "source": "lm"
+  },
+  "installed": {
+    "t": "instalita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "installed at": {
+    "t": "instalaĵo ĉe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "instance": {
+    "t": "instanco",
+    "p": "n",
+    "source": "lm"
+  },
+  "instead": {
+    "t": "anstataŭe",
+    "p": "adv",
+    "source": "lm"
+  },
+  "interface": {
+    "t": "interfaco",
+    "p": "n",
+    "source": "lm"
+  },
+  "interface is": {
+    "t": "la interfaĉo estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "interface language": {
+    "t": "lingvo de la interfaĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "into current": {
+    "t": "en la nuna branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "invalid": {
+    "t": "nevalida",
+    "p": "adj",
+    "source": "lm"
+  },
+  "invalid characters": {
+    "t": "nevalidaj signoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "is already": {
+    "t": "jam estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is already up": {
+    "t": "jam estas aktualigita",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is available": {
+    "t": "estas disponebla",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is currently": {
+    "t": "aktuale estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "is disabled": {
+    "t": "estas malaktivigita",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "issue": {
+    "t": "problemo",
+    "p": "n",
+    "source": "lm"
+  },
+  "issue to": {
+    "t": "raporti la problemon al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "issue tracker": {
+    "t": "sekvilo de problemoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "it directly": {
+    "t": "ĝin rekte",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "its tracked": {
+    "t": "sian sekvan branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "keep": {
+    "t": "teni",
+    "p": "v",
+    "source": "lm"
+  },
+  "key": {
+    "t": "ŝlosilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "keys": {
+    "t": "ŝlosiloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "know": {
+    "t": "scii",
+    "p": "v",
+    "source": "lm"
+  },
+  "language": {
+    "t": "lingvo",
+    "p": "n",
+    "source": "lm"
+  },
+  "language code": {
+    "t": "kodo de lingvo",
+    "p": "n",
+    "source": "lm"
+  },
+  "languages": {
+    "t": "lingvoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "large": {
+    "t": "granda",
+    "p": "adj",
+    "source": "lm"
+  },
+  "latest": {
+    "t": "plej nova",
+    "p": "adj",
+    "source": "lm"
+  },
+  "launch": {
+    "t": "lanĉi",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn": {
+    "t": "lerni",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn more": {
+    "t": "plu legi",
+    "p": "v",
+    "source": "lm"
+  },
+  "learn more about": {
+    "t": "plu legi pri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "leave": {
+    "t": "forlasi",
+    "p": "v",
+    "source": "lm"
+  },
+  "length": {
+    "t": "longo",
+    "p": "n",
+    "source": "lm"
+  },
+  "lfs": {
+    "t": "Git LFS",
+    "p": "n",
+    "source": "lm"
+  },
+  "lfs filters": {
+    "t": "filtriloj de Git LFS",
+    "p": "n",
+    "source": "lm"
+  },
+  "lfs to": {
+    "t": "al Git LFS",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "license": {
+    "t": "licenco",
+    "p": "n",
+    "source": "lm"
+  },
+  "licenses": {
+    "t": "licencoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "like to": {
+    "t": "ĉu volas aldoni",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "limit": {
+    "t": "limito",
+    "p": "n",
+    "source": "lm"
+  },
+  "limited": {
+    "t": "limite",
+    "p": "adv",
+    "source": "lm"
+  },
+  "line": {
+    "t": "linio",
+    "p": "n",
+    "source": "lm"
+  },
+  "line tool": {
+    "t": "linia ilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "lines": {
+    "t": "linioj",
+    "p": "n",
+    "source": "lm"
+  },
+  "links": {
+    "t": "ligiloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "list": {
+    "t": "listo",
+    "p": "n",
+    "source": "lm"
+  },
+  "load": {
+    "t": "ŝargi",
+    "p": "v",
+    "source": "lm"
+  },
+  "loaded": {
+    "t": "ŝarĝita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "loading": {
+    "t": "ŝargado",
+    "source": "curated"
+  },
+  "local": {
+    "t": "loka",
+    "p": "adj",
+    "source": "lm"
+  },
+  "local branch": {
+    "t": "loka branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "local changes": {
+    "t": "lokaj ŝanĝoj",
+    "source": "curated"
+  },
+  "local commits": {
+    "t": "lokaj komentoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "local machine": {
+    "t": "loka maŝino",
+    "p": "n",
+    "source": "lm"
+  },
+  "local path": {
+    "t": "loka vojo",
+    "p": "n",
+    "source": "lm"
+  },
+  "local repository": {
+    "t": "loka deponejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "locate": {
+    "t": "loki",
+    "p": "v",
+    "source": "lm"
+  },
+  "locate git": {
+    "t": "loki Git-on",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "location": {
+    "t": "loko",
+    "p": "n",
+    "source": "lm"
+  },
+  "locations": {
+    "t": "lokoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "lock": {
+    "t": "bloko",
+    "p": "n",
+    "source": "lm"
+  },
+  "lock file": {
+    "t": "ŝlosila dosiero",
+    "p": "n",
+    "source": "lm"
+  },
+  "logos": {
+    "t": "logoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "logs": {
+    "t": "protokoloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "logs in": {
+    "t": "montri protokolojn en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "longer": {
+    "t": "longe",
+    "p": "adv",
+    "source": "lm"
+  },
+  "longer be": {
+    "t": "ne plu estos",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "looks": {
+    "t": "aspekto",
+    "p": "n",
+    "source": "lm"
+  },
+  "machine": {
+    "t": "maŝino",
+    "p": "n",
+    "source": "lm"
+  },
+  "machine adding": {
+    "t": "maŝino aldonas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "machine and": {
+    "t": "maŝino kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "make": {
+    "t": "fari",
+    "p": "v",
+    "source": "lm"
+  },
+  "manager": {
+    "t": "administranto",
+    "p": "n",
+    "source": "lm"
+  },
+  "manually": {
+    "t": "mane",
+    "p": "adv",
+    "source": "lm"
+  },
+  "markdown": {
+    "t": "markdown",
+    "source": "curated"
+  },
+  "match": {
+    "t": "koincidi",
+    "p": "v",
+    "source": "lm"
+  },
+  "match your": {
+    "t": "korespondas al via",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "matches": {
+    "t": "ne estas neniu ŝnuro kiu kongruas kun tiu serĉo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "may automatically": {
+    "t": "eble aŭtomate",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "me": {
+    "t": "demandu al mi kie mi volas, ke la ŝanĝoj iru",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "menu": {
+    "t": "aplikaĵa menuo",
+    "p": "n",
+    "source": "lm"
+  },
+  "merge": {
+    "t": "kunfandi",
+    "source": "curated"
+  },
+  "merge commit": {
+    "t": "kunfandi komenton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merge into": {
+    "t": "kunfandi en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merged": {
+    "t": "se <link>#{number}</link> estis kunfandita, vi ankaŭ povas iri al GitHub por forigi la malproksiman branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merging": {
+    "t": "kiam oni kunfandas <from>{branch}</from> en <into>, estos <summary>{count:number} konflikta dosiero</summary>",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "merging into": {
+    "t": "kunfandante en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "message": {
+    "t": "ne montri tiun mesaĝon denove / superŝuti la mesaĝon de la komito per generita mesaĝo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "message again": {
+    "t": "mesaĝon denove",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "message with": {
+    "t": "mesaĝo kun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "messages": {
+    "t": "kiam aktivigite, GitHub Desktop subtrikos ligilojn en mesaĝoj de komitoj, komentoj kaj aliaj tekstaj kampo. Tio povas kaŭzi erarojn en la generado de mesaĝoj de komitoj. Lernu pli pri la genero de mesaĝoj de komitoj.",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "minutes": {
+    "t": "reestabliĝos post {count:number} minutoj / Ordinaj petoj reaktualiĝas ene de 10 minutoj post la ekspiro. Kreo de kopilot-sesio reaktualiĝas ene de 61 minutoj post la ekspiro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "missing": {
+    "t": "{missing:number} el {total:number} ŝnuroj mankas / Mankas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "model": {
+    "t": "ŝanĝoj al la modelo aplikiĝas al estontaj konfliktoj de solvoj / {count:number} modelo",
+    "p": "n",
+    "source": "lm"
+  },
+  "model identifier": {
+    "t": "identigilo de modelo",
+    "p": "n",
+    "source": "lm"
+  },
+  "models": {
+    "t": "neniu kopilot-modelo disponeblas / {count:number} modeloj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "modified": {
+    "t": "Neniu ŝanĝo; Plena akordo. Ĉi tiuj aplikaĵaj kondiĉoj povas esti modifitaj nur per skriba amendo subskribita de ambaŭ partioj / Lasta Modifo:",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "modify": {
+    "t": "GitHub rezervas la rajton ĉe iu ajn tempo kaj de tempo al tempo modifi aŭ ĉesigi, provizore aŭ definitive, la Servon sen antaŭaverto / Terciaj Paketoj. La Programaro subtenas terciajn \"Paketojn\", kiuj povas modifi, aldoni, forigi aŭ ŝanĝi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "more about": {
+    "t": "pli pri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "most recent": {
+    "t": "plej lasta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "move": {
+    "t": "Movi GitHub Desktop al la dosierujo Aplikoj? / Ĉu vi volas movi GitHub Desktop al la dosierujo Aplikoj nun? Tio ankaŭ restartigos la aplikaĵon.",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "move github": {
+    "t": "transloki GitHub Desktop",
+    "p": "v",
+    "source": "lm"
+  },
+  "my changes": {
+    "t": "mia ŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "name": {
+    "t": "Nomo / Defaŭlta branĉnomo por novaj deponejoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "name is": {
+    "t": "la nomo estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "named": {
+    "t": "Branĉo nomita {name} jam ekzistas. / Etikedo nomita <ref>{name}</ref> jam ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "named already": {
+    "t": "jam ekzistas branĉo kun la nomo {name}",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "need": {
+    "t": "Vi devas <link>doni permeson</link> por montri tiujn anoncojn de GitHub Desktop. / Nur ŝanĝoj, kiuj estis komititaj ene de la submodulo, estos aldonitaj al ĉi tiu deponejo. Vi devas komiti",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "need to": {
+    "t": "devas",
+    "p": "v",
+    "source": "lm"
+  },
+  "new": {
+    "t": "Elektu kiu lingvo la aplikaĵo uzas por sia interfaco. Novaj aŭ redaktitaj tradukoj estas elektitaj tuj / Defaŭlta branĉnomo por novaj deponejoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "new branch": {
+    "t": "nova branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "new location": {
+    "t": "nova loko",
+    "p": "n",
+    "source": "lm"
+  },
+  "new repository": {
+    "t": "nova deponejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "newer": {
+    "t": "Plibonigita versio de tiu fork estas disponebla: <link>{sha}</link> ({date}), {count} komito antaŭ ol ĉi tiu / Plibonigita versio de tiu fork estas disponebla: <link>{sha}</link> ({date}), {count} komitoj antaŭ ol ĉi tiu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "newer build": {
+    "t": "pli nova konstruo",
+    "p": "n",
+    "source": "lm"
+  },
+  "no copilot": {
+    "t": "neniu Copilot-modelo disponeblas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "no longer": {
+    "t": "ne plu",
+    "p": "adv",
+    "source": "lm"
+  },
+  "no repositories": {
+    "t": "neniu deponejo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "none": {
+    "t": "Neniu el viaj sistemaj lingvoj ({languages}) havas tradukon ankoraŭ, do la interfaco restas en angla. / Nenio",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not able": {
+    "t": "ne kapablas",
+    "p": "v",
+    "source": "lm"
+  },
+  "not appear": {
+    "t": "ne ŝajnas aperi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "not currently": {
+    "t": "nune ne",
+    "p": "adv",
+    "source": "lm"
+  },
+  "not exist": {
+    "t": "ne ekzistas",
+    "p": "v",
+    "source": "lm"
+  },
+  "not included": {
+    "t": "ne inkluzivita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "not show": {
+    "t": "ne montri",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "notes": {
+    "t": "eldonaj notoj / Eldonaj notoj generitaj de markdown",
+    "p": "n",
+    "source": "lm"
+  },
+  "notices": {
+    "t": "Permesiloj kaj Malfermita Fonto Notoj / Permesiloj kaj Malfermita Fonto Notoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "notification": {
+    "t": "sciigo",
+    "source": "curated"
+  },
+  "notifications": {
+    "t": "Anoncoj / Anoncoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "number": {
+    "t": "Nombra Formato / Nombra formato",
+    "p": "n",
+    "source": "lm"
+  },
+  "obtained": {
+    "t": "LA SERVILO ESTAS FORIGITA JE \"KIEL ĜI ESTAS\" BAZO, KAJ NE GARANTIO, NE EĈ EXPRESA NE IMPLIKITA, ESTAS DONITA. VIA UZO DE / VI ESPRESIVE KOMPRENAS KAJ AKORDAS KE GITHUB NE ESTOS RESPONDECA POR IU AJN REKTA, INDIRECTA, INCIDENTA, SPECIFA",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "of github": {
+    "t": "de GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on behalf": {
+    "t": "sur la nomon de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on disk": {
+    "t": "sur disko",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on github": {
+    "t": "sur GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "on top": {
+    "t": "sur la supro",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "onto": {
+    "t": "sur",
+    "p": "adv",
+    "source": "lm"
+  },
+  "open": {
+    "t": "malfermi",
+    "p": "v",
+    "source": "lm"
+  },
+  "open a": {
+    "t": "malfermi",
+    "p": "v",
+    "source": "lm"
+  },
+  "open git": {
+    "t": "malfermi Git-konfiguradon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open git settings": {
+    "t": "malfermi la agordojn de Git",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open in": {
+    "t": "malfermi en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open in browser": {
+    "t": "malfermi en retumilo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open pull": {
+    "t": "malfermi peton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open pull request": {
+    "t": "malfermi peton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open repository": {
+    "t": "malfermi reponitorion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open source": {
+    "t": "malferma fonto",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open the": {
+    "t": "malfermi la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "open this": {
+    "t": "malfermi ĉi tiun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "opening": {
+    "t": "malfermado",
+    "p": "n",
+    "source": "lm"
+  },
+  "opening it": {
+    "t": "malfermado de ĝi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "opening it directly": {
+    "t": "malfermado de ĝi rekte",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "operating": {
+    "t": "operacianta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "operating system": {
+    "t": "operaciumo",
+    "p": "n",
+    "source": "lm"
+  },
+  "options": {
+    "t": "elektoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "or escape": {
+    "t": "aŭ eskapi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "order": {
+    "t": "ordo",
+    "p": "n",
+    "source": "lm"
+  },
+  "order to": {
+    "t": "por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "origin": {
+    "t": "deveno",
+    "source": "curated"
+  },
+  "original": {
+    "t": "origina",
+    "p": "adj",
+    "source": "lm"
+  },
+  "others": {
+    "t": "aliaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "out branch": {
+    "t": "elbranĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "override": {
+    "t": "superŝuti",
+    "p": "v",
+    "source": "lm"
+  },
+  "overwrite": {
+    "t": "anstataŭi",
+    "source": "curated"
+  },
+  "overwritten": {
+    "t": "superŝutita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "owned": {
+    "t": "posedata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "owned by": {
+    "t": "posedata de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "owner": {
+    "t": "posedanto",
+    "p": "n",
+    "source": "lm"
+  },
+  "owner of": {
+    "t": "posedanto de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "packages": {
+    "t": "paketoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "page": {
+    "t": "paĝo",
+    "p": "n",
+    "source": "lm"
+  },
+  "parent": {
+    "t": "patrulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "parent repository": {
+    "t": "patra reponitorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "part": {
+    "t": "parto",
+    "p": "n",
+    "source": "lm"
+  },
+  "passphrase": {
+    "t": "pasvorto",
+    "p": "n",
+    "source": "lm"
+  },
+  "password": {
+    "t": "pasvorto",
+    "p": "n",
+    "source": "lm"
+  },
+  "patch": {
+    "t": "flikaĵo",
+    "source": "curated"
+  },
+  "path": {
+    "t": "vojo",
+    "p": "n",
+    "source": "lm"
+  },
+  "path of": {
+    "t": "vojo de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "path to": {
+    "t": "vojo al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "paths": {
+    "t": "vojetoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "per": {
+    "t": "por ĉiu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "performance": {
+    "t": "perfektigo",
+    "p": "n",
+    "source": "lm"
+  },
+  "permission": {
+    "t": "rajto",
+    "p": "n",
+    "source": "lm"
+  },
+  "permission to": {
+    "t": "permeso por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "personal": {
+    "t": "persona",
+    "p": "adj",
+    "source": "lm"
+  },
+  "pick": {
+    "t": "elekti",
+    "p": "v",
+    "source": "lm"
+  },
+  "pick this": {
+    "t": "elekti ĉi tiun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "place": {
+    "t": "loko",
+    "p": "n",
+    "source": "lm"
+  },
+  "please check": {
+    "t": "bonvolu kontroli",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "please enter": {
+    "t": "bonvolu enigi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "please enter a": {
+    "t": "bonvolu enigi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "please report": {
+    "t": "raportu",
+    "p": "v",
+    "source": "lm"
+  },
+  "preferences": {
+    "t": "agordoj",
+    "source": "curated"
+  },
+  "preferred": {
+    "t": "preferata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "press": {
+    "t": "premi",
+    "p": "v",
+    "source": "lm"
+  },
+  "press enter": {
+    "t": "premu Enter-on",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "press to": {
+    "t": "premu por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "preview": {
+    "t": "antaŭrigardo",
+    "p": "n",
+    "source": "lm"
+  },
+  "preview pull": {
+    "t": "antaŭrigardu la tiradon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "preview pull request": {
+    "t": "antaŭrigardu la peton de tirado",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "prior": {
+    "t": "antaŭa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "privacy": {
+    "t": "privateco",
+    "p": "n",
+    "source": "lm"
+  },
+  "privacy statement": {
+    "t": "deklaro pri privateco",
+    "p": "n",
+    "source": "lm"
+  },
+  "private": {
+    "t": "privata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "proceed": {
+    "t": "daŭrigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "proceed with": {
+    "t": "daŭrigu kun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "program": {
+    "t": "programo",
+    "p": "n",
+    "source": "lm"
+  },
+  "progress": {
+    "t": "progreso",
+    "p": "n",
+    "source": "lm"
+  },
+  "project": {
+    "t": "projekto",
+    "p": "n",
+    "source": "lm"
+  },
+  "projects": {
+    "t": "projektoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "protip": {
+    "t": "konsileto",
+    "p": "n",
+    "source": "lm"
+  },
+  "provider": {
+    "t": "provizanto",
+    "p": "n",
+    "source": "lm"
+  },
+  "providers": {
+    "t": "provizantoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "publish": {
+    "t": "publikigi",
+    "source": "curated"
+  },
+  "publish branch": {
+    "t": "publikigu la branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "publish repository": {
+    "t": "publikigu la deponejon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "published": {
+    "t": "publikigita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "publishing": {
+    "t": "publikigo",
+    "p": "n",
+    "source": "lm"
+  },
+  "pull": {
+    "t": "tiro",
+    "source": "curated"
+  },
+  "pull request": {
+    "t": "peto pri kunigo",
+    "source": "curated"
+  },
+  "pull requests": {
+    "t": "petoj de tirado",
+    "p": "n",
+    "source": "lm"
+  },
+  "push": {
+    "t": "puŝi",
+    "source": "curated"
+  },
+  "push commits": {
+    "t": "puŝu la komitojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "pushed": {
+    "t": "enviĝis",
+    "p": "v",
+    "source": "lm"
+  },
+  "pushed to": {
+    "t": "puŝita al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "pushing": {
+    "t": "enviado",
+    "p": "n",
+    "source": "lm"
+  },
+  "quit": {
+    "t": "forlasi",
+    "p": "v",
+    "source": "lm"
+  },
+  "quota": {
+    "t": "kvoto",
+    "p": "n",
+    "source": "lm"
+  },
+  "read": {
+    "t": "legi",
+    "p": "v",
+    "source": "lm"
+  },
+  "reasoning": {
+    "t": "racio",
+    "p": "n",
+    "source": "lm"
+  },
+  "rebase": {
+    "t": "rebazi",
+    "source": "curated"
+  },
+  "rebased": {
+    "t": "rebasa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "rebasing": {
+    "t": "rebasa",
+    "p": "n",
+    "source": "lm"
+  },
+  "recent": {
+    "t": "lastaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "recent commit": {
+    "t": "lasta komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "refresh": {
+    "t": "refreŝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "rejected": {
+    "t": "malakceptita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "related": {
+    "t": "rilatitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "relative": {
+    "t": "relativa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "release": {
+    "t": "eldono",
+    "source": "curated"
+  },
+  "release notes": {
+    "t": "notoj pri eldono",
+    "p": "n",
+    "source": "lm"
+  },
+  "reload": {
+    "t": "reŝargi",
+    "p": "v",
+    "source": "lm"
+  },
+  "remote": {
+    "t": "fora deponejo",
+    "source": "curated"
+  },
+  "remote branch": {
+    "t": "malproksima branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "remove": {
+    "t": "forigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "removed": {
+    "t": "forigitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "removed from": {
+    "t": "forigita de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "removing": {
+    "t": "forigado",
+    "p": "n",
+    "source": "lm"
+  },
+  "rename": {
+    "t": "renomi",
+    "p": "v",
+    "source": "lm"
+  },
+  "reorder": {
+    "t": "reordoni",
+    "p": "v",
+    "source": "lm"
+  },
+  "repeatedly": {
+    "t": "ripete",
+    "p": "adv",
+    "source": "lm"
+  },
+  "repeatedly please": {
+    "t": "raportu denove",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "replaced": {
+    "t": "anstataŭigitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "replaced by": {
+    "t": "anstataŭigita per",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repo": {
+    "t": "dumagazejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "report": {
+    "t": "raporti",
+    "p": "v",
+    "source": "lm"
+  },
+  "report this": {
+    "t": "raportu tion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reported": {
+    "t": "raportita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "reported to": {
+    "t": "raportita al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repositories": {
+    "t": "dumagazejoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "repositories may": {
+    "t": "deponejoj povas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository": {
+    "t": "deponejo",
+    "source": "curated"
+  },
+  "repository and": {
+    "t": "deponejo kaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository at": {
+    "t": "deponejo ĉe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository from": {
+    "t": "deponejo de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository here": {
+    "t": "deponejo ĉi tie",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository in": {
+    "t": "malferu la reponzilon en",
+    "p": "v",
+    "source": "lm"
+  },
+  "repository is": {
+    "t": "la reponzilo estas",
+    "p": "v",
+    "source": "lm"
+  },
+  "repository list": {
+    "t": "listo de reponziloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository on": {
+    "t": "reponzilon sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository path": {
+    "t": "vojo al reponzilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository settings": {
+    "t": "agordo de reponzilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "repository to": {
+    "t": "reponzilon al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "repository will": {
+    "t": "la reponzilon kreos",
+    "p": "v",
+    "source": "lm"
+  },
+  "repository would": {
+    "t": "reponzilon aldonu",
+    "p": "v",
+    "source": "lm"
+  },
+  "request": {
+    "t": "peti",
+    "p": "v",
+    "source": "lm"
+  },
+  "request on": {
+    "t": "peton sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "request timeout": {
+    "t": "tempolimo de peto",
+    "p": "n",
+    "source": "lm"
+  },
+  "requesting": {
+    "t": "petante",
+    "p": "adv",
+    "source": "lm"
+  },
+  "requests": {
+    "t": "petoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "require": {
+    "t": "postuli",
+    "p": "v",
+    "source": "lm"
+  },
+  "required": {
+    "t": "postulata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "reset": {
+    "t": "reestigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "reset to": {
+    "t": "al la komenco",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "resets": {
+    "t": "reestigoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "resets in": {
+    "t": "rekomencos tra",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "resizable": {
+    "t": "ŝanĝebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "resolution": {
+    "t": "rezolvo",
+    "p": "n",
+    "source": "lm"
+  },
+  "resolutions": {
+    "t": "rezolvoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "resolve": {
+    "t": "rezolvi",
+    "p": "v",
+    "source": "lm"
+  },
+  "resolve conflicts": {
+    "t": "solvu konfliktojn",
+    "p": "v",
+    "source": "lm"
+  },
+  "resolve conflicts to": {
+    "t": "solvu konfliktojn por",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "resolved": {
+    "t": "rezolvita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "restart": {
+    "t": "restarti",
+    "p": "v",
+    "source": "lm"
+  },
+  "restore": {
+    "t": "restarigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "restricted": {
+    "t": "restrikcita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "result": {
+    "t": "rezulto",
+    "p": "n",
+    "source": "lm"
+  },
+  "result in": {
+    "t": "rezultos en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "results": {
+    "t": "rezultoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "retry": {
+    "t": "ripeti",
+    "p": "v",
+    "source": "lm"
+  },
+  "return": {
+    "t": "reveni",
+    "p": "v",
+    "source": "lm"
+  },
+  "return to": {
+    "t": "revenu al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal": {
+    "t": "montri",
+    "p": "v",
+    "source": "lm"
+  },
+  "reveal and": {
+    "t": "montru kaj elektu",
+    "p": "v",
+    "source": "lm"
+  },
+  "reveal in": {
+    "t": "montru en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "reveal repository": {
+    "t": "montru reponzilon",
+    "p": "v",
+    "source": "lm"
+  },
+  "reveal repository in": {
+    "t": "montru reponzilon en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "revert": {
+    "t": "reversi",
+    "p": "v",
+    "source": "lm"
+  },
+  "review": {
+    "t": "revizi",
+    "p": "v",
+    "source": "lm"
+  },
+  "right": {
+    "t": "dekstre",
+    "p": "adv",
+    "source": "lm"
+  },
+  "risk": {
+    "t": "risko",
+    "p": "n",
+    "source": "lm"
+  },
+  "rule": {
+    "t": "regulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "rules": {
+    "t": "reguloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "run": {
+    "t": "ekzekuti",
+    "p": "v",
+    "source": "lm"
+  },
+  "run software": {
+    "t": "lanĉu programaron",
+    "p": "v",
+    "source": "lm"
+  },
+  "running": {
+    "t": "funkcianta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "s": {
+    "t": "montri",
+    "p": "v",
+    "source": "lm"
+  },
+  "save": {
+    "t": "konservi",
+    "p": "v",
+    "source": "lm"
+  },
+  "saved": {
+    "t": "konservita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "screen": {
+    "t": "ekrano",
+    "p": "n",
+    "source": "lm"
+  },
+  "search": {
+    "t": "serĉi",
+    "source": "curated"
+  },
+  "seconds": {
+    "t": "sekundoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "secret": {
+    "t": "sekreto",
+    "p": "n",
+    "source": "lm"
+  },
+  "see": {
+    "t": "vidas",
+    "p": "v",
+    "source": "lm"
+  },
+  "see changes": {
+    "t": "vidi ŝanĝojn",
+    "p": "v",
+    "source": "lm"
+  },
+  "see the": {
+    "t": "vidu la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "select": {
+    "t": "elektu",
+    "p": "v",
+    "source": "lm"
+  },
+  "select a": {
+    "t": "elektu",
+    "p": "v",
+    "source": "lm"
+  },
+  "select all": {
+    "t": "elekti ĉion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "select it": {
+    "t": "elekti ĝin",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "selected": {
+    "t": "elektitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "selected branch": {
+    "t": "selektita grejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "selected commit": {
+    "t": "selektita komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "selected files": {
+    "t": "selektitaj dosieroj",
+    "p": "n",
+    "source": "lm"
+  },
+  "selection": {
+    "t": "elekto",
+    "p": "n",
+    "source": "lm"
+  },
+  "server": {
+    "t": "servilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "service": {
+    "t": "servo",
+    "p": "n",
+    "source": "lm"
+  },
+  "service is": {
+    "t": "servo estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "service will": {
+    "t": "servo estos",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "services": {
+    "t": "servoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "session": {
+    "t": "sesio",
+    "p": "n",
+    "source": "lm"
+  },
+  "set": {
+    "t": "estigu",
+    "p": "v",
+    "source": "lm"
+  },
+  "settings": {
+    "t": "agordoj",
+    "source": "curated"
+  },
+  "sha": {
+    "t": "SHA",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "shell": {
+    "t": "ŝelo",
+    "p": "n",
+    "source": "lm"
+  },
+  "show": {
+    "t": "montri",
+    "source": "curated"
+  },
+  "show in": {
+    "t": "montri en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "show this": {
+    "t": "montri ĉi tiun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "show worktrees": {
+    "t": "montri laborarbojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "showing": {
+    "t": "montras",
+    "p": "v",
+    "source": "lm"
+  },
+  "showing changes": {
+    "t": "montrado ŝanĝojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "showing changes from": {
+    "t": "montrado ŝanĝojn de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "shows": {
+    "t": "montras",
+    "p": "v",
+    "source": "lm"
+  },
+  "shows the": {
+    "t": "montras la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sign": {
+    "t": "elsigniĝu",
+    "p": "v",
+    "source": "lm"
+  },
+  "sign in": {
+    "t": "ensaluti",
+    "source": "curated"
+  },
+  "sign in to": {
+    "t": "eniri al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sign into": {
+    "t": "eniri en",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sign out": {
+    "t": "elsaluti",
+    "source": "curated"
+  },
+  "signed": {
+    "t": "signiĝintaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "signed in": {
+    "t": "enirita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "single": {
+    "t": "unuopa",
+    "p": "adj",
+    "source": "lm"
+  },
+  "size": {
+    "t": "grando",
+    "p": "n",
+    "source": "lm"
+  },
+  "software": {
+    "t": "programaro",
+    "p": "n",
+    "source": "lm"
+  },
+  "software is": {
+    "t": "programaro estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "software that": {
+    "t": "programaro kiu",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "software you": {
+    "t": "programaro kiun vi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sorry": {
+    "t": "ŝajnas",
+    "p": "v",
+    "source": "lm"
+  },
+  "sorry i": {
+    "t": "mi bedaŭrinde ne povas trovi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "sorry i find": {
+    "t": "mi bedaŭrinde ne povas trovi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "source": {
+    "t": "fonto",
+    "p": "n",
+    "source": "lm"
+  },
+  "source code": {
+    "t": "fontkodo",
+    "p": "n",
+    "source": "lm"
+  },
+  "source licenses": {
+    "t": "fontlicencoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "source notices": {
+    "t": "fontavizoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "source software": {
+    "t": "fontprogramaro",
+    "p": "n",
+    "source": "lm"
+  },
+  "squash": {
+    "t": "kunpremu",
+    "p": "v",
+    "source": "lm"
+  },
+  "ssh": {
+    "t": "SSH",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "stage": {
+    "t": "stadi",
+    "source": "curated"
+  },
+  "start": {
+    "t": "komencu",
+    "p": "v",
+    "source": "lm"
+  },
+  "started": {
+    "t": "komencis",
+    "p": "v",
+    "source": "lm"
+  },
+  "stash": {
+    "t": "flanken meti",
+    "source": "curated"
+  },
+  "stash all": {
+    "t": "konservi ĉiujn ŝanĝojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "stashed": {
+    "t": "stasita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "stashed changes": {
+    "t": "konservitaj ŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "statement": {
+    "t": "deklaro",
+    "p": "n",
+    "source": "lm"
+  },
+  "status check": {
+    "t": "stata ekzameno",
+    "source": "curated"
+  },
+  "still": {
+    "t": "ankoraŭ",
+    "p": "adv",
+    "source": "lm"
+  },
+  "stop": {
+    "t": "haltigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "string": {
+    "t": "tekstaĵo",
+    "p": "n",
+    "source": "lm"
+  },
+  "string has": {
+    "t": "ĉe tiu ĉi ŝnuro estas {count} formo / ĉe tiu ĉi ŝnuro estas {count} formoj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "strings": {
+    "t": "tekstajĵoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "submodule": {
+    "t": "submodulo",
+    "source": "curated"
+  },
+  "suggestions": {
+    "t": "sugestoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "summary": {
+    "t": "resumo",
+    "source": "curated"
+  },
+  "supported": {
+    "t": "subtenata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "sure you": {
+    "t": "Ĉu vi certas, ke vi volas / Ĉu vi certas, ke vi volas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "switch": {
+    "t": "ŝalti",
+    "p": "v",
+    "source": "lm"
+  },
+  "switch to": {
+    "t": "iri al",
+    "source": "curated"
+  },
+  "system": {
+    "t": "sistemo",
+    "p": "n",
+    "source": "lm"
+  },
+  "system is": {
+    "t": "La sistemo estas / La sistemo ne plu estas subtenata",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "tab": {
+    "t": "tabulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "tag": {
+    "t": "etikedo",
+    "source": "curated"
+  },
+  "tags": {
+    "t": "etikedoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "team": {
+    "t": "grupo",
+    "p": "n",
+    "source": "lm"
+  },
+  "team but": {
+    "t": "La teamo sed / GitHub Desktop renkontis katastrofan eraron",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms": {
+    "t": "kondiĉoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "terms and": {
+    "t": "Kondiĉoj kaj / Kondiĉoj de GitHub Open Source Applications",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "terms of": {
+    "t": "La kondiĉoj de / Laŭ la kondiĉoj de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "test": {
+    "t": "pruvi",
+    "p": "v",
+    "source": "lm"
+  },
+  "text": {
+    "t": "teksto",
+    "p": "n",
+    "source": "lm"
+  },
+  "that cannot": {
+    "t": "kiu ne povas esti re-lanĉita / kiuj ne povas esti re-lanĉitaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "that pull": {
+    "t": "tiun ĉi Pull Request-on / tiun ĉi Pull Request-on",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the ancestry": {
+    "t": "la devenlinion / la devenlinion",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the app": {
+    "t": "la aplikaĵon / la aplikaĵon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the application": {
+    "t": "la aplikaĵon / la aplikaĵon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the applications": {
+    "t": "la aplikaĵojn / la aplikaĵojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the branch": {
+    "t": "la branĉon / la branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the changes": {
+    "t": "la ŝanĝojn / la ŝanĝojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the check": {
+    "t": "la kontrolo / la kontrolo",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the commit": {
+    "t": "la komiton / la komiton",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the commits": {
+    "t": "la komitojn / la komitojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the current": {
+    "t": "la nuna / la nunan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the current branch": {
+    "t": "la nunan branĉon / la nunan branĉon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the currently": {
+    "t": "la nuntempe / la nuntempe",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the currently checked": {
+    "t": "la nuntempe kontrolitan / la nuntempe kontrolitan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the default": {
+    "t": "la defaŭltan / la defaŭltan",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the diff": {
+    "t": "la diferon / la diferon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the directory": {
+    "t": "direktorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the directory appears": {
+    "t": "direktorio ŝajnas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "the file": {
+    "t": "dosiero",
+    "p": "n",
+    "source": "lm"
+  },
+  "the following": {
+    "t": "sekvaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the fork": {
+    "t": "forko",
+    "p": "n",
+    "source": "lm"
+  },
+  "the full": {
+    "t": "plena",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the git": {
+    "t": "Git",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "the git repository": {
+    "t": "Git-dosierujo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the github": {
+    "t": "GitHub",
+    "p": "n (not)",
+    "source": "lm"
+  },
+  "the history": {
+    "t": "historio",
+    "p": "n",
+    "source": "lm"
+  },
+  "the interface": {
+    "t": "interfaco",
+    "p": "n",
+    "source": "lm"
+  },
+  "the last": {
+    "t": "lasta",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the latest": {
+    "t": "plej nova",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the next": {
+    "t": "sekva",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the open": {
+    "t": "malferma",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the original": {
+    "t": "originala",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the owner": {
+    "t": "posedanto",
+    "p": "n",
+    "source": "lm"
+  },
+  "the parent": {
+    "t": "patra",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the pull": {
+    "t": "pull-rekvesto",
+    "p": "n",
+    "source": "lm"
+  },
+  "the remote": {
+    "t": "malproksima",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the repository": {
+    "t": "dosierujo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the secret": {
+    "t": "sekreto",
+    "p": "n",
+    "source": "lm"
+  },
+  "the selected": {
+    "t": "elektita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "the service": {
+    "t": "servo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the software": {
+    "t": "programaro",
+    "p": "n",
+    "source": "lm"
+  },
+  "the submodule": {
+    "t": "submodulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the tag": {
+    "t": "etikedo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the team": {
+    "t": "teamo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the terms": {
+    "t": "kondiĉoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "the toolbar": {
+    "t": "baro",
+    "p": "n",
+    "source": "lm"
+  },
+  "the translation": {
+    "t": "traduko",
+    "p": "n",
+    "source": "lm"
+  },
+  "the use": {
+    "t": "uzo",
+    "p": "n",
+    "source": "lm"
+  },
+  "the worktree": {
+    "t": "laborarbo",
+    "p": "n",
+    "source": "lm"
+  },
+  "there are no": {
+    "t": "ne ekzistas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "these application": {
+    "t": "tiuj aplikaĵaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "these changes": {
+    "t": "tiuj ŝanĝoj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "this branch": {
+    "t": "ĉi tiu greŝo",
+    "p": "n",
+    "source": "lm"
+  },
+  "this commit": {
+    "t": "ĉi tiu komito",
+    "p": "n",
+    "source": "lm"
+  },
+  "this directory": {
+    "t": "ĉi tiu direktorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "this email": {
+    "t": "ĉi tiu retpoŝta adreso",
+    "p": "n",
+    "source": "lm"
+  },
+  "this email address": {
+    "t": "ĉi tiu retpoŝta adreso",
+    "p": "n",
+    "source": "lm"
+  },
+  "this file": {
+    "t": "ĉi tiu dosiero",
+    "p": "n",
+    "source": "lm"
+  },
+  "this fork": {
+    "t": "ĉi tiu forko",
+    "p": "n",
+    "source": "lm"
+  },
+  "this issue": {
+    "t": "ĉi tiu problemo",
+    "p": "n",
+    "source": "lm"
+  },
+  "this message": {
+    "t": "ĉi tiu mesaĝo",
+    "p": "n",
+    "source": "lm"
+  },
+  "this path": {
+    "t": "ĉi tiu vojo",
+    "p": "n",
+    "source": "lm"
+  },
+  "this provider": {
+    "t": "ĉi tiu provizoro",
+    "p": "n",
+    "source": "lm"
+  },
+  "this repeatedly": {
+    "t": "ĉi tiu ripetite",
+    "p": "adv",
+    "source": "lm"
+  },
+  "this repository": {
+    "t": "ĉi tiu deponejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "this repository is": {
+    "t": "ĉi tiu deponejo estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this string": {
+    "t": "ĉi tiu ŝnuro",
+    "p": "n",
+    "source": "lm"
+  },
+  "this string has": {
+    "t": "ĉi tiu ŝnuro havas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "this submodule": {
+    "t": "ĉi tiu submodulo",
+    "p": "n",
+    "source": "lm"
+  },
+  "time": {
+    "t": "tempo",
+    "p": "n",
+    "source": "lm"
+  },
+  "timeout": {
+    "t": "tempolimo",
+    "p": "n",
+    "source": "lm"
+  },
+  "to access": {
+    "t": "aliri",
+    "p": "v",
+    "source": "lm"
+  },
+  "to add": {
+    "t": "aldoni",
+    "p": "v",
+    "source": "lm"
+  },
+  "to cancel": {
+    "t": "nuligi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to change": {
+    "t": "ŝanĝi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to choose": {
+    "t": "elekti",
+    "p": "v",
+    "source": "lm"
+  },
+  "to commit": {
+    "t": "komiti",
+    "p": "v",
+    "source": "lm"
+  },
+  "to compare": {
+    "t": "koni",
+    "p": "v",
+    "source": "lm"
+  },
+  "to confirm": {
+    "t": "konfirmi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to continue": {
+    "t": "daŭrigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to contribute": {
+    "t": "kontribui",
+    "p": "v",
+    "source": "lm"
+  },
+  "to create": {
+    "t": "krei",
+    "p": "v",
+    "source": "lm"
+  },
+  "to date": {
+    "t": "datumi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to delete": {
+    "t": "forigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to discard": {
+    "t": "forĵeti",
+    "p": "v",
+    "source": "lm"
+  },
+  "to display": {
+    "t": "montri",
+    "p": "v",
+    "source": "lm"
+  },
+  "to get": {
+    "t": "akiri",
+    "p": "v",
+    "source": "lm"
+  },
+  "to github": {
+    "t": "al GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "to gitignore": {
+    "t": "ĝitignori",
+    "p": "v",
+    "source": "lm"
+  },
+  "to grant": {
+    "t": "doni permeson",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "to launch": {
+    "t": "lanĉi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to locate": {
+    "t": "loki",
+    "p": "v",
+    "source": "lm"
+  },
+  "to match": {
+    "t": "kunigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to merge": {
+    "t": "kunfandi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to open": {
+    "t": "malfermi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to push": {
+    "t": "ŝovi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to remove": {
+    "t": "forigi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to see": {
+    "t": "vidi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to sign": {
+    "t": "subskribi",
+    "p": "v",
+    "source": "lm"
+  },
+  "to start": {
+    "t": "komenci",
+    "p": "v",
+    "source": "lm"
+  },
+  "to switch": {
+    "t": "ŝalti",
+    "p": "v",
+    "source": "lm"
+  },
+  "to update": {
+    "t": "meti ĝisdatigon",
+    "p": "v",
+    "source": "lm"
+  },
+  "to use": {
+    "t": "uzi",
+    "p": "v",
+    "source": "lm"
+  },
+  "toggle": {
+    "t": "ŝalti",
+    "p": "v",
+    "source": "lm"
+  },
+  "token": {
+    "t": "jetono",
+    "p": "n",
+    "source": "lm"
+  },
+  "token expiration": {
+    "t": "validaĵo de la tokeno",
+    "p": "n",
+    "source": "lm"
+  },
+  "too large": {
+    "t": "tro granda",
+    "p": "adj",
+    "source": "lm"
+  },
+  "tool": {
+    "t": "ilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "toolbar": {
+    "t": "ilbendo",
+    "p": "n",
+    "source": "lm"
+  },
+  "top": {
+    "t": "supre",
+    "p": "adv",
+    "source": "lm"
+  },
+  "top of": {
+    "t": "supre de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "tracked": {
+    "t": "sekvata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "tracked branch": {
+    "t": "sekvata branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "tracker": {
+    "t": "sekvilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "trademarks": {
+    "t": "markoj de komercaj markoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "translated": {
+    "t": "tradukitaj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "translation": {
+    "t": "traduko",
+    "p": "n",
+    "source": "lm"
+  },
+  "translations": {
+    "t": "tradukoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "trust": {
+    "t": "fidi",
+    "p": "v",
+    "source": "lm"
+  },
+  "trust the": {
+    "t": "fidu la(n)",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "try": {
+    "t": "provu",
+    "p": "v",
+    "source": "lm"
+  },
+  "try again": {
+    "t": "provu denove",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "tutorial": {
+    "t": "trejno",
+    "source": "curated"
+  },
+  "unable to": {
+    "t": "ne eblas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "unable to open": {
+    "t": "ne eblas malfermi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "undo": {
+    "t": "malferi",
+    "p": "v",
+    "source": "lm"
+  },
+  "undo commit": {
+    "t": "malantaŭenigi la ŝovon",
+    "p": "v",
+    "source": "lm"
+  },
+  "undone": {
+    "t": "malferita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unicode": {
+    "t": "unika kodo",
+    "p": "n",
+    "source": "lm"
+  },
+  "unknown": {
+    "t": "nekonata",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unreachable": {
+    "t": "neniigebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unrecoverable": {
+    "t": "nerestorebla",
+    "p": "adj",
+    "source": "lm"
+  },
+  "unrecoverable error": {
+    "t": "neriparebla eraro",
+    "p": "n",
+    "source": "lm"
+  },
+  "unstage": {
+    "t": "malstadi",
+    "source": "curated"
+  },
+  "untracked": {
+    "t": "sensekvataj",
+    "p": "adj",
+    "source": "lm"
+  },
+  "untrusted": {
+    "t": "nefidinda",
+    "p": "adj",
+    "source": "lm"
+  },
+  "untrusted repositories": {
+    "t": "nefidindaj deponejoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "update": {
+    "t": "ĝisdatigo",
+    "source": "curated"
+  },
+  "update existing": {
+    "t": "ĝisdatigi la ekzistantajn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "update the": {
+    "t": "ĝisdatigi la(n)",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "updates": {
+    "t": "ĝisdatigoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "upstream": {
+    "t": "suprenflua",
+    "source": "curated"
+  },
+  "url": {
+    "t": "URL",
+    "p": "n",
+    "source": "lm"
+  },
+  "url or": {
+    "t": "URL aŭ",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "usage": {
+    "t": "uzo",
+    "p": "n",
+    "source": "lm"
+  },
+  "use": {
+    "t": "uzi",
+    "p": "v",
+    "source": "lm"
+  },
+  "use a": {
+    "t": "uzi unu(n)",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use copilot": {
+    "t": "Uzu Copilot",
+    "p": "v",
+    "source": "lm"
+  },
+  "use git": {
+    "t": "Uzu Git Credential Manager",
+    "p": "v",
+    "source": "lm"
+  },
+  "use my": {
+    "t": "Uzu mian",
+    "p": "v",
+    "source": "lm"
+  },
+  "use of": {
+    "t": "uzo de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use the": {
+    "t": "uzi la",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "use this": {
+    "t": "uzi ĉi tiun",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "used": {
+    "t": "uzita",
+    "p": "adj",
+    "source": "lm"
+  },
+  "user": {
+    "t": "uzanto",
+    "p": "n",
+    "source": "lm"
+  },
+  "user on": {
+    "t": "uzanto sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "username": {
+    "t": "uzantnomo",
+    "p": "n",
+    "source": "lm"
+  },
+  "users": {
+    "t": "uzantoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "uses": {
+    "t": "uzas",
+    "p": "v",
+    "source": "lm"
+  },
+  "using": {
+    "t": "uzante",
+    "p": "adv",
+    "source": "lm"
+  },
+  "using github": {
+    "t": "uzante GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "valid": {
+    "t": "valida",
+    "p": "adj",
+    "source": "lm"
+  },
+  "variables": {
+    "t": "variabloj",
+    "p": "n",
+    "source": "lm"
+  },
+  "version": {
+    "t": "versio",
+    "p": "n",
+    "source": "lm"
+  },
+  "version is": {
+    "t": "versio estas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "version of": {
+    "t": "versio de",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view": {
+    "t": "montri",
+    "source": "curated"
+  },
+  "view branch": {
+    "t": "Vidi branĉon",
+    "p": "v",
+    "source": "lm"
+  },
+  "view branch on": {
+    "t": "Vidi branĉon sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view on": {
+    "t": "Vidi sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view on github": {
+    "t": "Vidi sur GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "view pull": {
+    "t": "Vidi petan peton",
+    "p": "v",
+    "source": "lm"
+  },
+  "view pull request": {
+    "t": "Vidi petan peton",
+    "p": "v",
+    "source": "lm"
+  },
+  "want to": {
+    "t": "volas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "warning": {
+    "t": "averto",
+    "source": "curated"
+  },
+  "we were unable": {
+    "t": "Ni ne povis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "website": {
+    "t": "retejo",
+    "p": "n",
+    "source": "lm"
+  },
+  "welcome": {
+    "t": "bonvenon",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "welcome to": {
+    "t": "Bonvenon al",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "welcome to github": {
+    "t": "Bonvenon al GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "were unable": {
+    "t": "ne povis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "when enabled": {
+    "t": "kiam aktivigita",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "while": {
+    "t": "dum",
+    "p": "adv",
+    "source": "lm"
+  },
+  "whitespace": {
+    "t": "spacoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "whitespace changes": {
+    "t": "spacoŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "will be created": {
+    "t": "estos kreitaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "will create": {
+    "t": "kreiĝos",
+    "p": "v",
+    "source": "lm"
+  },
+  "will need": {
+    "t": "bezos",
+    "p": "v",
+    "source": "lm"
+  },
+  "with caution": {
+    "t": "kun atento",
+    "p": "adv",
+    "source": "lm"
+  },
+  "with copilot": {
+    "t": "kun Copilot",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with github": {
+    "t": "kun GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "with others": {
+    "t": "kun aliaj",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "within": {
+    "t": "ene de",
+    "p": "prep",
+    "source": "lm"
+  },
+  "within the": {
+    "t": "en la",
+    "p": "adv",
+    "source": "lm"
+  },
+  "without opening": {
+    "t": "sen malfermi",
+    "p": "adv",
+    "source": "lm"
+  },
+  "work": {
+    "t": "laboro",
+    "p": "n",
+    "source": "lm"
+  },
+  "work on": {
+    "t": "labori sur",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "work sign": {
+    "t": "labora subskribo",
+    "p": "n",
+    "source": "lm"
+  },
+  "workflow": {
+    "t": "laborfluo",
+    "p": "n",
+    "source": "lm"
+  },
+  "worktree": {
+    "t": "labora dosierujo",
+    "source": "curated"
+  },
+  "worktree failed": {
+    "t": "la laborarbo fiaskis",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "worktree name": {
+    "t": "nomo de la laborarbo",
+    "p": "n",
+    "source": "lm"
+  },
+  "worktrees": {
+    "t": "laborarboj",
+    "p": "n",
+    "source": "lm"
+  },
+  "would you like": {
+    "t": "ĉu vi ŝatus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "write": {
+    "t": "skribi",
+    "p": "v",
+    "source": "lm"
+  },
+  "written": {
+    "t": "skribite",
+    "p": "adv",
+    "source": "lm"
+  },
+  "yet": {
+    "t": "ĝis nun",
+    "p": "adv",
+    "source": "lm"
+  },
+  "you agree": {
+    "t": "vi konsentas",
+    "p": "v",
+    "source": "lm"
+  },
+  "you back": {
+    "t": "reveni al vi",
+    "p": "v",
+    "source": "lm"
+  },
+  "you can try": {
+    "t": "vi povas provi",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you encounter": {
+    "t": "vi renkontis",
+    "p": "v",
+    "source": "lm"
+  },
+  "you have changes": {
+    "t": "vi havas ŝanĝojn",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you like": {
+    "t": "ĉu vi ŝatus",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you need": {
+    "t": "vi bezonas",
+    "p": "v",
+    "source": "lm"
+  },
+  "you sure": {
+    "t": "ĉu vi certas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "you trust": {
+    "t": "vi fidas",
+    "p": "v",
+    "source": "lm"
+  },
+  "you want": {
+    "t": "ĉu vi volas",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "your account": {
+    "t": "via konto",
+    "p": "n",
+    "source": "lm"
+  },
+  "your branch": {
+    "t": "via branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "your browser": {
+    "t": "via retumilo",
+    "p": "n",
+    "source": "lm"
+  },
+  "your changes": {
+    "t": "viajaj ŝanĝoj",
+    "p": "n",
+    "source": "lm"
+  },
+  "your current": {
+    "t": "nuntempa branĉo",
+    "p": "n",
+    "source": "lm"
+  },
+  "your file": {
+    "t": "via dosiero",
+    "p": "n",
+    "source": "lm"
+  },
+  "your github": {
+    "t": "via GitHub",
+    "p": "phrase",
+    "source": "lm"
+  },
+  "your global": {
+    "t": "via ĝenerala Git-konfiguro",
+    "p": "n",
+    "source": "lm"
+  },
+  "your local": {
+    "t": "loka maŝino",
+    "p": "n",
+    "source": "lm"
+  },
+  "your machine": {
+    "t": "via maŝino",
+    "p": "n",
+    "source": "lm"
+  },
+  "your repositories": {
+    "t": "viaj reponitorioj",
+    "p": "n",
+    "source": "lm"
+  },
+  "your repository": {
+    "t": "via reponitorio",
+    "p": "n",
+    "source": "lm"
+  },
+  "your selection": {
+    "t": "via elekto",
+    "p": "n",
+    "source": "lm"
+  },
+  "your system": {
+    "t": "via sistemo",
+    "p": "n",
+    "source": "lm"
+  },
+  "your use": {
+    "t": "via uzo",
+    "p": "n",
+    "source": "lm"
+  },
+  "zoom": {
+    "t": "zumo",
+    "p": "n",
+    "source": "lm"
+  }
+}

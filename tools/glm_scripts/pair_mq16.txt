@@ -1,0 +1,48 @@
+���⥫� F:\tmp\sync1622-build-strata: strata-q36.exe �� ����, MMQ � ���: True
+���⥫� F:\tmp\sync1911-build-strata: strata-q36.exe �� ����, MMQ � ���: False
+detect.py: C:\Projects\Strata-3060Ti\engine\tools\packaging\kit
+���� ��᪠: {"drive": "D:", "free_gib": 14.1, "model": "ATA TOSHIBA THNSNK12", "media": "SSD", "bus": "SATA"}
+���� 4: GPU ᢮����� (util=0%, used=0MiB); display-������� �� ���������: 892, E:\TCPU75\Programm\Notepad++\notepad++.exe | 11836, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+дерево F:\tmp\sync1622-build-strata
+  CXX-правил: 183 (из них -std:c++20: 163), с /O2: 183 /Ob2: 183 /DNDEBUG: 183 /Od: 0
+  C-правил: 6 (уникальных наборов 2); CUDA-правил: 107 (уникальных 6, с -Xcompiler=-O2: 107, подпись C2636DD5C56B)
+паритет флагов: зелёный
+дерево F:\tmp\sync1911-build-strata
+  CXX-правил: 150 (из них -std:c++20: 150), с /O2: 150 /Ob2: 150 /DNDEBUG: 150 /Od: 0
+  C-правил: 0 (уникальных наборов 0); CUDA-правил: 80 (уникальных 5, с -Xcompiler=-O2: 80, подпись CDCE446B77A1)
+паритет флагов: зелёный
+=== �窠 grid16-pin-mq16-1 (exe F:\tmp\sync1622-build-strata) ===
+ВНИМАНИЕ: носитель вернул rc=1
+���� �������: 160k (��� --windows - ������������ ���� �����)
+=== tune strata kat-iq4xs 160k att=256 super=8 res=������� port=8186 ===
+{"leg": "strata", "family": "kat-iq4xs", "window": "160k", "ctx": 163840, "chars": 440000, "port": 8186, "super": "8", "att_mb": "256", "reserve_mib": "512", "model_path": "D:\\Strata\\models\\katcoder\\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf", "engine": null, "markers": [], "knobs": {}, "rc": 1, "seconds": 545.3, "note": ["vram gate: 0 MiB ������ (���� 300)"], "stderr_tail": ["  File \"C:\\Program Files\\Python314\\Lib\\urllib\\request.py\", line 1324, in do_open", "    raise URLError(err)", "urllib.error.URLError: <urlopen error [WinError 10061] ����������� �� �����������, �.�. �������� ��������� ������ ������ �� �����������>"], "combo": "256|8", "stamp": "2026-11-19T06:08:12", "build": "sync1622-build-strata", "tag": "grid16-pin-mq16-1"}
+[STOP] rc=1 �� ������� kat-iq4xs strata 160k 256|8
+
+сэмплов: 545 (по 1 с)
+pstate за прогон: P8 (545 с)
+SM clock:     медиана 210 МГц, максимум 210, 95-й 210
+MEM clock:    медиана 405 МГц, максимум 405
+Power:        медиана 12.6 Вт, максимум 13.1 Вт
+Температура:  медиана 32.1 C, максимум 32.6 C
+GPU util:     медиана 0 %, доля сэмплов > 50 %: 0 %
+причины ограничений часов: 0x0000000000000001 (545 с)
+ОТКАЗ: записи в журнале нет
+=== grid16-pin-mq16-1: rc=1 (1 = ��� ����� ��� �������, 2 = ���⥫� �� �����) ===
+=== �窠 grid16-new-mq16-1 (exe F:\tmp\sync1911-build-strata) ===
+ВНИМАНИЕ: носитель вернул rc=1
+���� �������: 160k (��� --windows - ������������ ���� �����)
+=== tune strata kat-iq4xs 160k att=256 super=8 res=������� port=8186 ===
+{"leg": "strata", "family": "kat-iq4xs", "window": "160k", "ctx": 163840, "chars": 440000, "port": 8186, "super": "8", "att_mb": "256", "reserve_mib": "512", "model_path": "D:\\Strata\\models\\katcoder\\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf", "engine": null, "markers": [], "knobs": {}, "rc": 1, "seconds": 545.2, "note": ["vram gate: 0 MiB ������ (���� 300)"], "stderr_tail": ["  File \"C:\\Program Files\\Python314\\Lib\\urllib\\request.py\", line 1324, in do_open", "    raise URLError(err)", "urllib.error.URLError: <urlopen error [WinError 10061] ����������� �� �����������, �.�. �������� ��������� ������ ������ �� �����������>"], "combo": "256|8", "stamp": "2026-11-19T06:17:20", "build": "sync1911-build-strata", "tag": "grid16-new-mq16-1"}
+[STOP] rc=1 �� ������� kat-iq4xs strata 160k 256|8
+
+сэмплов: 545 (по 1 с)
+pstate за прогон: P8 (545 с)
+SM clock:     медиана 210 МГц, максимум 210, 95-й 210
+MEM clock:    медиана 405 МГц, максимум 405
+Power:        медиана 12.4 Вт, максимум 12.6 Вт
+Температура:  медиана 31.6 C, максимум 31.9 C
+GPU util:     медиана 0 %, доля сэмплов > 50 %: 0 %
+причины ограничений часов: 0x0000000000000001 (545 с)
+ОТКАЗ: записи в журнале нет
+=== grid16-new-mq16-1: rc=1 (1 = ��� ����� ��� �������, 2 = ���⥫� �� �����) ===
+=== �窠 grid16-pin-mq16-2 (exe F:\tmp\sync1622-build-strata) ===

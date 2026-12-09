@@ -1,0 +1,15 @@
+{
+  "exe": "G:/tmp/build-f73230/strata.exe",
+  "cwd": "G:/tmp/build-f73230",
+  "args": [
+    "--native", "D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+    "--native-dense-gguf", "D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+    "--ple-gguf", "D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ3_M.gguf",
+    "--expert-profile", "C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin",
+    "--expert-cache", "auto",
+    "--ple-io", "direct",
+    "--kv", "fp16"
+  ],
+  "tokenizer": "C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer",
+  "env": {}
+}

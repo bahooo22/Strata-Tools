@@ -1,0 +1,18 @@
+{
+ "_comment": "Рекомендованный профиль Strata 0.2.16 accel/all (RTX 3060 Ti, 20.11.2026): KAT/HauhauCS/Huihui IQ4 160k. Запуск: python -m serve.server --engine strata --config <этот файл> --port 8186 (cwd engine/terminal). MTP выключен: на 3060 Ti замедляет (tg 11,6 против 14-15). int8-ядра prompt-экспертов включены по умолчанию (коммит cc820825d), env не нужен.",
+ "exe": "F:/tmp/i8fix-build-strata/strata-q36.exe",
+ "cwd": "F:/tmp/i8fix-build-strata",
+ "args": ["--native", "D:/Strata/models/katcoder/KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf",
+          "--max-context", "163840", "--chunk", "128", "--batch", "1", "--no-graph",
+          "--prefill", "2048", "--mtp", "0", "--draft-vocab", "8192", "--kv-type", "q4_0",
+          "--vram-reserve-mib", "512", "--att-mb", "256", "--super-chunk", "8", "--fa", "-2"],
+ "tokenizer": "D:/Strata/packs/qwen36-iq4xs/tokenizer",
+ "model_name": "kat-iq4xs",
+ "arch": "qwen35moe",
+ "lib_dirs": ["F:/tmp/i8fix-build-strata", "F:/CUDA/cuda-13.3/bin"],
+ "log": "E:/tmp/strata-8186_server.log",
+ "port": 8186,
+ "lazy_load": false,
+ "min_free_vram_mib": 0,
+ "env": {}
+}

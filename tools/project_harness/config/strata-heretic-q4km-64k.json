@@ -1,0 +1,45 @@
+{
+  "exe": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build-q3\\strata-q36.exe",
+  "cwd": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine",
+  "args": [
+    "--native",
+    "D:\\Strata\\models\\llmfan46\\Qwen3.6-35B-A3B-uncensored-heretic-Q4_K_M.gguf",
+    "--max-context",
+    "65536",
+    "--chunk",
+    "128",
+    "--batch",
+    "1",
+    "--no-graph",
+    "--prefill",
+    "2048",
+    "--mtp",
+    "0",
+    "--draft-vocab",
+    "8192",
+    "--kv-type",
+    "q4_0",
+    "--vram-reserve-mib",
+    "768",
+    "--att-mb",
+    "256"
+  ],
+  "tokenizer": "D:\\Strata\\packs\\qwen36-heretic\\tokenizer",
+  "model_name": "heretic-q4km-64k",
+  "arch": "qwen35moe",
+  "lib_dirs": [
+    "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build-q3",
+    "F:\\CUDA\\cuda-13.3\\bin"
+  ],
+  "log": "C:\\Projects\\Strata-3060Ti\\harness\\logs\\heretic-q4km-64k.log",
+  "port": 8097,
+  "lazy_load": true,
+  "min_free_vram_mib": 6000,
+  "before_load": "powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Projects\\Strata-3060Ti\\harness\\scripts\\gate_ram.ps1\" 22",
+  "before_load_strict": true,
+  "before_load_timeout_s": 30,
+  "env": {
+    "STRATA_Q36_FA_LAYER": "all",
+    "STRATA_Q36_SUPER_CHUNK": "4"
+  }
+}

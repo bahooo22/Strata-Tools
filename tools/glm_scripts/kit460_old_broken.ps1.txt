@@ -1,0 +1,150 @@
+#Requires -Version 7.0
+<#
+.SYNOPSIS
+    Переносной «быстрый фикс» для П.1 задачи #361: набор файлов, от которого веб-морда оживает на
+    уже собранном комплекте - без пересборки движков.
+
+.DESCRIPTION
+    Зачем отдельный носитель, а не «докачай релиз целиком»: ассет 2026-11-13 (852 018 219 Б) уже
+    лежит у пользователя и на тестируемой машине, а веб-набора в нём нет - его не существовало на
+    момент той упаковки. Пересобирать 852 МиБ ради ~11 МиБ морды - значит гонять CUDA-ноги заново.
+    Поэтому собираются ровно те группы, которых в старом архиве нет или которые правлены:
+
+      kit\serve, kit\strata_control, kit\strata_cli, kit\tools - py-замыкание serve.server и
+                                              статика serve\web (whitelist webfiles.py)
+      kit\runtime                               - автономный интерпретатор комплекта
+      kit\vendor                                - колёса jinja2 / markupsafe / regex по ABI
+      kit\start.ps1, kit\recommend.py           - изменённая точка входа (исполнители B, A)
+      kit\ci\pack_kit.ps1, kit\ci\web_closure.py, kit\ci\smoke_kit.ps1 - изменённые носители
+                                              гейтов и живая проверка обеих ног на машине
+
+    Источник рантайм-групп - СОБРАННОЕ дерево stage той же приёмки, а не исходники репозитория: набор
+    обязан совпадать с тем, что реально уехало в архив, включая обрезку stdlib и дописанный ._pth.
+    Поэтому -Stage обязателен, а его отсутствие - код 2 («проверка не состоялась»), а не пустой zip.
+
+    У трёх носителей гейтов (kit\ci) другой источник и другая раскладка: в комплект ci-скрипты не
+    укладываются - мерка по списку записей архива 2026-11-14 даёт ноль путей kit\ci, -RepoSrc служит
+    только для whitelist'ов морды. Их докладывают отдельной базой в 'ci\' рядом с распакованным
+    комплексом, чтобы на тестируемой машине было чем перепроверить состав и поднять обе ноги.
+
+    Гейты: отсутствующая или пустая группа = отказ по имени группы; путь в наборе не имеет права
+    встречаться дважды; архив обязан начаться с PK (формат по байтам, а не по расширению) и содержать
+    ровно столько записей, сколько файлов на входе (сверка списком bsdtar, а не «на глаз»). Числа
+    групп печатаются всегда - по ним пишется README-пара.
+
+    Коды возврата: 0 - набор собран и сверен; 1 - группа пуста либо состав разошёлся;
+    2 - входа нет (нет -Stage, нет bsdtar), прогон не состоялся.
+
+.EXAMPLE
+    pwsh -NoProfile -File glm\scripts\kit460_portable_webui_pack_2026-11-14.ps1 `
+         -Stage C:\tmp\kit450\stage\gpu-infer-kit -Out E:\tmp\kit-webui-fix.zip
+#>
+param(
+    [string]$Stage = '',
+    [string]$Out = 'E:\tmp\kit-webui-fix.zip',
+    [string]$Tar = 'C:\Windows\System32\tar.exe'
+)
+
+$ErrorActionPreference = 'Continue'
+try { [Console]::OutputEncoding = [System.Text.Encoding]::UTF8 } catch { }
+
+# Порядок = порядок наложения на старый архив: сначала морда, потом интерпретатор, потом скрипты.
+$Groups = @(
+    [pscustomobject]@{ path = 'kit\serve';             why = 'py-замыкание serve.server и статика serve\web' },
+    [pscustomobject]@{ path = 'kit\strata_control';    why = 'управленческие модули, импортируемые сервером' },
+    [pscustomobject]@{ path = 'kit\strata_cli';        why = 'клиентская цепочка, доходящая из serve.server' },
+    [pscustomobject]@{ path = 'kit\tools';             why = 'strata_tokenizer.py: экстракция по vocab.json' },
+    [pscustomobject]@{ path = 'kit\runtime';           why = 'автономный интерпретатор комплекта' },
+    [pscustomobject]@{ path = 'kit\vendor';            why = 'колёса jinja2 / markupsafe / regex по ABI' },
+    [pscustomobject]@{ path = 'kit\start.ps1';         why = 'точка входа пользователя (нога Страты)' },
+    [pscustomobject]@{ path = 'kit\recommend.py';      why = 'подбор параметров под железо' },
+    [pscustomobject]@{ path = 'kit\ci\pack_kit.ps1';   why = 'носитель гейтов состава и манифеста' },
+    [pscustomobject]@{ path = 'kit\ci\web_closure.py'; why = 'AST-замыкание, на котором держится гейт' },
+    [pscustomobject]@{ path = 'kit\ci\smoke_kit.ps1';  why = 'живая проверка обеих ног на машине' }
+)
+
+function Fail([string]$msg, [int]$rc) {
+    Write-Host "ОТКАЗ: $msg"
+    exit $rc
+}
+
+if (-not $Stage) { Fail "каталог -Stage не передан - набор брать не из чего" 2 }
+if (-not (Test-Path -LiteralPath $Stage -PathType Container)) {
+    Fail (("нет собранного дерева '{0}': набор не собирался, а пустой zip выглядел бы как " +
+           '«проверено» там, где проверка не состоялась') -f $Stage) 2
+}
+if (-not (Test-Path -LiteralPath $Tar -PathType Leaf)) {
+    Fail (("нет bsdtar '{0}': сверить состав архива нечем - под Git Bash голый tar это GNU tar, " +
+           'он zip не пишет') -f $Tar) 2
+}
+
+$rows = @()
+$files = @()
+foreach ($g in $Groups) {
+    $full = Join-Path $Stage $g.path
+    if (-not (Test-Path -LiteralPath $full)) {
+        Fail (("группа '{0}' отсутствует в дереве ({1}) - {2}: доливать нечего, а молчаливая " +
+               'пропускаемая группа выдала бы пользователю заведомо битый комплект') -f
+              $g.path, $full, $g.why) 1
+    }
+    $item = Get-Item -LiteralPath $full
+    $f = if ($item.PSIsContainer) {
+        @(Get-ChildItem -LiteralPath $full -File -Recurse -Force |
+          Where-Object { $_.FullName -notmatch '\\__pycache__(\\|$)' -and $_.Extension -ne '.pyc' })
+    } else { @($item) }
+    if ($f.Count -eq 0) {
+        Fail (("группа '{0}' пуста - {1}: доливать нечего") -f $g.path, $g.why) 1
+    }
+    $bytes = [int64]0
+    foreach ($x in $f) { $bytes += $x.Length }
+    $rows += [pscustomobject]@{ Path = $g.path; Files = $f.Count; Bytes = $bytes; Why = $g.why }
+    $files += $f
+}
+$totFiles = [int64]0; $totBytes = [int64]0
+foreach ($r in $rows) { $totFiles += $r.Files; $totBytes += $r.Bytes }
+# Относительные пути от корня stage: именно в такой раскладке файлы накладываются на распакованный
+# архив (внутри zip всё лежит под 'gpu-infer-kit\').
+$rel = @($files | ForEach-Object { $_.FullName.Substring($Stage.Length).TrimStart('\', '/') })
+$relUnique = @($rel | Sort-Object -Unique)
+if ($relUnique.Count -ne $files.Count) {
+    Fail (("файл попал в набор дважды ({0} записей против {1} уникальных путей) - bsdtar бы это " +
+           'проглотил, а приёмка нет') -f $files.Count, $relUnique.Count) 1
+}
+
+Write-Host ''
+Write-Host ('группа'.PadRight(26) + 'файлов'.PadRight(9) + 'байт'.PadRight(14) + 'зачем')
+foreach ($r in $rows) {
+    Write-Host ((('{0}' -f $r.Path).PadRight(26)) + (('{0}' -f $r.Files).PadRight(9)) +
+                (('{0:N0}' -f $r.Bytes).PadRight(14)) + $r.Why)
+}
+Write-Host ('ИТОГО'.PadRight(26) + (('{0}' -f $totFiles).PadRight(9)) +
+            (('{0:N0}' -f $totBytes).PadRight(14)) + 'вход набора')
+
+# Список имён файл-за-файлом, а не шаблон каталога: bsdtar принимает -T со списком, и тогда состав
+# архива доказан этим списком, а не «паттерн что-то подобрал».
+$od = Split-Path -Parent $Out
+if ($od -and -not (Test-Path -LiteralPath $od)) { New-Item -ItemType Directory -Force -Path $od | Out-Null }
+$listFile = Join-Path $od ((Split-Path -Leaf $Out) + '.list.txt')
+[System.IO.File]::WriteAllLines($listFile, $rel, (New-Object System.Text.UTF8Encoding($false)))
+if (Test-Path -LiteralPath $Out) { Remove-Item -LiteralPath $Out -Force }
+& $Tar -a -c -f $Out -C $Stage -T $listFile 2>&1 | ForEach-Object { Write-Host "      $_" }
+$rc = $LASTEXITCODE
+if ($rc -ne 0) { Fail "bsdtar вернул rc=$rc - набора нет" 1 }
+if (-not (Test-Path -LiteralPath $Out -PathType Leaf)) {
+    Fail "bsdtar вернул rc=0, а файла архива нет - запись не состоялась" 1
+}
+$b = [System.IO.File]::ReadAllBytes($Out)
+if ($b.Length -lt 4 -or [char]$b[0] -ne 'P' -or [char]$b[1] -ne 'K') {
+    Fail ("заголовок архива не PK ({0}) - получился не zip" -f (($b[0..1] -join ' '))) 1
+}
+$entries = @(((& $Tar -t -f $Out 2>&1 | Out-String) -split "`r?`n") |
+             Where-Object { $_.Trim() -ne '' } | ForEach-Object { $_.Trim() })
+if ($entries.Count -ne $relUnique.Count) {
+    Fail ("в архиве {0} записей против {1} файлов входа - состав разошёлся") -f `
+         $entries.Count, $relUnique.Count
+}
+Write-Host ''
+Write-Host ("набор: {0} | {1:N0} Б | записей {2} | sha256 {3}" -f $Out,
+            (Get-Item -LiteralPath $Out).Length, $entries.Count,
+            (Get-FileHash -LiteralPath $Out -Algorithm SHA256).Hash.ToLower())
+exit 0

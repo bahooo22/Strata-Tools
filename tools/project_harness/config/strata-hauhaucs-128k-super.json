@@ -1,0 +1,37 @@
+{
+  "exe": "C:\\Projects\\Strata-3060Ti\\engine\\build\\strata-q36.exe",
+  "cwd": "C:\\Projects\\Strata-3060Ti\\engine",
+  "args": [
+    "--native",
+    "G:\\Strata+Llama\\Models\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-IQ4_XS.gguf",
+    "--max-context",
+    "131072",
+    "--chunk",
+    "128",
+    "--batch",
+    "1",
+    "--no-graph",
+    "--prefill",
+    "2048",
+    "--mtp",
+    "0",
+    "--kv-type",
+    "q4_0",
+    "--vram-reserve-mib",
+    "1024"
+  ],
+  "tokenizer": "D:\\Strata\\packs\\qwen36-hauhaucs\\tokenizer",
+  "model_name": "hauhaucs-128k-super",
+  "arch": "qwen35moe",
+  "lib_dirs": [
+    "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build",
+    "F:\\CUDA\\cuda-13.3\\bin"
+  ],
+  "log": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\harness\\logs\\strata-hauhaucs-128k-super.log",
+  "port": 8083,
+  "lazy_load": true,
+  "min_free_vram_mib": 6000,
+  "before_load": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\harness\\scripts\\gate_ram.ps1\" 18",
+  "before_load_strict": true,
+  "before_load_timeout_s": 30
+}

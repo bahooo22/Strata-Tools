@@ -1,0 +1,43 @@
+import json
+import urllib.request
+import urllib.error
+import urllib.parse
+
+IDENTITY = "http://identity:10001/connect/token"
+
+
+def token(client_id, secret, scope, resource):
+    body = urllib.parse.urlencode({
+        "grant_type": "client_credentials", "client_id": client_id,
+        "client_secret": secret, "scope": scope, "resource": resource,
+    }).encode()
+    req = urllib.request.Request(IDENTITY, data=body, method="POST")
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return json.load(r)["access_token"]
+
+
+def call(url, at):
+    req = urllib.request.Request(url, method="GET")
+    req.add_header("Authorization", "Bearer " + at)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status, r.read()[:400].decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, e.read()[:400].decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001
+        return "ERR", f"{type(e).__name__}: {e}"
+
+
+t_core = token("tezam.parser.core", "core-secret-change-in-prod", "tezam.parser.core", "http://localhost:10006")
+t_ai = token("tezam.parser.bot.admin", "bot-admin-secret-change-in-prod", "tezam.parser.bot.admin", "http://localhost:10003")
+
+for url, at in [
+    ("http://sources:10006/api/v1/sources/paged/0", t_core),
+    ("http://sources:10006/api/v1/sources/1467a5b9-e61f-82b0-425b-7ec75f5c5029", t_core),
+    ("http://workflow:10007/api/v1/content-tasks/paged/0", t_core),
+    ("http://core:10002/api/v1/parsed-contents/paged/0", t_core),
+    ("http://aiservice:10003/api/v1/ai/prompts/", t_ai),
+    ("http://aiservice:10003/api/v1/ai/providers/", t_ai),
+]:
+    st, body = call(url, at)
+    print(f"\n--- {url} -> {st}\n{body}")

@@ -1,0 +1,39 @@
+{
+  "exe": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build\\strata-q36.exe",
+  "cwd": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine",
+  "args": [
+    "--native",
+    "D:\\Strata\\models\\katcoder\\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf",
+    "--max-context",
+    "131072",
+    "--chunk",
+    "128",
+    "--batch",
+    "1",
+    "--no-graph",
+    "--prefill",
+    "2048",
+    "--mtp",
+    "0",
+    "--kv-type",
+    "q4_0",
+    "--vram-reserve-mib",
+    "512",
+    "--att-mb",
+    "64"
+  ],
+  "tokenizer": "D:\\Strata\\packs\\qwen36-iq4xs\\tokenizer",
+  "model_name": "kat-iq4xs-128k-att64",
+  "arch": "qwen35moe",
+  "lib_dirs": [
+    "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build",
+    "F:\\CUDA\\cuda-13.3\\bin"
+  ],
+  "log": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\harness\\logs\\strata-kat-iq4xs-128k-att64.log",
+  "port": 8082,
+  "lazy_load": true,
+  "min_free_vram_mib": 6000,
+  "before_load": "powershell -NoProfile -ExecutionPolicy Bypass -File \"E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\harness\\scripts\\gate_ram.ps1\" 18",
+  "before_load_strict": true,
+  "before_load_timeout_s": 30
+}

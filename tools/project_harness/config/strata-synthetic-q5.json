@@ -1,0 +1,34 @@
+{
+  "exe": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build\\strata-q36.exe",
+  "cwd": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine",
+  "args": [
+    "--native",
+    "D:\\Strata\\Models\\Test\\synthetic-qwen35moe-q5_1.gguf",
+    "--max-context",
+    "16384",
+    "--chunk",
+    "128",
+    "--batch",
+    "1",
+    "--no-graph",
+    "--prefill",
+    "auto",
+    "--mtp",
+    "0",
+    "--kv-type",
+    "q4_0",
+    "--vram-reserve-mib",
+    "768"
+  ],
+  "tokenizer": "D:\\Strata\\packs\\qwen36-iq4xs\\tokenizer",
+  "model_name": "synthetic-q5",
+  "arch": "qwen35moe",
+  "lib_dirs": [
+    "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\engine\\build",
+    "F:\\CUDA\\cuda-13.3\\bin"
+  ],
+  "log": "E:\\eXample\\Documents\\Source\\Github\\Strata-3060Ti\\harness\\logs\\strata-synthetic-q5.log",
+  "port": 8084,
+  "lazy_load": true,
+  "min_free_vram_mib": 512
+}

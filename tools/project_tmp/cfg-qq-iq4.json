@@ -1,0 +1,15 @@
+{
+  "exe": "G:/tmp/build-q4lite-geom/strata.exe",
+  "cwd": "C:/Projects/Strata-3060Ti/tmp",
+  "args": [
+    "--pack", "D:/Strata/packs/qwen4-heretic-iq4",
+    "--native", "G:/qwen4/trunk-heretic-iq4.gguf",
+    "--native-dense-gguf", "G:/qwen4/trunk-heretic-iq4.gguf",
+    "--ple-gguf", "D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf",
+    "--expert-profile", "C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin",
+    "--spec", "2",
+    "--ple-io", "direct"
+  ],
+  "tokenizer": "C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer",
+  "env": {}
+}

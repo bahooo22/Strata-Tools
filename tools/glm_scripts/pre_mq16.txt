@@ -1,0 +1,14 @@
+���⥫� F:\tmp\sync1622-build-strata: strata-q36.exe �� ����, MMQ � ���: True
+���⥫� F:\tmp\sync1911-build-strata: strata-q36.exe �� ����, MMQ � ���: False
+detect.py: C:\Projects\Strata-3060Ti\engine\tools\packaging\kit
+���� ��᪠: {"drive": "D:", "free_gib": 14.1, "model": "ATA TOSHIBA THNSNK12", "media": "SSD", "bus": "SATA"}
+���� 4: GPU ᢮����� (util=0%, used=0MiB); display-������� �� ���������: 892, E:\TCPU75\Programm\Notepad++\notepad++.exe | 11836, C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+дерево F:\tmp\sync1622-build-strata
+  CXX-правил: 183 (из них -std:c++20: 163), с /O2: 183 /Ob2: 183 /DNDEBUG: 183 /Od: 0
+  C-правил: 6 (уникальных наборов 2); CUDA-правил: 107 (уникальных 6, с -Xcompiler=-O2: 107, подпись C2636DD5C56B)
+паритет флагов: зелёный
+дерево F:\tmp\sync1911-build-strata
+  CXX-правил: 150 (из них -std:c++20: 150), с /O2: 150 /Ob2: 150 /DNDEBUG: 150 /Od: 0
+  C-правил: 0 (уникальных наборов 0); CUDA-правил: 80 (уникальных 5, с -Xcompiler=-O2: 80, подпись CDCE446B77A1)
+паритет флагов: зелёный
+��䫠�� ����� (���� ���⮢)

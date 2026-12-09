@@ -1,0 +1,36 @@
+05:24:47 ggml в слитом дереве: 3cf03257f219afbe7334045ff7c6a06ac68c627d Sun Sep 20 16:08:11 2026 +0800
+05:24:47 голова дерева: c8f9562ed
+05:24:47 nvcc: F:\CUDA\cuda-13.3\bin\nvcc.exe
+05:24:47 создам F:\tmp\sync1911-build-strata
+05:24:47 свободно на томе сборки: 56,6 ГиБ
+05:24:47 префлайт: зелёный
+05:24:47 саботаж-контроль носителя
+05:24:48 перенесено: -DSTRATA_PORTABLE=ON -DSTRATA_ENABLE_CUDA=ON -DSTRATA_BUILD_TESTS=OFF
+05:24:48 брошено апстримом: STRATA_MMQ=ON STRATA_MMQ_KQUANTS=ON STRATA_MMQ_TQ_OVERLAY=ON
+05:24:48 исходы проверки кэша: own=own foreign=foreign:E:\other\tree none=no-home-line
+05:24:48 несуществующий cmake-файл даёт ноль живых опций: True
+05:24:48 саботаж-контроль: зелёный
+05:24:48 перенесено опций: 17; брошено: 6
+05:24:48   брошена (её нет в слитом дереве): STRATA_MMQ=ON
+05:24:48   брошена (её нет в слитом дереве): STRATA_MMQ_KQUANTS=ON
+05:24:48   брошена (её нет в слитом дереве): STRATA_MMQ_TAB=OFF
+05:24:48   брошена (её нет в слитом дереве): STRATA_MMQ_TQ_OVERLAY=ON
+05:24:48   брошена (её нет в слитом дереве): STRATA_ORCA_Q4KS_MMQ=OFF
+05:24:48   брошена (её нет в слитом дереве): STRATA_PREFILL_MMQ=OFF
+05:24:48 vcvars: F:\Program Files\Microsoft Visual Studio\18\Professional
+05:24:52 cmake: C:\Projects\Strata-3060Ti\engine\.venv\Lib\site-packages\cmake\data\bin\cmake.exe ; ninja: C:\Projects\Strata-3060Ti\engine\.venv\Scripts\ninja.exe
+05:24:52 cmake -S C:\Projects\Strata-3060Ti\engine\engine -B F:\tmp\sync1911-build-strata -G Ninja -DCMAKE_CUDA_ARCHITECTURES=86;89;120 -DSTRATA_AMD_COMMUNITY_TUNING=ON -DSTRATA_BUILD_CONVERSATION_TESTS=OFF -DSTRATA_BUILD_SPLIT=OFF -DSTRATA_BUILD_TESTS=OFF -DSTRATA_ENABLE_CUDA=ON -DSTRATA_ENABLE_HIP=OFF -DSTRATA_ENABLE_SYCL=OFF -DSTRATA_EXPERIMENTAL_SM60=OFF -DSTRATA_GEOMETRY=flash_next -DSTRATA_HIP_GFX906=OFF -DSTRATA_NATIVE_EXPERTS=ON -DSTRATA_OWN_CPU_QUANT=ON -DSTRATA_PARITY_GFX1100_QSA_SCORES=OFF -DSTRATA_PORTABLE=ON -DSTRATA_Q6K_EXPERTS=ON -DSTRATA_WERROR=OFF -DSTRATA_WINDOW_MAX_T=auto
+05:25:29 configure rc=0 за 37 с
+05:25:29 кэш после настройки: own
+05:25:29 настройка: зелёная
+05:44:50 build rc=0 за 1 161 с
+05:44:50 strata.exe = 170 633 728 Б, штамп 2026-11-19 05:44:47
+05:44:50 strata-q36.exe = 87 032 320 Б, штамп 2026-11-19 05:44:46
+python : ╨║╨╛╨╝╨╝╨╕╤В╨╛╨▓ src/ ╨┐╨╛╨╖╨╢╨╡ ╤И╤В╨░╨╝╨┐╨░ exe: ╨╜╨╡ ╨╕╨╖╨╝╨╡╤А╨╡╨╜╨╛ (rev-list ╨▓╨╡╤А╨╜╤Г╨╗ 128)
+E:\eXample\Documents\Source\Github\_work_with_llm\glm\scripts\build_strata_nommq_2026-11-19.ps1:241 знак:11
++     $hy = python -X utf8 $Hygiene --builddir $BuildDir --out (Join-Pa ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (╨║╨╛╨╝╨╝╨╕╤В╨╛╨...╨╡╤А╨╜╤Г╨╗ 128):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+rc_all=1

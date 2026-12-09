@@ -1,0 +1,7 @@
+05:24:31 саботаж-контроль носителя
+05:24:31 перенесено: -DSTRATA_PORTABLE=ON -DSTRATA_ENABLE_CUDA=ON -DSTRATA_BUILD_TESTS=OFF
+05:24:31 брошено апстримом: STRATA_MMQ=ON STRATA_MMQ_KQUANTS=ON STRATA_MMQ_TQ_OVERLAY=ON
+05:24:31 исходы проверки кэша: own=own foreign=foreign:E:\other\tree none=no-home-line
+05:24:31 несуществующий cmake-файл даёт ноль живых опций: True
+05:24:31 саботаж-контроль: зелёный
+05:24:31 вердикт: rc=0
