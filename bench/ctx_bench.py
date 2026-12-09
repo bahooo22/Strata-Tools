@@ -225,14 +225,19 @@ def suite_full(a, corpus: str, rnd: random.Random) -> list[dict]:
 
 def suite_needle(a, corpus: str, rnd: random.Random) -> list[dict]:
     rows = []
-    for frac, label in ((0.5, "mid"), (0.93, "end")):
+    for frac in (getattr(a, "needle_fracs", None) or (0.5, 0.75, 0.93, 0.98)):
+        label = "%d%%" % round(frac * 100)
         n = make_needle(rnd)
         prompt = insert_at(corpus, n["text"], frac) + "\n\n" + needle_question(n)
         t0 = time.time()
-        ans, usage = ask(a.port, [{"role": "user", "content": prompt}], 64)
+        ans, usage = ask(a.port, [{"role": "user", "content": prompt}], 256)
         rows.append({"suite": "needle", "window": a.window, "position": label, "needle": n["code"],
                      "number": n["number"], "latency_s": round(time.time() - t0, 1),
                      "completion_tokens": usage.get("completion_tokens"), "answer_head": ans[:120], **hit(ans, n)})
+        _p = (pathlib.Path(a.out or ".") / (a.tag + ".jsonl")) if getattr(a, "tag", "") else None
+        if _p is not None:
+            _p.parent.mkdir(parents=True, exist_ok=True)
+            _p.write_text(chr(10).join(json.dumps(r, ensure_ascii=False) for r in rows) + chr(10), encoding="utf-8")
     return rows
 
 
@@ -286,9 +291,12 @@ def main() -> int:
     ap.add_argument("--prefill", default="4096")
     ap.add_argument("--ckpt-n", type=int, default=8, help="q36 GDN checkpoint ring depth (0 = off); needs a build with the R2 port")
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--needle-fracs", default="", help="comma list of needle positions, e.g. 0.5,0.75,0.93,0.98")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
 
+    if a.needle_fracs:
+        a.needle_fracs = tuple(float(x) for x in a.needle_fracs.split(",") if x.strip())
     if a.selftest:
         corpus = load_corpus(30000)
         assert "=== FILE " in corpus and len(corpus) > 30000
