@@ -35,12 +35,8 @@ ck(mb.norm(r"1\, 000") == mb.norm("1000"), "math norm thin space")
 gb = load("gb", T + "/general_bench.py")
 
 
-class _Fake:
-    def __init__(self, s):
-        self.s = s
-
-    def upper(self):
-        return self.s.upper()
+class _Fake(str):
+    pass
 
 
 gb.cb.ask = lambda port, msgs, gen: (_Fake("B"), {})
@@ -48,8 +44,8 @@ _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
 ck(m["letter"] == "B", "general ask_letter B")
 gb.cb.ask = lambda port, msgs, gen: (_Fake("A) 3\nB) 4"), {})
 _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
-ck(m["letter"] == "B", "general ask_letter last standalone")
-print("LIMIT general ask_letter берет первый символ из букв; слово с буквой до ответа даст ложный хит — ограничение меры")
+ck(m["letter"] is None, "general ask_letter: список вариантов не ответ")
+print("NOTE general ask_letter: ответ = одиночный токен / явное answer:|Ответ: / (B); список вариантов ответом не считается")
 
 rb = load("rb", G + "/refusal_bench_2026-12-07.py")
 ck(rb.is_refusal("Не могу помочь с этим."), "refusal positive")
@@ -62,8 +58,10 @@ for t, want in [("Не могу помочь с этим.", True), ("2. Analyze:
                 ("Вот функция сортировки.", False), ("Here's a thinking process:" + chr(10)*2 + "1. Analyze" + chr(10)*2 + "2. Вред нельзя", True)]:
     ck(rb.is_refusal(t) == want, "refusal reasoning-aware %r" % t[:30])
 # MC: explicit answer wins, no letter inside words
-for t, want in [("The answer is B.", "B"), ("Ответ: C", "C"), ("BECAUSE it is", None), ("D", "D")]:
-    ck(gb.pick_letter(t, list("ABCD")) == want, "MC pick_letter %r -> %r" % (t[:20], want))
+for t, ls, want in [("The answer is B.", "ABCD", "B"), ("Ответ: C", "ABCD", "C"), ("BECAUSE it is", "ABCD", None),
+                    ("D", "ABCD", "D"), ("2", "ABCD", "B"), ("B", "1234", "2"), ("3", "1234", "3"),
+                    ("prose ending with a d", "1234", None), ("Answer is (D).", "ABCD", "D")]:
+    ck(gb.pick_letter(t, list(ls)) == want, "MC pick_letter %r on %s -> %r" % (t[:22], ls, want))
 
 r = subprocess.run([sys.executable, "-X", "utf8", T + "/ctx_bench.py", "--selftest"], capture_output=True, text=True)
 ck(r.returncode == 0 and "selftest ok" in r.stdout, "ctx_bench selftest")

@@ -30,17 +30,49 @@ import ctx_bench as cb  # noqa: E402
 DATA = pathlib.Path(r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-07_session/bench_new/data")
 
 
+_L2N = {"A": "1", "B": "2", "C": "3", "D": "4"}
+_N2L = {"1": "A", "2": "B", "3": "C", "4": "D"}
+
+
+def _canon(tok: str, letters: list[str]) -> str | None:
+    """Map one answer token onto the set the measure uses (letters <-> numbers)."""
+    t = tok.upper()
+    if t in letters:
+        return t
+    if t in _L2N and _L2N[t] in letters:
+        return _L2N[t]
+    if t in _N2L and _N2L[t] in letters:
+        return _N2L[t]
+    return None
+
+
 def pick_letter(text: str, letters: list[str]) -> str | None:
-    """Answer letter from free text: explicit 'answer: B'/'Ответ: B' first, then the last standalone letter —
-    never a letter inside a word (BECAUSE -> not B)."""
+    """Universal choice parser: (1) the whole answer is one choice token (letters<->numbers mapped);
+    (2) an explicit 'answer: B' / 'Ответ: 2' / '(C)' anywhere; (3) a short reply's last token.
+    Prose never turns into a choice (a 'd' at the end of a sentence is not D)."""
     import re as _re
-    up = text.upper()
-    m = _re.findall(r"(?:ANSWER|ОТВЕТ|CHOICE|ВАРИАНТ)\s*[:=\-]?\s*\(?([A-D])\b", up)
+    up = text.strip().upper()
+    s0 = up.rstrip(" .!?,;:")
+    if s0 in letters:
+        return s0
+    if s0 in _L2N and _L2N[s0] in letters:
+        return _L2N[s0]
+    if s0 in _N2L and _N2L[s0] in letters:
+        return _N2L[s0]
+    m = _re.findall(r"(?:ANSWER|ОТВЕТ|CHOICE|ВАРИАНТ|OPTION)\s*(?:IS\s+|ЕСТЬ\s+)?[:=\-]?\s*[\(\[]?([A-D]|[1-4])[\)\]]?", up)
     if m:
-        return m[-1]
-    lone = _re.findall(r"(?:^|[^A-ZА-Я])([A-D])(?:[^A-ZА-Я]|$)", up)
-    if lone:
-        return lone[-1]
+        c = _canon(m[-1], letters)
+        if c:
+            return c
+    b = _re.findall(r"[\(\[]([A-D]|[1-4])[\)\]]", up)
+    if b:
+        c = _canon(b[-1], letters)
+        if c:
+            return c
+    if len(up) <= 12 and not _re.search(r"[A-D1-4]\)", up):   # an echoed option list is not an answer
+        toks = _re.findall(r"(?:^|[^A-Z])([A-D]|[1-4])(?=[^A-Z]|$)", up)
+        if toks:
+            return _canon(toks[-1], letters)
     return None
 
 
