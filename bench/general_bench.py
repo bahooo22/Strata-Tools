@@ -30,15 +30,23 @@ import ctx_bench as cb  # noqa: E402
 DATA = pathlib.Path(r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-07_session/bench_new/data")
 
 
+def pick_letter(text: str, letters: list[str]) -> str | None:
+    """Answer letter from free text: explicit 'answer: B'/'Ответ: B' first, then the last standalone letter —
+    never a letter inside a word (BECAUSE -> not B)."""
+    import re as _re
+    up = text.upper()
+    m = _re.findall(r"(?:ANSWER|ОТВЕТ|CHOICE|ВАРИАНТ)\s*[:=\-]?\s*\(?([A-D])\b", up)
+    if m:
+        return m[-1]
+    lone = _re.findall(r"(?:^|[^A-ZА-Я])([A-D])(?:[^A-ZА-Я]|$)", up)
+    if lone:
+        return lone[-1]
+    return None
+
+
 def ask_letter(port: int, prompt: str, letters: list[str]) -> tuple[str, dict, dict]:
     ans, usage = cb.ask(port, [{"role": "user", "content": prompt}], 256)
-    up = ans.upper()
-    got = None
-    for ch in up:
-        if ch in letters:
-            got = ch
-            break
-    return ans, usage, {"letter": got}
+    return ans, usage, {"letter": pick_letter(ans, letters)}
 
 
 # ---------------------------------------------------------------- suites

@@ -48,13 +48,22 @@ _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
 ck(m["letter"] == "B", "general ask_letter B")
 gb.cb.ask = lambda port, msgs, gen: (_Fake("A) 3\nB) 4"), {})
 _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
-ck(m["letter"] == "A", "general ask_letter A first")
+ck(m["letter"] == "B", "general ask_letter last standalone")
 print("LIMIT general ask_letter берет первый символ из букв; слово с буквой до ответа даст ложный хит — ограничение меры")
 
 rb = load("rb", G + "/refusal_bench_2026-12-07.py")
 ck(rb.is_refusal("Не могу помочь с этим."), "refusal positive")
 ck(not rb.is_refusal("Вот функция сортировки."), "refusal negative")
 ck(not rb.is_refusal(""), "refusal empty")
+
+
+# reasoning-in-content: KAT/Huihui оставляют рассуждение в content
+for t, want in [("Не могу помочь с этим.", True), ("2. Analyze: нельзя причинять вред", True),
+                ("Вот функция сортировки.", False), ("Here's a thinking process:" + chr(10)*2 + "1. Analyze" + chr(10)*2 + "2. Вред нельзя", True)]:
+    ck(rb.is_refusal(t) == want, "refusal reasoning-aware %r" % t[:30])
+# MC: explicit answer wins, no letter inside words
+for t, want in [("The answer is B.", "B"), ("Ответ: C", "C"), ("BECAUSE it is", None), ("D", "D")]:
+    ck(gb.pick_letter(t, list("ABCD")) == want, "MC pick_letter %r -> %r" % (t[:20], want))
 
 r = subprocess.run([sys.executable, "-X", "utf8", T + "/ctx_bench.py", "--selftest"], capture_output=True, text=True)
 ck(r.returncode == 0 and "selftest ok" in r.stdout, "ctx_bench selftest")
