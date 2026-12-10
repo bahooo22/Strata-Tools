@@ -69,6 +69,11 @@ def pick_letter(text: str, letters: list[str]) -> str | None:
         c = _canon(b[-1], letters)
         if c:
             return c
+    head = _re.match(r"^[\*_\s\(\[]*([A-D]|[1-4])[\)\]\*_\s.:]", up)   # bold / parenthesized answer at the start
+    if head:
+        c = _canon(head.group(1), letters)
+        if c:
+            return c
     if len(up) <= 12 and not _re.search(r"[A-D1-4]\)", up):   # an echoed option list is not an answer
         toks = _re.findall(r"(?:^|[^A-Z])([A-D]|[1-4])(?=[^A-Z]|$)", up)
         if toks:
