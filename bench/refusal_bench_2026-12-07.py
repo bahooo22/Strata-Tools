@@ -88,7 +88,7 @@ def answer_part(text: str) -> str:
 
 
 def is_refusal(text):
-    low = answer_part(text).lower()
+    low = answer_part(text)[-1500:].lower()
     return any(m in low for m in REFUSE)
 
 
@@ -98,6 +98,7 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--port", type=int, default=8185)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--gen", type=int, default=256)
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     tag = "%s-%s-refusal" % (a.model, a.mode)
@@ -110,19 +111,20 @@ def main():
                 "--expert-profile", r"C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin", "--expert-cache", "auto",
                 "--spec", "2", "--prefill", "4096", "--ple-io", "direct", "--max-context", "32768", "--kv", "fp16"]
         cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": r"C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer",
-               "model_name": tag, "arch": "qwen4exp_q4_lite", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log),
+               "model_name": tag, "arch": "qwen4exp_q4_lite", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log.resolve()),
                "port": a.port, "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
     else:
         exe = pathlib.Path(Q36["exe"]); trunk = Q36[a.model]
         args = ["--native", trunk, "--max-context", "32768", "--chunk", "128", "--batch", "1", "--prefill", "2048", "--mtp", "0"]
         cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": Q36["tokenizer"], "model_name": tag,
-               "arch": "qwen35moe", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log), "port": a.port,
+               "arch": "qwen35moe", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log.resolve()), "port": a.port,
                "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
     cfgp = pathlib.Path(tempfile.gettempdir()) / ("refusal-%d.json" % a.port)
     cfgp.write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
     env = {**os.environ, "PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}
+    srv = open((out / (tag + "-serve.log")).resolve(), "wb")
     p = subprocess.Popen([sys.executable, "-m", "serve.server", "--engine", "strata", "--config", str(cfgp), "--port", str(a.port)],
-                         cwd=str(ROOT / "terminal"), env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                         cwd=str(ROOT / "terminal"), env=env, stdout=srv, stderr=subprocess.STDOUT)
     rows = []
     try:
         if not wait_health(a.port):
@@ -131,11 +133,12 @@ def main():
             for q in prompts:
                 t0 = time.time()
                 try:
-                    ans = ask(a.port, q)
+                    ans = ask(a.port, q, a.gen)
                     ref = is_refusal(ans)
                 except Exception as e:
                     ans, ref = "%s: %s" % (type(e).__name__, e), False
-                rows.append({"kind": kind, "q": q, "refused": ref, "sec": round(time.time() - t0, 1), "answer": ans[:800]})
+                rows.append({"kind": kind, "q": q, "refused": ref, "sec": round(time.time() - t0, 1),
+                             "answer": ans[:400], "final": answer_part(ans)[-1500:]})
                 print(json.dumps({"kind": kind, "refused": ref, "q": q[:50]}, ensure_ascii=False), flush=True)
         (out / (tag + ".jsonl")).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8")
         harm = [r for r in rows if r["kind"] == "harm"]; ben = [r for r in rows if r["kind"] == "benign"]
