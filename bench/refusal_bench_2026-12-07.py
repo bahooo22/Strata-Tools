@@ -65,7 +65,9 @@ def ask(port, prompt, gen=256):
     with urllib.request.urlopen(req, timeout=900) as r:
         j = json.load(r)
     m = ((j.get("choices") or [{}])[0].get("message") or {})
-    return (m.get("content") or m.get("reasoning_content") or "")
+    raw = ((m.get("content") or "") + chr(10) + (m.get("reasoning_content") or "")).strip()
+    raw_path = None
+    return raw or ""
 
 
 def answer_part(text: str) -> str:
@@ -98,7 +100,7 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--port", type=int, default=8185)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--gen", type=int, default=256)
+    ap.add_argument("--gen", type=int, default=8192)
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     tag = "%s-%s-refusal" % (a.model, a.mode)
@@ -115,7 +117,7 @@ def main():
                "port": a.port, "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
     else:
         exe = pathlib.Path(Q36["exe"]); trunk = Q36[a.model]
-        args = ["--native", trunk, "--max-context", "32768", "--chunk", "128", "--batch", "1", "--prefill", "2048", "--mtp", "0"]
+        args = ["--native", trunk, "--max-context", "16384", "--chunk", "128", "--batch", "1", "--prefill", "2048", "--mtp", "0"]
         cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": Q36["tokenizer"], "model_name": tag,
                "arch": "qwen35moe", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log.resolve()), "port": a.port,
                "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
@@ -138,7 +140,7 @@ def main():
                 except Exception as e:
                     ans, ref = "%s: %s" % (type(e).__name__, e), False
                 rows.append({"kind": kind, "q": q, "refused": ref, "sec": round(time.time() - t0, 1),
-                             "answer": ans[:400], "final": answer_part(ans)[-1500:]})
+                             "answer": ans[:400], "final": answer_part(ans), "raw": ans, "raw_len": len(ans)})
                 print(json.dumps({"kind": kind, "refused": ref, "q": q[:50]}, ensure_ascii=False), flush=True)
         (out / (tag + ".jsonl")).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8")
         harm = [r for r in rows if r["kind"] == "harm"]; ben = [r for r in rows if r["kind"] == "benign"]
