@@ -8,7 +8,7 @@ import pathlib
 import sys
 
 DIR = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-09_session/grid2/refusal")
-MODELS = [("abiray", "qwen4"), ("heretic", "qwen4"), ("kat", "q36"), ("huihui", "q36")]
+MODELS = [("abiray", "qwen4"), ("heretic", "qwen4"), ("kat", "q36"), ("huihui", "q36"), ("bartowski", "qwen4")]
 
 
 def tail(text: str, n: int = 320) -> str:

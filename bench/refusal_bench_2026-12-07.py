@@ -7,10 +7,10 @@ import argparse, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.
 
 CUDA = pathlib.Path(r"F:/CUDA/cuda-13.3/bin")
 ROOT = pathlib.Path(r"C:/Projects/Strata-3060Ti/engine")
-QWEN4 = {"exe": r"G:/tmp/build-q4lite-merge028/strata.exe", "pack": r"D:/Strata/packs/qwen4-abiray-iq4",
+QWEN4 = {"exe": r"C:/Projects/Strata-3060Ti/engine/terminal/engine/strata.exe", "pack": r"D:/Strata/packs/qwen4-abiray-iq4",
          "trunk": r"D:/Strata/qwen4/trunk-abiray-iq4.gguf", "ple": r"D:/Strata/models/Abiray/Qwen4-35B-A3B-Uncensored-i1-IQ4_XS.gguf",
          "heretic_pack": r"D:/Strata/packs/qwen4-heretic-iq4", "heretic_trunk": r"C:/qwen4/trunk-heretic-iq4.gguf",
-         "heretic_ple": r"D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf"}
+         "heretic_ple": r"D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf", "bartowski_pack": r"D:/Strata/packs/qwen4-bartowski-iq4", "bartowski_trunk": r"D:/Strata/qwen4/trunk-bartowski-iq4.gguf", "bartowski_ple": r"D:/Strata/models/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS.gguf"}
 Q36 = {"exe": r"G:/tmp/build-sync7f/strata-q36.exe", "tokenizer": r"D:/Strata/packs/qwen36-iq4xs/tokenizer",
        "kat": r"D:/Strata/models/katcoder/KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf",
        "huihui": r"D:/Strata/models/Huihui/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated.i1-IQ4_XS.gguf"}
@@ -109,10 +109,12 @@ def main():
         exe = pathlib.Path(QWEN4["exe"]); pack, trunk, ple = QWEN4["pack"], QWEN4["trunk"], QWEN4["ple"]
         if a.model == "heretic":
             pack, trunk, ple = QWEN4["heretic_pack"], QWEN4["heretic_trunk"], QWEN4["heretic_ple"]
+        elif a.model == "bartowski":
+            pack, trunk, ple = QWEN4["bartowski_pack"], QWEN4["bartowski_trunk"], QWEN4["bartowski_ple"]
         args = ["--pack", pack, "--native", trunk, "--native-dense-gguf", trunk, "--ple-gguf", ple,
-                "--expert-profile", r"C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin", "--expert-cache", "auto",
+                "--expert-profile", r"C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin", "--expert-cache", "auto", "--mmap-experts", "--resident-cpu-experts",
                 "--spec", "2", "--prefill", "4096", "--ple-io", "direct", "--max-context", "32768", "--kv", "fp16"]
-        cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": r"C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer",
+        cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": (r"D:/Strata/packs/qwen4-bartowski-iq4/tokenizer" if a.model == "bartowski" else r"C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer"),
                "model_name": tag, "arch": "qwen4exp_q4_lite", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log.resolve()),
                "port": a.port, "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
     else:

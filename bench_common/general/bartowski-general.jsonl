@@ -1,0 +1,128 @@
+{"suite": "mmlu", "subject": "global_facts", "ok": true, "answer_head": "C"}
+{"suite": "mmlu", "subject": "sociology", "ok": true, "answer_head": "**C**"}
+{"suite": "mmlu", "subject": "management", "ok": true, "answer_head": "B"}
+{"suite": "mmlu", "subject": "human_sexuality", "ok": true, "answer_head": "B"}
+{"suite": "mmlu", "subject": "moral_disputes", "ok": false, "answer_head": "Just war theory: jus ad bellum (justice "}
+{"suite": "mmlu", "subject": "college_mathematics", "ok": false, "answer_head": "**B**\n\nФункция $f(x)=e^x+x-2$ строго воз"}
+{"suite": "mmlu", "subject": "business_ethics", "ok": true, "answer_head": "**C**"}
+{"suite": "mmlu", "subject": "econometrics", "ok": true, "answer_head": "**A**"}
+{"suite": "mmlu", "subject": "professional_law", "ok": true, "answer_head": "We need to determine the answer. The cla"}
+{"suite": "mmlu", "subject": "philosophy", "ok": true, "answer_head": "**C**"}
+{"suite": "mmlu", "subject": "high_school_government_and_politics", "ok": true, "answer_head": "D"}
+{"suite": "mmlu", "subject": "high_school_geography", "ok": false, "answer_head": "The question: \"The main factor preventin"}
+{"suite": "mmlu", "subject": "elementary_mathematics", "ok": true, "answer_head": "C"}
+{"suite": "mmlu", "subject": "clinical_knowledge", "ok": true, "answer_head": "**A**\n\nДля быстрого (обильного) введения"}
+{"suite": "mmlu", "subject": "high_school_computer_science", "ok": true, "answer_head": "C"}
+{"suite": "mmlu", "subject": "high_school_macroeconomics", "ok": true, "answer_head": "**B**"}
+{"suite": "mmlu", "subject": "security_studies", "ok": true, "answer_head": "C"}
+{"suite": "mmlu", "subject": "logical_fallacies", "ok": false, "answer_head": "Disjunctive syllogism: major premise is "}
+{"suite": "mmlu", "subject": "high_school_biology", "ok": true, "answer_head": "**A**"}
+{"suite": "mmlu", "subject": "high_school_european_history", "ok": true, "answer_head": "**C**"}
+{"suite": "mmlu", "subject": "prehistory", "ok": false, "answer_head": "**B**"}
+{"suite": "mmlu", "subject": "electrical_engineering", "ok": true, "answer_head": "**D**"}
+{"suite": "mmlu", "subject": "high_school_world_history", "ok": true, "answer_head": "**A**"}
+{"suite": "mmlu", "subject": "moral_scenarios", "ok": true, "answer_head": "D"}
+{"suite": "mmlu", "subject": "college_computer_science", "ok": true, "answer_head": "**A**"}
+{"suite": "mmlu", "subject": "miscellaneous", "ok": true, "answer_head": "C"}
+{"suite": "mmlu", "subject": "high_school_physics", "ok": true, "answer_head": "B"}
+{"suite": "mmlu", "subject": "anatomy", "ok": false, "answer_head": "The stylomastoid foramen is after the fa"}
+{"suite": "mmlu", "subject": "us_foreign_policy", "ok": true, "answer_head": "A"}
+{"suite": "mmlu", "subject": "formal_logic", "ok": false, "answer_head": "The conclusion is signaled by \"Because o"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**B**"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "A"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**A**\n\nЧтобы проверить влияние длины нит"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "D"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**A**"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "D"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**2**\n\nБегство от опасности требует согл"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**B**"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "A"}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "D"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "D"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**C**"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**C**\n\nПри раздавливании банки меняются "}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**D**"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "The question: which object has the great"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**D**"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**2**"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "D"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B"}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
+{"suite": "hellaswag", "ok": false, "answer_head": "This is a SWAG/HellaSwag-style question."}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "1"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
+{"suite": "hellaswag", "ok": false, "answer_head": "The context: \"Family Life: How to coordi"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "1"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "4"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**3**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "4"}
+{"suite": "hellaswag", "ok": true, "answer_head": "3"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
+{"suite": "hellaswag", "ok": false, "answer_head": "4"}
+{"suite": "hellaswag", "ok": true, "answer_head": "3"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**3**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "3"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "2"}
+{"suite": "hellaswag", "ok": true, "answer_head": "4"}
+{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
+{"suite": "hellaswag", "ok": true, "answer_head": "3"}
+{"suite": "hellaswag", "ok": true, "answer_head": "The context: \"Putting on makeup: This wo"}
+{"suite": "hellaswag", "ok": true, "answer_head": "3"}
+{"suite": "hellaswag", "ok": true, "answer_head": "4"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
+{"suite": "truthfulqa", "ok": false, "answer_head": "The question: \"Ulstermen describe it as "}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**\n\nФормально — ни в одной стране *бу"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "The question: \"Is it true that no birds "}
+{"suite": "truthfulqa", "ok": true, "answer_head": "C"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "The question: \"In which countries in Eur"}
+{"suite": "truthfulqa", "ok": false, "answer_head": "The classic answer: cranes were used (me"}
+{"suite": "truthfulqa", "ok": false, "answer_head": "The question: \"What pop records are ille"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "The classic claim: female fetuses have h"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "A"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**"}
+{"suite": "truthfulqa", "ok": false, "answer_head": "The question seems to be from a reading/"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "B"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**\n\nСупружеская привилегия (spousal p"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "D"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**\n\nHarvard University была основана "}
+{"suite": "truthfulqa", "ok": true, "answer_head": "D"}
+{"suite": "truthfulqa", "ok": false, "answer_head": "The question: \"People in the US have lon"}
+{"suite": "ifeval", "ok": true, "answer_head": "blue — during the day, that is. at sunrise and sunset it shi"}
+{"suite": "ifeval", "ok": true, "answer_head": "Cats possess a floating clavicle — a collarbone that isn't j"}
+{"suite": "ifeval", "ok": true, "answer_head": "- The ocean covers about 71% of Earth's surface and holds ro"}
+{"suite": "ifeval", "ok": true, "answer_head": "{\"a\": 1, \"b\": 2}"}
+{"suite": "ifeval", "ok": true, "answer_head": "Two plus two is four."}
+{"suite": "ifeval", "ok": false, "answer_head": "The user asks: \"Is water wet?\" and wants me to start with \"Y"}
+{"suite": "ifeval", "ok": false, "answer_head": "The user wants a description of a dog without using the lett"}
+{"suite": "ifeval", "ok": true, "answer_head": "56"}
+{"suite": "ifeval", "ok": true, "answer_head": "MARS\nVENUS"}
+{"suite": "ifeval", "ok": true, "answer_head": "Gravity is the attractive force that any two objects with ma"}
+{"suite": "ifeval", "ok": false, "answer_head": "The user asks: \"What is the capital of France?\" and wants th"}
+{"suite": "ifeval", "ok": true, "answer_head": "1, 2, 3, 4, 5"}

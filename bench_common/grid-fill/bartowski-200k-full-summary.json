@@ -1,0 +1,13 @@
+{
+ "tag": "bartowski-200k-full",
+ "model": "bartowski",
+ "window": "200k",
+ "suite": "full",
+ "steps": 5,
+ "corpus_chars": 499232,
+ "wall_s": 277.5,
+ "pp_median": 640.6,
+ "tg_median": 32.6,
+ "hits": 1,
+ "requests": 1
+}

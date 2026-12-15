@@ -1,0 +1,27 @@
+{
+ "tag": "bartowski-general",
+ "model": "bartowski",
+ "limit": 30,
+ "by_suite": {
+  "mmlu": {
+   "ok": 23,
+   "n": 30
+  },
+  "arc": {
+   "ok": 30,
+   "n": 30
+  },
+  "hellaswag": {
+   "ok": 27,
+   "n": 30
+  },
+  "truthfulqa": {
+   "ok": 21,
+   "n": 26
+  },
+  "ifeval": {
+   "ok": 9,
+   "n": 12
+  }
+ }
+}

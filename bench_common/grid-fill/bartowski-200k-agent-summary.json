@@ -1,0 +1,13 @@
+{
+ "tag": "bartowski-200k-agent",
+ "model": "bartowski",
+ "window": "200k",
+ "suite": "agent",
+ "steps": 5,
+ "corpus_chars": 312864,
+ "wall_s": 184.9,
+ "pp_median": 475.9,
+ "tg_median": 36.5,
+ "hits": 1,
+ "requests": 5
+}
