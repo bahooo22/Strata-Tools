@@ -1,0 +1,13 @@
+{
+ "tag": "abiray-200k-agent",
+ "model": "abiray",
+ "window": "200k",
+ "suite": "agent",
+ "steps": 5,
+ "corpus_chars": 312864,
+ "wall_s": 118.9,
+ "pp_median": 563.0,
+ "tg_median": 42.5,
+ "hits": 1,
+ "requests": 5
+}

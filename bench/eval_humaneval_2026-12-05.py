@@ -75,7 +75,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, required=True)
     ap.add_argument("--limit", type=int, default=0, help="0 = all 164")
-    ap.add_argument("--max-new", type=int, default=800)
+    ap.add_argument("--max-new", type=int, default=8192, help="max_tokens per task (thinking on: do not cut the reasoning)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--tag", default="humaneval")
     ap.add_argument("--resume", default="", help="existing jsonl to keep; its task ids are skipped")

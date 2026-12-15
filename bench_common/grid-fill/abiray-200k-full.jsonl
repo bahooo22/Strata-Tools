@@ -1,0 +1,1 @@
+{"suite": "full", "window": "200k", "needle": "крылатый тихий солнечный", "number": 95319, "latency_s": 162.5, "completion_tokens": 66, "answer_head": "крылатый тихий солнечный | 95319", "hit_full": true, "hit_number": true, "pp_tok_s": 1097.8, "tg_tok_s": 34.0, "engine_prompt_tokens": 175834, "engine_completion_tokens": 66}

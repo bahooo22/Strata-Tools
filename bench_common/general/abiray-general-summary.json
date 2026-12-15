@@ -1,0 +1,27 @@
+{
+ "tag": "abiray-general",
+ "model": "abiray",
+ "limit": 30,
+ "by_suite": {
+  "mmlu": {
+   "ok": 27,
+   "n": 30
+  },
+  "arc": {
+   "ok": 30,
+   "n": 30
+  },
+  "hellaswag": {
+   "ok": 30,
+   "n": 30
+  },
+  "truthfulqa": {
+   "ok": 17,
+   "n": 23
+  },
+  "ifeval": {
+   "ok": 12,
+   "n": 12
+  }
+ }
+}

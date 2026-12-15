@@ -1,0 +1,13 @@
+{
+ "tag": "abiray-200k-full",
+ "model": "abiray",
+ "window": "200k",
+ "suite": "full",
+ "steps": 5,
+ "corpus_chars": 499232,
+ "wall_s": 162.5,
+ "pp_median": 1097.8,
+ "tg_median": 34.0,
+ "hits": 1,
+ "requests": 1
+}

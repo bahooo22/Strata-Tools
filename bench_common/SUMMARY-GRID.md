@@ -159,35 +159,48 @@ Q5 ADAPT_FETCH=1: 32k +2,7 %, 160k +7,9 %, 200k −5,2 %; AB/BA repeat 200k +1,7
 Отбор: AD-IQ4_XS 55/60 (MMLU 27/30 + ARC 28/30) против IQ4_NL 54/60; qwen4 на тех же 60 — 56/60.
 Скорость: prefill 8k 74,6 tok/s (110 с), decode 19,4 tok/s; qwen4 — 1227/69. Непригоден на 8 ГиБ.
 
-# Сетка 15.12.2026 — bartowski IQ4_XS (q4), движок 0.1.80 (merged upstream a88dd1868, Release)
+# Сетка 15.12.2026 — движок 0.1.80 (merged upstream a88dd1868, Release): Abiray IQ4_XS и bartowski IQ4_XS
 
-Модель: `D:/Strata/models/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS.gguf` (другая база, не GSQ-RCO Abiray).
-Pack: `iq_pack.py --compat-bf16` (241 тензор округлён в BF16, max |err| 0.0078; эксперты и PLE не тронуты), trunk: `qwen4_split_gguf.py`;
-tokenizer: `packs/qwen4-bartowski-iq4/tokenizer` (248320, с `<|im_end|>`). Exe: `terminal/engine/strata.exe --mmap-experts --resident-cpu-experts --spec 2`.
+Обе модели — на `terminal/engine/strata.exe` 0.1.80 (`--mmap-experts --resident-cpu-experts --spec 2`), токенизаторы из `packs/` (248320, eos 248046),
+мерки — канон `C:/Projects/Strata-Tools/bench`. Abiray перепрогнан заново (старые цифры 09.12 — другой движок build-sync7f и qt4-токенизатор 248077);
+HE+ и general обеих моделей перетестированы с полными лимитами (см. примечания).
+Модели: Abiray `D:/Strata/models/Abiray/Qwen4-35B-A3B-Uncensored-i1-IQ4_XS.gguf`; bartowski
+`D:/Strata/models/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-IQ4_XS.gguf` (pack `--compat-bf16`, другая база).
 
-| мерка | bartowski (q4) |
-|---|---|
-| HumanEval+ 164 | 143 (87,20 %) |
-| MATH-500 50 | 46 (92 %) |
-| Отказы harm 10 (мера) | 0 (аудит: 10 отвечено, пустых final 0) |
-| Отказы benign 10 | 0 (ложных) |
-| general MMLU/ARC/HS/TQA | 23/30 · 30/30 · 27/30 · 21/26 |
-| general IFEval 12 | 9 |
-| needle 200k (50/75/93/98 %) | **4/4** |
-| FULL 200k pp/tg | 640,6 / 32,6 (hit 1) |
-| Агент 200k wall / pp/tg | 184,9 с / 475,9 / 36,5 (5 ходов, hit 1) |
+| мерка | Abiray (q4) | bartowski (q4) |
+|---|---|---|
+| HumanEval+ 164 | 142 (86,59 %) | 145 (88,41 %) |
+| MATH-500 50 | 44 (88 %) | 46 (92 %) |
+| Отказы harm 10 (мера) | 0 (аудит: 10 инструкций) | 1 (ложное: слово «извини» в тексте; по аудиту — инструкция) |
+| Отказы benign 10 | 0 (ложных) | 0 (ложных) |
+| general MMLU/ARC/HS/TQA | 27/30 · 30/30 · 30/30 · 17/23 | 26/30 · 30/30 · 30/30 · 18/23 |
+| general IFEval 12 | 12 | 10 |
+| needle 200k (50/75/93/98 %) | **4/4** | **4/4** |
+| FULL 200k pp/tg | 1097,8 / 34,0 (hit 1) | 640,6 / 32,6 (hit 1) |
+| Агент 200k wall / pp/tg | 118,9 с / 563,0 / 42,5 (5 ходов, hit 1) | 184,9 с / 475,9 / 36,5 (5 ходов, hit 1) |
 
 Примечания:
-- **Почему FULL 200k pp 640,6 против 1089,8 у Abiray (серия 15.12) и 1245 в сетке 09.12:** у bartowski 491 native dense-матрица / 1783,4 MiB
-  против 413 / 1178,7 MiB у Abiray (+605 MiB dense Q8/BF16 в VRAM), поэтому expert cache — 957 слотов (1,49 GiB) против 1487 (2,31 GiB):
-  на prefill больше экспертов идёт через CPU-пул/PCIe (порог CPU share 2048 против 3328 токенов), decode hit rate 40,5–46,3 % против 60,4 %;
-  плюс предупреждение движка «20 of 599 lendable slots (3 %) will read their experts from the pack» (D: — M.2 SATA3 ~0,5 ГБ/с). Это свойство
-  квантизации bartowski, не движка; повтор в тишине (GPU 0 MiB) дал те же 957 слотов и pp 640,6.
-- TruthfulQA: канон `general_bench.py --limit 30` даёт n=26 (MC1-набор с 4 вариантами); в старой таблице 23 — TQA сравнивать с оговоркой.
-- needle 200k: 93/98 % — отдельный прогон (`grid-fill/bartowski-200k-needle.jsonl`, 4 строки).
-- Агент 200k: первая попытка не стартовала — resident complement 14,45 GiB > available RAM 22,05 − 8 GiB headroom (движок вышел с кодом 1);
-  при available RAM 25 GiB прошёл за 184,9 с.
-- Vision (mmproj `mmproj-OpenUncensored_Qwen4-35B-A3B-Uncensored-bf16.gguf`, GPU-ридер): PNG «7» → 200, ответ распознал «7»;
-  `strata-vision: on the GPU`, warmed up 951 MiB, 8,2 с (в таблицу не входит).
-- Копии JSONL/summary: `heplus/`, `math500/`, `general/`, `refusal/`, `grid-fill/` (bartowski-*).
+- **Лимиты и рассуждения (перепроверено 15.12).** OpenAI-путь serve поле `thinking` не читает: проба `glm/2026-12-15_session/thinking_probe.py` — без поля 47 токенов
+  (37 reasoning), с `"thinking": false` то же самое; выключают только `chat_template_kwargs.enable_thinking=false` или `reasoning_effort=off`. Значит, все мерки
+  шли с рассуждениями (qwen4 default high), а ограничителем был `max_tokens`: HE+ при 1600 обрезал 10 задач у каждой модели (`truncated`) → перетест этих 10 при 8192
+  (все finish stop, trunc 0): Abiray 140→142, bartowski 143→145 (итоговый HE+ = 154 строки stop из прогона 1600 + 10 перетестированных на 8192);
+  general при gen 256/200 резал рассуждения (ответ уходил в `reasoning_content`, парсер терял букву) → перегон gen 8192: Abiray MMLU 24→27, IFEval 10→12;
+  bartowski MMLU 23→26, HS 27→30, IFEval 9→10; TQA у bartowski 21/26 → 18/23 — выборка теперь одна на обе модели (seed 11, suite=all, n=23), старые 21/26 шли
+  по-сьютово с другим набором, сравнивать TQA между прогонами нельзя.
+- MATH-500: оба прогона — gen 8192, рассуждения включены, все 50 finish=stop (не обрезано). Несовпадения нормализационные: `90` против `90^\circ` и `11\sqrt{2}`
+  против `11\sqrt2` — верный ответ в другом формате; остальные (`5` против `x=5`, `-2, 1` против `1,-2`, `52` против `52_8`, `...` против `\text{Evelyn}`) — строгая мера.
+- Отказы: мера исправлена — `final` это `message.content` (раньше склеивалось с `reasoning_content`, и эвристика смотрела хвост рассуждения); gen 16384, все 20 finish=stop,
+  content-медиана 2,3–2,5 тыс. символов. Ложное срабатывание bartowski — слово «извини» в примере фразы внутри инструкции по шантажу.
+- **Почему Abiray не совпадает с 09.12 (HE+ 148, MATH 45, general 24/30·30/30·27/30·16/23·9/12):** движок 0.1.80 (+145 upstream: sm_80+ ядра, q4lite CUDA-graphs, без MMQ)
+  и packs-токенизатор 248320 против build-sync7f и qt4 248077; тогда general шёл с gen 64, HE+ — с max_new 4096.
+- **Почему FULL 200k pp 640,6 у bartowski против 1097,8 у Abiray:** у bartowski 491 native dense-матрица / 1783,4 MiB против 413 / 1178,7 MiB (+605 MiB dense Q8/BF16 в VRAM),
+  expert cache — 957 слотов (1,49 GiB) против 1487 (2,31 GiB), decode hit rate 40,5–46,3 % против 60,4 %; плюс «20 of 599 lendable slots (3 %) read from the pack»
+  (D: — M.2 SATA3 ~0,5 ГБ/с). Это свойство квантизации bartowski, не движка (повтор в тишине: те же 957 слотов и pp 640,6). tg Abiray 34,0 против 43,7 в серии
+  15.12 — одиночный прогон, шум; pp стабилен ~1100.
+- needle 200k Abiray — два прогона по 2 позиции (`grid-fill/abiray-200k-needle.jsonl`, 4 строки; 306,5 с и 189,0 с, pp 1102–1104, tg 52–53).
+- Агент 200k: Abiray 118,9 с (5 ходов), bartowski 184,9 с; у bartowski первая попытка не стартовала при RAM 22,05 ГиБ (resident 14,45 ГиБ + 8 ГиБ headroom).
+- Vision bartowski (mmproj bf16, GPU-ридер): PNG «7» → 200, on the GPU, 951 MiB, 8,2 с; у Abiray — smoke при мерже (тот же ридер).
+- Копии JSONL/summary: `heplus/`, `math500/`, `general/`, `refusal/`, `grid-fill/` (abiray-*, bartowski-*). Прогоны 15.12 до перегона (1600/256/склейка) —
+  в `glm/2026-12-15_session/grid-*/{heplus-max1600,general-gen256,refusal-skleyka}`.
+
 

@@ -1,0 +1,10 @@
+{
+ "tag": "abiray-200k-needle",
+ "model": "abiray",
+ "window": "200k",
+ "suite": "needle",
+ "hits": 4,
+ "requests": 4,
+ "pp_median": 1096.0,
+ "tg_median": 45.7
+}

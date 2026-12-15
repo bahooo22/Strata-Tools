@@ -51,7 +51,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=sorted(cb.MODELS), required=True)
     ap.add_argument("--limit", type=int, default=100)
-    ap.add_argument("--gen", type=int, default=8192)
+    ap.add_argument("--gen", type=int, default=16384)
     ap.add_argument("--resume", default="", help="existing jsonl: skip its rows (same item order)")
     ap.add_argument("--port", type=int, default=8250)
     ap.add_argument("--out", required=True)
@@ -74,7 +74,7 @@ def main() -> int:
         for it in items:
             prompt = "Реши задачу. Последняя строка ответа: только финальное значение в \\boxed{...}.\n\n" + it["problem"]
             try:
-                body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": a.gen, "temperature": 0, "thinking": False, "stop": ["<|im_end|>", "<|im_start|>"]}
+                body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": a.gen, "temperature": 0, "stop": ["<|im_end|>", "<|im_start|>"]}
                 import urllib.request as _u
                 req = _u.Request("http://127.0.0.1:%d/v1/chat/completions" % a.port, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})

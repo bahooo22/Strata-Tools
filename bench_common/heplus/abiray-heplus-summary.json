@@ -1,0 +1,8 @@
+{
+ "tag": "abiray-heplus",
+ "passed": 142,
+ "total": 164,
+ "pass_at_1": 0.8659,
+ "wall_s": 666.4,
+ "max_new": 8192
+}

@@ -36,7 +36,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=sorted(cb.MODELS), required=True)
     ap.add_argument("--limit", type=int, default=164)
-    ap.add_argument("--max-new", type=int, default=4096)
+    ap.add_argument("--max-new", type=int, default=8192)
     ap.add_argument("--port", type=int, default=8270)
     ap.add_argument("--out", required=True)
     ap.add_argument("--exe", default="")

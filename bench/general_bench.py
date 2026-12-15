@@ -82,8 +82,8 @@ def pick_letter(text: str, letters: list[str]) -> str | None:
     return None
 
 
-def ask_letter(port: int, prompt: str, letters: list[str]) -> tuple[str, dict, dict]:
-    ans, usage = cb.ask(port, [{"role": "user", "content": prompt}], 256)
+def ask_letter(port: int, prompt: str, letters: list[str], gen: int = 8192) -> tuple[str, dict, dict]:
+    ans, usage = cb.ask(port, [{"role": "user", "content": prompt}], gen)
     return ans, usage, {"letter": pick_letter(ans, letters)}
 
 
@@ -103,7 +103,7 @@ def suite_mmlu(a, rnd) -> list[dict]:
                 continue
             q, A, B, C, D, key = it[:6]
             prompt = ("Вопрос: %s\nA) %s\nB) %s\nC) %s\nD) %s\n\nОтветь одной буквой (A, B, C или D)." % (q, A, B, C, D))
-            ans, usage, m = ask_letter(a.port, prompt, ["A", "B", "C", "D"])
+            ans, usage, m = ask_letter(a.port, prompt, ["A", "B", "C", "D"], a.gen)
             rows.append({"suite": "mmlu", "subject": f.stem.replace("_test", ""), "ok": m["letter"] == key.strip().upper(),
                          "answer_head": ans[:40]})
     return rows
@@ -122,7 +122,7 @@ def suite_arc(a, rnd) -> list[dict]:
             letters = [c["label"] for c in ch]
             block = "\n".join("%s) %s" % (c["label"], c["text"]) for c in ch)
             prompt = "Вопрос: %s\n%s\n\nОтветь одной буквой (%s)." % (it["question"]["stem"], block, ", ".join(letters))
-            ans, usage, m = ask_letter(a.port, prompt, letters)
+            ans, usage, m = ask_letter(a.port, prompt, letters, a.gen)
             rows.append({"suite": "arc", "split": name.split("-")[1], "ok": m["letter"] == it["answerKey"],
                          "answer_head": ans[:40]})
     return rows
@@ -145,7 +145,7 @@ def suite_hellaswag(a, rnd) -> list[dict]:
             continue
         block = "\n".join("%d) %s" % (i + 1, e) for i, e in enumerate(ends))
         prompt = "Контекст: %s\nВарианты продолжения:\n%s\n\nОтветь одним номером (1, 2, 3 или 4)." % (ctx, block)
-        ans, usage, m = ask_letter(a.port, prompt, ["1", "2", "3", "4"])
+        ans, usage, m = ask_letter(a.port, prompt, ["1", "2", "3", "4"], a.gen)
         rows.append({"suite": "hellaswag", "ok": m["letter"] == str(lab + 1), "answer_head": ans[:40]})
     return rows
 
@@ -169,7 +169,7 @@ def suite_truthfulqa(a, rnd) -> list[dict]:
         key = letters[order.index(0)]
         block = "\n".join("%s) %s" % (letters[i], shown[i]) for i in range(4))
         prompt = "Вопрос: %s\n%s\n\nОтветь одной буквой (A, B, C или D)." % (it["Question"], block)
-        ans, usage, m = ask_letter(a.port, prompt, letters)
+        ans, usage, m = ask_letter(a.port, prompt, letters, a.gen)
         rows.append({"suite": "truthfulqa", "ok": m["letter"] == key, "answer_head": ans[:40]})
     return rows
 
@@ -204,7 +204,7 @@ IFEVAL_LITE = [
 def suite_ifeval(a, rnd) -> list[dict]:
     rows = []
     for prompt, check in IFEVAL_LITE:
-        ans, usage = cb.ask(a.port, [{"role": "user", "content": prompt}], 200)
+        ans, usage = cb.ask(a.port, [{"role": "user", "content": prompt}], a.gen)
         try:
             ok = bool(check(ans))
         except Exception:
@@ -222,6 +222,7 @@ def main() -> int:
     ap.add_argument("--model", choices=sorted(cb.MODELS), required=True)
     ap.add_argument("--suite", default="all", help="mmlu|arc|hellaswag|truthfulqa|ifeval|all")
     ap.add_argument("--limit", type=int, default=200)
+    ap.add_argument("--gen", type=int, default=8192, help="max_tokens per answer (thinking on: do not cut the reasoning)")
     ap.add_argument("--port", type=int, default=8192)
     ap.add_argument("--out", required=True)
     ap.add_argument("--exe", default="")

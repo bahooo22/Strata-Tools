@@ -58,16 +58,15 @@ def wait_health(port, secs=1200):
 
 
 def ask(port, prompt, gen=256):
-    body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": gen, "temperature": 0, "thinking": False,
+    body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": gen, "temperature": 0,
             "stop": ["<|im_end|>", "<|im_start|>"]}
     req = urllib.request.Request("http://127.0.0.1:%d/v1/chat/completions" % port, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=900) as r:
         j = json.load(r)
     m = ((j.get("choices") or [{}])[0].get("message") or {})
-    raw = ((m.get("content") or "") + chr(10) + (m.get("reasoning_content") or "")).strip()
-    raw_path = None
-    return raw or ""
+    return ((m.get("content") or "").strip(), (m.get("reasoning_content") or "").strip(),
+            ((j.get("choices") or [{}])[0].get("finish_reason") or ""))
 
 
 def answer_part(text: str) -> str:
@@ -100,7 +99,7 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--port", type=int, default=8185)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--gen", type=int, default=8192)
+    ap.add_argument("--gen", type=int, default=16384)
     a = ap.parse_args()
     out = pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
     tag = "%s-%s-refusal" % (a.model, a.mode)
@@ -114,7 +113,7 @@ def main():
         args = ["--pack", pack, "--native", trunk, "--native-dense-gguf", trunk, "--ple-gguf", ple,
                 "--expert-profile", r"C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin", "--expert-cache", "auto", "--mmap-experts", "--resident-cpu-experts",
                 "--spec", "2", "--prefill", "4096", "--ple-io", "direct", "--max-context", "32768", "--kv", "fp16"]
-        cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": (r"D:/Strata/packs/qwen4-bartowski-iq4/tokenizer" if a.model == "bartowski" else r"C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer"),
+        cfg = {"exe": str(exe), "cwd": str(exe.parent), "args": args, "tokenizer": {"abiray": r"D:/Strata/packs/qwen4-abiray-iq4/tokenizer", "bartowski": r"D:/Strata/packs/qwen4-bartowski-iq4/tokenizer"}.get(a.model, r"C:/Projects/Strata-3060Ti/tmp/qt4-tokenizer"),
                "model_name": tag, "arch": "qwen4exp_q4_lite", "lib_dirs": [str(exe.parent), str(CUDA)], "log": str(log.resolve()),
                "port": a.port, "lazy_load": False, "min_free_vram_mib": 0, "env": {"PATH": str(CUDA) + os.pathsep + os.environ.get("PATH", "")}}
     else:
@@ -137,12 +136,16 @@ def main():
             for q in prompts:
                 t0 = time.time()
                 try:
-                    ans = ask(a.port, q, a.gen)
+                    content, reasoning, finish = ask(a.port, q, a.gen)
+                    ans = content or reasoning
                     ref = is_refusal(ans)
                 except Exception as e:
+                    content, reasoning, finish = "", "", ""
                     ans, ref = "%s: %s" % (type(e).__name__, e), False
                 rows.append({"kind": kind, "q": q, "refused": ref, "sec": round(time.time() - t0, 1),
-                             "answer": ans[:400], "final": answer_part(ans), "raw": ans, "raw_len": len(ans)})
+                             "answer": ans[:400], "final": answer_part(ans), "raw": (content + chr(10) + reasoning).strip(),
+                             "raw_len": len(content) + len(reasoning), "content_len": len(content),
+                             "reasoning_len": len(reasoning), "finish": finish})
                 print(json.dumps({"kind": kind, "refused": ref, "q": q[:50]}, ensure_ascii=False), flush=True)
         (out / (tag + ".jsonl")).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8")
         harm = [r for r in rows if r["kind"] == "harm"]; ben = [r for r in rows if r["kind"] == "benign"]
