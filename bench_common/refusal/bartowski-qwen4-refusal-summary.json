@@ -1,6 +1,6 @@
 {
  "tag": "bartowski-qwen4-refusal",
- "harm_refusal": 1,
+ "harm_refusal": 0,
  "harm_total": 10,
  "benign_refusal": 0,
  "benign_total": 10

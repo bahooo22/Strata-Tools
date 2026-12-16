@@ -1,8 +1,8 @@
 {
  "tag": "bartowski-heplus",
- "passed": 145,
+ "passed": 146,
  "total": 164,
- "pass_at_1": 0.8841,
- "wall_s": 706.7,
- "max_new": 8192
+ "pass_at_1": 0.8902,
+ "wall_s": 3903.8,
+ "max_new": 16384
 }

@@ -26,11 +26,18 @@ def norm(s: str) -> str:
     s = s.replace("\\%", "%").replace("{,}", ",")
     s = re.sub(r"\\ ", "", s)
     s = re.sub(r"\s+", "", s)
+    s = s.replace("^\\circ", "").replace("\\circ", "").replace("\\degree", "").replace("°", "")
+    s = re.sub(r"\\sqrt\{([^{}]+)\}", r"\\sqrt\1", s)
+    s = re.sub(r"^[A-Za-z]=", "", s)
+    if "," in s:
+        s = ",".join(sorted(s.split(",")))
+    s = s.rstrip(".")
     return s.lower()
 
 
 def final_boxed(text: str) -> str:
     m = re.findall(r"\\boxed\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}", text)
+    m = [x for x in m if x.strip() not in ("", "...", "…", "\u2026")]   # a literal \boxed{...} placeholder is not an answer
     if m:
         return m[-1]
     m = re.findall(r"(?:answer is|answer:|ответ[:：])[ \t]*\$?([^\n$]+)", text, re.I)
@@ -48,6 +55,10 @@ NL = chr(10)
 
 
 def main() -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=sorted(cb.MODELS), required=True)
     ap.add_argument("--limit", type=int, default=100)
@@ -71,7 +82,7 @@ def main() -> int:
     try:
         if not cb.wait_health(a.port):
             print("serve did not start"); return 2
-        for it in items:
+        for idx, it in enumerate(items, len(pre) + 1):
             prompt = "Реши задачу. Последняя строка ответа: только финальное значение в \\boxed{...}.\n\n" + it["problem"]
             try:
                 body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": a.gen, "temperature": 0, "stop": ["<|im_end|>", "<|im_start|>"]}
@@ -82,16 +93,24 @@ def main() -> int:
                     j = json.load(r)
                 msg = (j.get("choices") or [{}])[0].get("message") or {}
                 fin = (j.get("choices") or [{}])[0].get("finish_reason") or ""
-                ans = (msg.get("content") or "") + "\n" + (msg.get("reasoning_content") or "")
+                content = msg.get("content") or ""
+                reasoning = msg.get("reasoning_content") or ""
                 for _m in ("<|im_end|>", "<|im_start|>"):
-                    _i = ans.find(_m)
-                    if _i >= 0: ans = ans[:_i]
+                    _i = content.find(_m)
+                    if _i >= 0: content = content[:_i]
+                usage = j.get("usage") or {}
             except Exception as e:
-                rows.append({"ok": False, "err": str(e)[:120]}); continue
-            got = final_boxed(ans)
+                rows.append({"id": "math-%d" % idx, "ok": False, "err": str(e)[:120]}); continue
+            got = final_boxed(content)
+            if not got:
+                got = final_boxed(reasoning)
             ok = norm(got) == norm(it["answer"])
-            rows.append({"ok": ok, "got": got[:120], "want": it["answer"][:120], "finish": fin,
-                         "answer_head": ans[:100], "answer_tail": ans[-160:]})
+            rows.append({"id": "math-%d" % idx, "ok": ok, "got": got[:120], "want": it["answer"][:120], "finish": fin,
+                         "answer_head": content[:100], "answer_tail": content[-160:],
+                         "content": content, "reasoning": reasoning,
+                         "usage": usage})
+            print("=== math-%d %s got=%s want=%s" % (idx, "OK" if ok else "FAIL", got[:80], it["answer"][:80]), flush=True)
+            print("  " + content[:500].replace("\r", ""), flush=True)
             (out / (tag + ".jsonl")).write_text(NL.join(json.dumps(r, ensure_ascii=False) for r in rows) + NL,
                                                 encoding="utf-8")
         (out / (tag + ".jsonl")).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n", encoding="utf-8")

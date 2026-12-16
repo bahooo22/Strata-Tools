@@ -40,7 +40,7 @@ def clean(completion):
     # The q4lite Qwen4 serve loop does not stop on EOS (no --eos), so the raw completion runs to max_tokens and
     # carries chat-template markers and prose after the code.  Cut at the first end-of-turn marker before the
     # fences, else the appended test block meets that prose and dies on a SyntaxError the model did not make.
-    for stop in ("<|im_end|>", "<|im_start|>", "<|endoftext|>"):
+    for stop in ("<|im_end|>", "<|im_start|>", "<|endoftext|>", "</s>"):
         cut = completion.find(stop)
         if cut >= 0:
             completion = completion[:cut]
@@ -54,10 +54,11 @@ def clean(completion):
 
 def run_case(task, completion):
     body = clean(completion)
-    # A model that repeats the signature returns the whole function: use its code as is, not prompt+code
-    # (prompt+repeat is a SyntaxError, and that is a harness artifact, not the model's failure).
+    # A model that repeats the signature returns the whole function: use its code as is, but keep the prompt's
+    # header (the `from typing import ...` lines before the signature), or List is undefined
     if re.search(r"^\s*(async\s+)?def\s+%s\s*\(" % re.escape(task["entry_point"]), body, re.M):
-        code = body
+        m = re.search(r"^(?:async\s+)?def\s+\w+\s*\(", task["prompt"], re.M)
+        code = (task["prompt"][:m.start()] if m else "") + body
     else:
         code = task["prompt"] + body
     test = task["test"] + "\n\ncheck(%s)\n" % task["entry_point"]
@@ -72,6 +73,10 @@ def run_case(task, completion):
 
 
 def main() -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--port", type=int, required=True)
     ap.add_argument("--limit", type=int, default=0, help="0 = all 164")
@@ -107,6 +112,7 @@ def main() -> int:
                      "truncated": bool(finish == "length" and "<|im_end|>" not in text)})
         print(json.dumps({"i": i, "n": len(tasks), "task": task["task_id"], "ok": ok,
                           "sec": rows[-1]["sec"]}, ensure_ascii=False), flush=True)
+        print("  [%s %s] %s" % ("OK" if ok else "FAIL", task["task_id"], text[:700].replace("\r", "")), flush=True)
         (out / (a.tag + ".jsonl")).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n",
                                               encoding="utf-8")
     passed = sum(1 for r in rows if r["ok"])

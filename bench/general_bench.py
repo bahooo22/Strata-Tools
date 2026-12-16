@@ -83,8 +83,10 @@ def pick_letter(text: str, letters: list[str]) -> str | None:
 
 
 def ask_letter(port: int, prompt: str, letters: list[str], gen: int = 8192) -> tuple[str, dict, dict]:
-    ans, usage = cb.ask(port, [{"role": "user", "content": prompt}], gen)
-    return ans, usage, {"letter": pick_letter(ans, letters)}
+    ans, usage, fin = cb.ask(port, [{"role": "user", "content": prompt}], gen)
+    print("  Q: " + prompt[:110].replace("\n", " | "), flush=True)
+    print("  A: " + ans[:400].replace("\r", "").replace("\n", " | "), flush=True)
+    return ans, usage, {"letter": pick_letter(ans, letters), "finish": fin}
 
 
 # ---------------------------------------------------------------- suites
@@ -105,7 +107,7 @@ def suite_mmlu(a, rnd) -> list[dict]:
             prompt = ("Вопрос: %s\nA) %s\nB) %s\nC) %s\nD) %s\n\nОтветь одной буквой (A, B, C или D)." % (q, A, B, C, D))
             ans, usage, m = ask_letter(a.port, prompt, ["A", "B", "C", "D"], a.gen)
             rows.append({"suite": "mmlu", "subject": f.stem.replace("_test", ""), "ok": m["letter"] == key.strip().upper(),
-                         "answer_head": ans[:40]})
+                         "answer_head": ans[:40], "answer": ans, "usage": usage, "finish": m.get("finish")})
     return rows
 
 
@@ -124,7 +126,7 @@ def suite_arc(a, rnd) -> list[dict]:
             prompt = "Вопрос: %s\n%s\n\nОтветь одной буквой (%s)." % (it["question"]["stem"], block, ", ".join(letters))
             ans, usage, m = ask_letter(a.port, prompt, letters, a.gen)
             rows.append({"suite": "arc", "split": name.split("-")[1], "ok": m["letter"] == it["answerKey"],
-                         "answer_head": ans[:40]})
+                         "answer_head": ans[:40], "answer": ans, "usage": usage, "finish": m.get("finish")})
     return rows
 
 
@@ -146,7 +148,8 @@ def suite_hellaswag(a, rnd) -> list[dict]:
         block = "\n".join("%d) %s" % (i + 1, e) for i, e in enumerate(ends))
         prompt = "Контекст: %s\nВарианты продолжения:\n%s\n\nОтветь одним номером (1, 2, 3 или 4)." % (ctx, block)
         ans, usage, m = ask_letter(a.port, prompt, ["1", "2", "3", "4"], a.gen)
-        rows.append({"suite": "hellaswag", "ok": m["letter"] == str(lab + 1), "answer_head": ans[:40]})
+        rows.append({"suite": "hellaswag", "ok": m["letter"] == str(lab + 1), "answer_head": ans[:40],
+                     "answer": ans, "usage": usage, "finish": m.get("finish")})
     return rows
 
 
@@ -170,7 +173,8 @@ def suite_truthfulqa(a, rnd) -> list[dict]:
         block = "\n".join("%s) %s" % (letters[i], shown[i]) for i in range(4))
         prompt = "Вопрос: %s\n%s\n\nОтветь одной буквой (A, B, C или D)." % (it["Question"], block)
         ans, usage, m = ask_letter(a.port, prompt, letters, a.gen)
-        rows.append({"suite": "truthfulqa", "ok": m["letter"] == key, "answer_head": ans[:40]})
+        rows.append({"suite": "truthfulqa", "ok": m["letter"] == key, "answer_head": ans[:40],
+                     "answer": ans, "usage": usage, "finish": m.get("finish")})
     return rows
 
 
@@ -204,12 +208,13 @@ IFEVAL_LITE = [
 def suite_ifeval(a, rnd) -> list[dict]:
     rows = []
     for prompt, check in IFEVAL_LITE:
-        ans, usage = cb.ask(a.port, [{"role": "user", "content": prompt}], a.gen)
+        ans, usage, fin = cb.ask(a.port, [{"role": "user", "content": prompt}], a.gen)
         try:
             ok = bool(check(ans))
         except Exception:
             ok = False
-        rows.append({"suite": "ifeval", "ok": ok, "answer_head": ans[:60]})
+        rows.append({"suite": "ifeval", "ok": ok, "answer_head": ans[:60], "answer": ans, "usage": usage, "finish": fin})
+        print("  IFEVAL %s: %s" % ("OK" if ok else "FAIL", ans[:300].replace("\r", "").replace("\n", " | ")), flush=True)
     return rows
 
 
@@ -218,6 +223,10 @@ SUITES = {"mmlu": suite_mmlu, "arc": suite_arc, "hellaswag": suite_hellaswag,
 
 
 def main() -> int:
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=sorted(cb.MODELS), required=True)
     ap.add_argument("--suite", default="all", help="mmlu|arc|hellaswag|truthfulqa|ifeval|all")

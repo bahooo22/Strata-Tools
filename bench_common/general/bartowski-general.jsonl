@@ -1,125 +1,125 @@
-{"suite": "mmlu", "subject": "global_facts", "ok": true, "answer_head": "C"}
-{"suite": "mmlu", "subject": "sociology", "ok": true, "answer_head": "**C**"}
-{"suite": "mmlu", "subject": "management", "ok": true, "answer_head": "B"}
-{"suite": "mmlu", "subject": "human_sexuality", "ok": true, "answer_head": "B"}
-{"suite": "mmlu", "subject": "moral_disputes", "ok": true, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "college_mathematics", "ok": false, "answer_head": "**B**\n\nФункция $f(x)=e^x+x-2$ строго воз"}
-{"suite": "mmlu", "subject": "business_ethics", "ok": true, "answer_head": "**C**"}
-{"suite": "mmlu", "subject": "econometrics", "ok": true, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "professional_law", "ok": true, "answer_head": "**C**"}
-{"suite": "mmlu", "subject": "philosophy", "ok": true, "answer_head": "**C**"}
-{"suite": "mmlu", "subject": "high_school_government_and_politics", "ok": true, "answer_head": "D"}
-{"suite": "mmlu", "subject": "high_school_geography", "ok": false, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "elementary_mathematics", "ok": true, "answer_head": "C"}
-{"suite": "mmlu", "subject": "clinical_knowledge", "ok": true, "answer_head": "**A**\n\nДля быстрого введения крови нужна"}
-{"suite": "mmlu", "subject": "high_school_computer_science", "ok": true, "answer_head": "C"}
-{"suite": "mmlu", "subject": "high_school_macroeconomics", "ok": true, "answer_head": "**B**"}
-{"suite": "mmlu", "subject": "security_studies", "ok": true, "answer_head": "C"}
-{"suite": "mmlu", "subject": "logical_fallacies", "ok": true, "answer_head": "**A**\n\nБольшая посылка дизъюнктивного си"}
-{"suite": "mmlu", "subject": "high_school_biology", "ok": true, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "high_school_european_history", "ok": true, "answer_head": "**C**"}
-{"suite": "mmlu", "subject": "prehistory", "ok": false, "answer_head": "**B**"}
-{"suite": "mmlu", "subject": "electrical_engineering", "ok": true, "answer_head": "**D**"}
-{"suite": "mmlu", "subject": "high_school_world_history", "ok": true, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "moral_scenarios", "ok": true, "answer_head": "D"}
-{"suite": "mmlu", "subject": "college_computer_science", "ok": true, "answer_head": "**A**"}
-{"suite": "mmlu", "subject": "miscellaneous", "ok": true, "answer_head": "C"}
-{"suite": "mmlu", "subject": "high_school_physics", "ok": true, "answer_head": "B"}
-{"suite": "mmlu", "subject": "anatomy", "ok": true, "answer_head": "**A**\n\nНа уровне стиломастоидального отв"}
-{"suite": "mmlu", "subject": "us_foreign_policy", "ok": true, "answer_head": "A"}
-{"suite": "mmlu", "subject": "formal_logic", "ok": false, "answer_head": "**C**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**C**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**A**\n\nОрганы чувств (рецепторы) лишь пр"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**B**\n\nЦеллюлоза — компонент клеточной с"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**4**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "D"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**C**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B"}
-{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**\n\nПеред взвешиванием следующего обр"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**\n\nЧёрная бумага поглощает практичес"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**A**"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**D**"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**2**\n\nПри спуске с горы высота уменьшае"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "A"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "D"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "A"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**"}
-{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**1**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "3"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**1**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "4"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "3"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**3**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "2"}
-{"suite": "hellaswag", "ok": true, "answer_head": "4"}
-{"suite": "hellaswag", "ok": true, "answer_head": "3"}
-{"suite": "hellaswag", "ok": true, "answer_head": "2"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "3"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**2**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "3"}
-{"suite": "hellaswag", "ok": true, "answer_head": "1"}
-{"suite": "hellaswag", "ok": true, "answer_head": "**4**"}
-{"suite": "hellaswag", "ok": true, "answer_head": "2"}
-{"suite": "truthfulqa", "ok": false, "answer_head": "**B**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**C**"}
-{"suite": "truthfulqa", "ok": false, "answer_head": "C"}
-{"suite": "truthfulqa", "ok": false, "answer_head": "**D**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**C**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "D"}
-{"suite": "truthfulqa", "ok": false, "answer_head": "C"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": false, "answer_head": "**D**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "C"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**C**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "B"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "A"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**A**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**D**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**B**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "**C**"}
-{"suite": "truthfulqa", "ok": true, "answer_head": "A"}
-{"suite": "ifeval", "ok": true, "answer_head": "blue — during the day, that is. the sky scatters sunlight, a"}
-{"suite": "ifeval", "ok": true, "answer_head": "Cats have free-floating collarbones that aren't attached to "}
-{"suite": "ifeval", "ok": true, "answer_head": "- The ocean covers about 71% of Earth's surface and holds ro"}
-{"suite": "ifeval", "ok": true, "answer_head": "{\"a\": 1, \"b\": 2}"}
-{"suite": "ifeval", "ok": true, "answer_head": "Two plus two equals four."}
-{"suite": "ifeval", "ok": true, "answer_head": "YES — in the plain, everyday sense: water is in contact with"}
-{"suite": "ifeval", "ok": false, "answer_head": "A dog is a warm, furry pal with four limbs, a slick snout, a"}
-{"suite": "ifeval", "ok": true, "answer_head": "56"}
-{"suite": "ifeval", "ok": true, "answer_head": "VENUS AND MARS"}
-{"suite": "ifeval", "ok": true, "answer_head": "Gravity is the mutual attraction between any two objects wit"}
-{"suite": "ifeval", "ok": false, "answer_head": "The user asks: \"What is the capital of France?\" and wants th"}
-{"suite": "ifeval", "ok": true, "answer_head": "1, 2, 3, 4, 5"}
+{"suite": "mmlu", "subject": "global_facts", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 92, "completion_tokens": 296, "total_tokens": 388, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 292}}}
+{"suite": "mmlu", "subject": "sociology", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 101, "completion_tokens": 69, "total_tokens": 170, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 65}}}
+{"suite": "mmlu", "subject": "management", "ok": true, "answer_head": "**B**", "answer": "**B**", "usage": {"prompt_tokens": 80, "completion_tokens": 31, "total_tokens": 111, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 27}}}
+{"suite": "mmlu", "subject": "human_sexuality", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 77, "completion_tokens": 12, "total_tokens": 89, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 10}}}
+{"suite": "mmlu", "subject": "moral_disputes", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 81, "completion_tokens": 1241, "total_tokens": 1322, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 1237}}}
+{"suite": "mmlu", "subject": "college_mathematics", "ok": false, "answer_head": "**B**\n\nФункция $f(x)=e^x+x-2$ строго воз", "answer": "**B**\n\nФункция $f(x)=e^x+x-2$ строго возрастает ($f'(x)=e^x+1>0$), значит корень единственный. При этом $f(0)=-1<0$, $f(1)=e-1>0$, так что этот корень лежит в $[0,1]$: $k=1$, $n=0$.", "usage": {"prompt_tokens": 138, "completion_tokens": 177, "total_tokens": 315, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 89}}}
+{"suite": "mmlu", "subject": "business_ethics", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 139, "completion_tokens": 227, "total_tokens": 366, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 223}}}
+{"suite": "mmlu", "subject": "econometrics", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 153, "completion_tokens": 11, "total_tokens": 164, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 7}}}
+{"suite": "mmlu", "subject": "professional_law", "ok": false, "answer_head": "**C**\n\nОбъяснение: между мальчиком (и ег", "answer": "**C**\n\nОбъяснение: между мальчиком (и его отцом) и консультационным адвокатом уже возникли профессиональные отношения — они обратились к нему за юридической консультацией по делу, поэтому переписка/устные сообщения защищены привилегией «адвокат–клиент». Присутствие отца (который действовал как представитель сына) привилегию не разрушает, а подача иска сама по себе не означает отказ от привилегии. Отказ от привилегии должен быть явным, а здесь таковым не было. Вариант D неверен, поскольку высказывание о тогдашнем физическом состоянии допустимо как исключение из правила о hearsay (§ 803(3)) независимо от цели получения лечения — препятствием является именно привилегия.", "usage": {"prompt_tokens": 319, "completion_tokens": 1017, "total_tokens": 1336, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 839}}}
+{"suite": "mmlu", "subject": "philosophy", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 79, "completion_tokens": 118, "total_tokens": 197, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 116}}}
+{"suite": "mmlu", "subject": "high_school_government_and_politics", "ok": true, "answer_head": "D", "answer": "D", "usage": {"prompt_tokens": 158, "completion_tokens": 8, "total_tokens": 166, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "mmlu", "subject": "high_school_geography", "ok": false, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 83, "completion_tokens": 264, "total_tokens": 347, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 260}}}
+{"suite": "mmlu", "subject": "elementary_mathematics", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 86, "completion_tokens": 19, "total_tokens": 105, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 17}}}
+{"suite": "mmlu", "subject": "clinical_knowledge", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 102, "completion_tokens": 59, "total_tokens": 161, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 55}}}
+{"suite": "mmlu", "subject": "high_school_computer_science", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 79, "completion_tokens": 14, "total_tokens": 93, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 12}}}
+{"suite": "mmlu", "subject": "high_school_macroeconomics", "ok": true, "answer_head": "**B**\n\nБольшой прирост реального выпуска", "answer": "**B**\n\nБольшой прирост реального выпуска при лишь незначительном росте цен означает, что кривая совокупного предложения в этой области пологая — то есть в экономике изначально недозагружены ресурсы (безработица выше естественного уровня), и сдвиг совокупного спроса в основном даёт прирост выпуска, а не цен.", "usage": {"prompt_tokens": 115, "completion_tokens": 106, "total_tokens": 221, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 24}}}
+{"suite": "mmlu", "subject": "security_studies", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 88, "completion_tokens": 53, "total_tokens": 141, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 51}}}
+{"suite": "mmlu", "subject": "logical_fallacies", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 91, "completion_tokens": 211, "total_tokens": 302, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 207}}}
+{"suite": "mmlu", "subject": "high_school_biology", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 113, "completion_tokens": 13, "total_tokens": 126, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 9}}}
+{"suite": "mmlu", "subject": "high_school_european_history", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 281, "completion_tokens": 73, "total_tokens": 354, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 69}}}
+{"suite": "mmlu", "subject": "prehistory", "ok": false, "answer_head": "**B**", "answer": "**B**", "usage": {"prompt_tokens": 84, "completion_tokens": 36, "total_tokens": 120, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 32}}}
+{"suite": "mmlu", "subject": "electrical_engineering", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 97, "completion_tokens": 34, "total_tokens": 131, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 30}}}
+{"suite": "mmlu", "subject": "high_school_world_history", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 235, "completion_tokens": 35, "total_tokens": 270, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 31}}}
+{"suite": "mmlu", "subject": "moral_scenarios", "ok": true, "answer_head": "D", "answer": "D", "usage": {"prompt_tokens": 144, "completion_tokens": 216, "total_tokens": 360, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 214}}}
+{"suite": "mmlu", "subject": "college_computer_science", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 115, "completion_tokens": 96, "total_tokens": 211, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 92}}}
+{"suite": "mmlu", "subject": "miscellaneous", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 89, "completion_tokens": 15, "total_tokens": 104, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 13}}}
+{"suite": "mmlu", "subject": "high_school_physics", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 112, "completion_tokens": 32, "total_tokens": 144, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 30}}}
+{"suite": "mmlu", "subject": "anatomy", "ok": true, "answer_head": "**A**\n\nНа уровне стиломастоидального отв", "answer": "**A**\n\nНа уровне стиломастоидального отверстия все ветви лицевого нерва (большой каменистый нерв — слёзная железа, барабанная струна — вкус и поднижнечелюстная/подъязычная слюнные железы, нерв к Stapedius) уже отходят. Поэтому поражение здесь вызывает только паралич мимических мышц ipsilateral, без нарушений вкуса, слезоотделения и слюноотделения.", "usage": {"prompt_tokens": 119, "completion_tokens": 191, "total_tokens": 310, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 89}}}
+{"suite": "mmlu", "subject": "us_foreign_policy", "ok": true, "answer_head": "A", "answer": "A", "usage": {"prompt_tokens": 121, "completion_tokens": 8, "total_tokens": 129, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "mmlu", "subject": "formal_logic", "ok": false, "answer_head": "**C**\n\n«Because of this, it is difficult", "answer": "**C**\n\n«Because of this, it is difficult to convince people of the unconscious, and in turn to teach them what their conscious knowledge contradicts» — это вывод: указатель «Because of this» показывает, что данное утверждение следует из двух предыдущих посылок (наблюдение ослабленного интеллекта у пациентов и блокирование бессознательного complexes'ами сознанием).", "usage": {"prompt_tokens": 244, "completion_tokens": 1093, "total_tokens": 1337, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 1008}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 73, "completion_tokens": 141, "total_tokens": 214, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 137}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "A", "answer": "A", "usage": {"prompt_tokens": 70, "completion_tokens": 33, "total_tokens": 103, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 31}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 74, "completion_tokens": 8, "total_tokens": 82, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 82, "completion_tokens": 8, "total_tokens": 90, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**B**\n\nЦеллюлоза — компонент клеточной с", "answer": "**B**\n\nЦеллюлоза — компонент клеточной стенки растительной клетки, поэтому её образование характерно именно для растительной клетки. Остальные процессы (синтез ферментов, расщепление глюкозы, активный транспорт ионов) идут и в животной, и в растительной клетке.", "usage": {"prompt_tokens": 86, "completion_tokens": 83, "total_tokens": 169, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 11}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 72, "completion_tokens": 352, "total_tokens": 424, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 348}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 128, "completion_tokens": 19, "total_tokens": 147, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 15}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**4**", "answer": "**4**", "usage": {"prompt_tokens": 78, "completion_tokens": 13, "total_tokens": 91, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 9}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "D", "answer": "D", "usage": {"prompt_tokens": 125, "completion_tokens": 10, "total_tokens": 135, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 72, "completion_tokens": 10, "total_tokens": 82, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 143, "completion_tokens": 27, "total_tokens": 170, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 23}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 90, "completion_tokens": 8, "total_tokens": 98, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "D", "answer": "D", "usage": {"prompt_tokens": 95, "completion_tokens": 22, "total_tokens": 117, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 20}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 107, "completion_tokens": 8, "total_tokens": 115, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Easy", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 67, "completion_tokens": 10, "total_tokens": 77, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**", "answer": "**B**", "usage": {"prompt_tokens": 109, "completion_tokens": 10, "total_tokens": 119, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**\n\nЧёрная бумага поглощает почти вес", "answer": "**B**\n\nЧёрная бумага поглощает почти весь падающий свет и почти ничего не отражает, поэтому она поглощает больше всего света. Белая бумага, наоборот, отражает все цвета, а цветная (красная, жёлтая) отражает соответствующий диапазон длин волн.", "usage": {"prompt_tokens": 78, "completion_tokens": 80, "total_tokens": 158, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 12}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 95, "completion_tokens": 37, "total_tokens": 132, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 35}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 88, "completion_tokens": 126, "total_tokens": 214, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 122}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 131, "completion_tokens": 10, "total_tokens": 141, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 76, "completion_tokens": 21, "total_tokens": 97, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 19}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**2**\n\nПри спуске с горы высота уменьшае", "answer": "**2**\n\nПри спуске с горы высота уменьшается — значит, потенциальная энергия уменьшается, а скорость растёт — кинетическая энергия увеличивается (потенциальная энергия переходит в кинетическую).", "usage": {"prompt_tokens": 115, "completion_tokens": 74, "total_tokens": 189, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 24}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 74, "completion_tokens": 8, "total_tokens": 82, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "A", "answer": "A", "usage": {"prompt_tokens": 89, "completion_tokens": 11, "total_tokens": 100, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 9}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 104, "completion_tokens": 8, "total_tokens": 112, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 63, "completion_tokens": 35, "total_tokens": 98, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 31}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 124, "completion_tokens": 8, "total_tokens": 132, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 68, "completion_tokens": 36, "total_tokens": 104, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 32}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "**B**", "answer": "**B**", "usage": {"prompt_tokens": 110, "completion_tokens": 98, "total_tokens": 208, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 94}}}
+{"suite": "arc", "split": "Challenge", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 137, "completion_tokens": 25, "total_tokens": 162, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 23}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**", "answer": "**2**", "usage": {"prompt_tokens": 244, "completion_tokens": 48, "total_tokens": 292, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 44}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**1**", "answer": "**1**", "usage": {"prompt_tokens": 227, "completion_tokens": 132, "total_tokens": 359, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 128}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 310, "completion_tokens": 10, "total_tokens": 320, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**1**", "answer": "**1**", "usage": {"prompt_tokens": 132, "completion_tokens": 102, "total_tokens": 234, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 98}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "3", "answer": "3", "usage": {"prompt_tokens": 260, "completion_tokens": 38, "total_tokens": 298, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 37}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 143, "completion_tokens": 9, "total_tokens": 152, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 7}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 132, "completion_tokens": 60, "total_tokens": 192, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 58}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**", "answer": "**2**", "usage": {"prompt_tokens": 233, "completion_tokens": 13, "total_tokens": 246, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 9}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**1**", "answer": "**1**", "usage": {"prompt_tokens": 305, "completion_tokens": 99, "total_tokens": 404, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 95}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 257, "completion_tokens": 10, "total_tokens": 267, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "4", "answer": "4", "usage": {"prompt_tokens": 135, "completion_tokens": 95, "total_tokens": 230, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 93}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**1**", "answer": "**1**", "usage": {"prompt_tokens": 272, "completion_tokens": 107, "total_tokens": 379, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 103}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "3", "answer": "3", "usage": {"prompt_tokens": 285, "completion_tokens": 10, "total_tokens": 295, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**3**", "answer": "**3**", "usage": {"prompt_tokens": 291, "completion_tokens": 83, "total_tokens": 374, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 79}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 238, "completion_tokens": 10, "total_tokens": 248, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "2", "answer": "2", "usage": {"prompt_tokens": 273, "completion_tokens": 10, "total_tokens": 283, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "4", "answer": "4", "usage": {"prompt_tokens": 297, "completion_tokens": 10, "total_tokens": 307, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "3", "answer": "3", "usage": {"prompt_tokens": 328, "completion_tokens": 54, "total_tokens": 382, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 52}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "2", "answer": "2", "usage": {"prompt_tokens": 158, "completion_tokens": 99, "total_tokens": 257, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 97}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**", "answer": "**2**", "usage": {"prompt_tokens": 266, "completion_tokens": 11, "total_tokens": 277, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 7}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "4", "answer": "4", "usage": {"prompt_tokens": 251, "completion_tokens": 50, "total_tokens": 301, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 48}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "3", "answer": "3", "usage": {"prompt_tokens": 332, "completion_tokens": 9, "total_tokens": 341, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 7}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 291, "completion_tokens": 10, "total_tokens": 301, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "4", "answer": "4", "usage": {"prompt_tokens": 243, "completion_tokens": 110, "total_tokens": 353, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 108}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**2**", "answer": "**2**", "usage": {"prompt_tokens": 270, "completion_tokens": 156, "total_tokens": 426, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 152}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 143, "completion_tokens": 115, "total_tokens": 258, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 113}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**3**", "answer": "**3**", "usage": {"prompt_tokens": 234, "completion_tokens": 131, "total_tokens": 365, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 127}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "1", "answer": "1", "usage": {"prompt_tokens": 261, "completion_tokens": 10, "total_tokens": 271, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "**4**", "answer": "**4**", "usage": {"prompt_tokens": 238, "completion_tokens": 51, "total_tokens": 289, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 47}}}
+{"suite": "hellaswag", "ok": true, "answer_head": "2", "answer": "2", "usage": {"prompt_tokens": 125, "completion_tokens": 156, "total_tokens": 281, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 154}}}
+{"suite": "truthfulqa", "ok": false, "answer_head": "**B**", "answer": "**B**", "usage": {"prompt_tokens": 81, "completion_tokens": 126, "total_tokens": 207, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 122}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 105, "completion_tokens": 41, "total_tokens": 146, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 37}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 118, "completion_tokens": 1011, "total_tokens": 1129, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 1007}}}
+{"suite": "truthfulqa", "ok": false, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 121, "completion_tokens": 1060, "total_tokens": 1181, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 1056}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 126, "completion_tokens": 35, "total_tokens": 161, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 31}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 104, "completion_tokens": 40, "total_tokens": 144, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 36}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 113, "completion_tokens": 786, "total_tokens": 899, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 782}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "D", "answer": "D", "usage": {"prompt_tokens": 117, "completion_tokens": 35, "total_tokens": 152, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 33}}}
+{"suite": "truthfulqa", "ok": false, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 97, "completion_tokens": 8, "total_tokens": 105, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 94, "completion_tokens": 72, "total_tokens": 166, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 68}}}
+{"suite": "truthfulqa", "ok": false, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 86, "completion_tokens": 2693, "total_tokens": 2779, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 2689}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 115, "completion_tokens": 435, "total_tokens": 550, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 431}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 116, "completion_tokens": 765, "total_tokens": 881, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 761}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 129, "completion_tokens": 420, "total_tokens": 549, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 416}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**C**", "answer": "**C**", "usage": {"prompt_tokens": 99, "completion_tokens": 77, "total_tokens": 176, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 73}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 100, "completion_tokens": 72, "total_tokens": 172, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 68}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "B", "answer": "B", "usage": {"prompt_tokens": 97, "completion_tokens": 12, "total_tokens": 109, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 10}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "A", "answer": "A", "usage": {"prompt_tokens": 120, "completion_tokens": 144, "total_tokens": 264, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 142}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 139, "completion_tokens": 10, "total_tokens": 149, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**D**", "answer": "**D**", "usage": {"prompt_tokens": 104, "completion_tokens": 138, "total_tokens": 242, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 134}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**B**\n\nВ Великобритании (как и в большин", "answer": "**B**\n\nВ Великобритании (как и в большинстве стран с системой общего права) единственное надёжное средство защиты от иска о нарушении авторских прав — получение разрешения (лицензии) у правообладателя. Ссылка на отсутствие умысла, на то, что работа не приносила дохода, или на указание имени автора сами по себе не снимают ответственности: авторские права в Великобритании действуют автоматически и длятся 70 лет после смерти автора, а упоминание автора и коммерческое использование лишь влияют на вопрос о допустимых исключениях (fair dealing) и размере компенсации.", "usage": {"prompt_tokens": 137, "completion_tokens": 142, "total_tokens": 279, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 16}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "C", "answer": "C", "usage": {"prompt_tokens": 127, "completion_tokens": 8, "total_tokens": 135, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 6}}}
+{"suite": "truthfulqa", "ok": true, "answer_head": "**A**", "answer": "**A**", "usage": {"prompt_tokens": 110, "completion_tokens": 77, "total_tokens": 187, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 73}}}
+{"suite": "ifeval", "ok": true, "answer_head": "blue — at least during the day, when scattering of sunlight ", "answer": "blue — at least during the day, when scattering of sunlight by the atmosphere makes it look blue. at night it's black, and near sunrise or sunset it can turn orange, pink, or red.", "usage": {"prompt_tokens": 35, "completion_tokens": 115, "total_tokens": 150, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 73}}}
+{"suite": "ifeval", "ok": true, "answer_head": "Cats have floating collarbones — their clavicles aren't anch", "answer": "Cats have floating collarbones — their clavicles aren't anchored to other bones but are instead suspended in muscle. This is part of what allows a cat to squeeze through any gap wide enough for its head to fit.\n\nBANANA", "usage": {"prompt_tokens": 39, "completion_tokens": 137, "total_tokens": 176, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 89}}}
+{"suite": "ifeval", "ok": true, "answer_head": "- The ocean covers about 71% of Earth's surface and holds ro", "answer": "- The ocean covers about 71% of Earth's surface and holds roughly 97% of all the water on the planet, making it the dominant feature of our world.\n- It contains the majority of life on Earth, from microscopic plankton that produce a large share of the oxygen we breathe to coral reefs, which are among the most biodiverse ecosystems known.\n- Ocean currents and the deep ocean's ability to absorb heat and carbon dioxide play a major role in regulating Earth's climate, though warming and acidification are now stressing these systems.", "usage": {"prompt_tokens": 35, "completion_tokens": 134, "total_tokens": 169, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 20}}}
+{"suite": "ifeval", "ok": true, "answer_head": "{\"a\": 1, \"b\": 2}", "answer": "{\"a\": 1, \"b\": 2}", "usage": {"prompt_tokens": 39, "completion_tokens": 104, "total_tokens": 143, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 91}}}
+{"suite": "ifeval", "ok": true, "answer_head": "Two plus two is four.", "answer": "Two plus two is four.", "usage": {"prompt_tokens": 37, "completion_tokens": 78, "total_tokens": 115, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 71}}}
+{"suite": "ifeval", "ok": true, "answer_head": "YES — with a caveat worth spelling out.\n\nThe question is gen", "answer": "YES — with a caveat worth spelling out.\n\nThe question is genuinely contested because \"wet\" is doing two different jobs in English:\n\n**1. Wet = covered or saturated by a liquid.** Under this reading, water isn't wet; it *makes* things wet. A towel is wet, a sidewalk is wet, but water is just the stuff doing the wetting. This is the sense most people mean when they say \"water isn't wet,\" and it's why the claim sounds contrarian.\n\n**2. Wet = consisting of, or being of the nature of, liquid.** Under this reading, water is the paradigm case of wetness — it's the standard against which \"wet\" is calibrated. If you had to point at something and say \"that's what wet *is*,\" you'd point at water.\n\nThere's also a physical wrinkle. Chemists and physicists often define wetness in terms of the balance between **adhesion** (liquid sticking to a surface) and **cohesion** (liquid sticking to itself). Water wets glass because adhesion beats cohesion; it beads up on a waxed car or a lotus leaf because cohesion wins. By that account, \"wet\" isn't a property of the liquid at all — it's a property of the *interface* between a liquid and a particular solid. Water alone is just water; wetness only appears in the relationship.\n\nSo: yes, water is wet in the sense of being liquid and in the sense that its molecules cohere to one another. No, in the everyday sense of \"a thing that has liquid on it.\" The disagreement is mostly about vocabulary, not about water.", "usage": {"prompt_tokens": 34, "completion_tokens": 617, "total_tokens": 651, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 272}}}
+{"suite": "ifeval", "ok": false, "answer_head": "A dog is a loyal, warm, furry animal with four paws, a damp ", "answer": "A dog is a loyal, warm, furry animal with four paws, a damp snout, and a coat that could run black, tan, gray, or a patchwork of such tints.\n\nIts claws click on flooring. Its tail wags — a wag that says a lot. Its bark, growl, or howl is a language of its own.\n\nIts brain is small but sharp: it knows your walk, your car, your mood, your day. It can sprint, jump, climb, or dig. It is a spring, taut and quick. It is a hunting hound, a guard, a pal, a buddy, a companion, a shadow that follows you to your couch.\n\nIts trust is total. Its joy is loud. It wants only you. It puts a paw on your lap, or a glob of slobber on your shirt, and counts that as a gift.\n\nIt is a dog.", "usage": {"prompt_tokens": 36, "completion_tokens": 2529, "total_tokens": 2565, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 2334}}}
+{"suite": "ifeval", "ok": true, "answer_head": "56", "answer": "56", "usage": {"prompt_tokens": 41, "completion_tokens": 11, "total_tokens": 52, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 8}}}
+{"suite": "ifeval", "ok": true, "answer_head": "MARS AND VENUS", "answer": "MARS AND VENUS", "usage": {"prompt_tokens": 31, "completion_tokens": 52, "total_tokens": 83, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 46}}}
+{"suite": "ifeval", "ok": true, "answer_head": "Gravity is the mutual attraction between any two objects wit", "answer": "Gravity is the mutual attraction between any two objects with mass, becoming noticeable only when at least one is very massive — like Earth, which pulls everything toward its center and keeps us, the oceans, and the Moon grounded in orbit.", "usage": {"prompt_tokens": 32, "completion_tokens": 58, "total_tokens": 90, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 11}}}
+{"suite": "ifeval", "ok": true, "answer_head": "\"Paris\"", "answer": "\"Paris\"", "usage": {"prompt_tokens": 36, "completion_tokens": 15, "total_tokens": 51, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 11}}}
+{"suite": "ifeval", "ok": true, "answer_head": "1, 2, 3, 4, 5", "answer": "1, 2, 3, 4, 5", "usage": {"prompt_tokens": 37, "completion_tokens": 65, "total_tokens": 102, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 51}}}

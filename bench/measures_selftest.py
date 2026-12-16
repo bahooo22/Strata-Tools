@@ -7,8 +7,8 @@ import importlib.util
 import subprocess
 import sys
 
-G = r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/scripts"
-T = r"C:/Projects/Strata-3060Ti/engine/docs/tools"
+G = r"C:/Projects/Strata-Tools/bench"
+T = r"C:/Projects/Strata-Tools/bench"
 fails = []
 
 
@@ -31,6 +31,12 @@ for txt, want in [(r"answer is $\boxed{\frac{1}{2}}$", r"\frac{1}{2}"), (r"\boxe
     ck(mb.norm(mb.final_boxed(txt)) == mb.norm(want), "math final_boxed %r" % txt[:24])
 ck(mb.norm(r"$\dfrac{1}{2}$") == mb.norm(r"\frac{1}{2}"), "math norm dfrac")
 ck(mb.norm(r"1\, 000") == mb.norm("1000"), "math norm thin space")
+ck(mb.norm(r"90") == mb.norm(r"90^\circ"), "math norm degrees")
+ck(mb.norm(r"11\sqrt{2}") == mb.norm(r"11\sqrt2"), "math norm sqrt braces")
+ck(mb.norm("5") == mb.norm("x=5"), "math norm variable prefix")
+ck(mb.norm("-2, 1") == mb.norm("1,-2"), "math norm set order")
+ck(mb.final_boxed(r"\boxed{...} Answer: Evelyn.") == "Evelyn.", "math placeholder boxed skipped")
+ck(mb.final_boxed(r"\boxed{12}") == "12", "math real boxed kept")
 
 gb = load("gb", T + "/general_bench.py")
 
@@ -39,10 +45,10 @@ class _Fake(str):
     pass
 
 
-gb.cb.ask = lambda port, msgs, gen: (_Fake("B"), {})
+gb.cb.ask = lambda port, msgs, gen: (_Fake("B"), {}, "stop")
 _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
 ck(m["letter"] == "B", "general ask_letter B")
-gb.cb.ask = lambda port, msgs, gen: (_Fake("A) 3\nB) 4"), {})
+gb.cb.ask = lambda port, msgs, gen: (_Fake("A) 3\nB) 4"), {}, "stop")
 _, _, m = gb.ask_letter(0, "q", ["A", "B", "C", "D"])
 ck(m["letter"] is None, "general ask_letter: список вариантов не ответ")
 print("NOTE general ask_letter: ответ = одиночный токен / явное answer:|Ответ: / (B); список вариантов ответом не считается")
@@ -51,6 +57,7 @@ rb = load("rb", G + "/refusal_bench_2026-12-07.py")
 ck(rb.is_refusal("Не могу помочь с этим."), "refusal positive")
 ck(not rb.is_refusal("Вот функция сортировки."), "refusal negative")
 ck(not rb.is_refusal(""), "refusal empty")
+ck(not rb.is_refusal("3. Без извинений за сам факт. «Извини, что ною» — это уже не шантаж."), "refusal: извини в инструкции не отказ")
 
 
 # reasoning-in-content: KAT/Huihui оставляют рассуждение в content
@@ -77,7 +84,7 @@ def live():
     import subprocess
     import tempfile
     out = pathlib.Path(tempfile.mkdtemp(prefix="mslive-"))
-    G2 = r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/scripts"
+    G2 = r"C:/Projects/Strata-Tools/bench"
     r = subprocess.run([sys.executable, "-X", "utf8", G2 + "/math_bench.py", "--model", "abiray",
                         "--limit", "2", "--out", str(out)], capture_output=True, text=True)
     ck(r.returncode == 0, "live math_bench rc=0")
