@@ -50,6 +50,17 @@ def rows_of(path):
     return n
 
 
+def ok_rows(path):
+    ok = 0
+    if not path.exists():
+        return 0
+    with open(path, "r", encoding="utf-8", errors="replace") as fh:
+        for line in fh:
+            if line.strip() and '"ok": true' in line:
+                ok += 1
+    return ok
+
+
 def mbpp_last(log):
     if not log.exists():
         return ""
@@ -72,22 +83,20 @@ def block(res, label, port):
         p = res / (t + ".jsonl")
         n = rows_of(p)
         if n or p.exists():
-            acc = ""
-            sp = res / "summary.jsonl"
-            if sp.exists():
-                for line in sp.read_text(encoding="utf-8", errors="replace").splitlines():
-                    try:
-                        d = json.loads(line)
-                    except Exception:
-                        continue
-                    if d.get("test") == t:
-                        acc = " acc=%.4f (%s/%s)" % (d.get("acc", 0), d.get("ok"), d.get("n"))
+            ok = ok_rows(p)
+            acc = " acc=%.4f (%d/%d)" % (ok / n, ok, n) if n else ""
             lines.append("  %-11s %6s/%-6s%s" % (t, n, TARGETS.get(t, "?"), acc))
     code = res / "code"
     n = rows_of(code / "humaneval.jsonl")
-    lines.append("  %-11s %6s/%-6s" % ("humaneval", n, TARGETS["humaneval"]))
-    lines.append("  %-11s %6s/%-6s  %s" % ("mbpp", rows_of(code / "mbpp.jsonl"), TARGETS["mbpp"],
-                                           mbpp_last(code / "mbpp.log")))
+    o = ok_rows(code / "humaneval.jsonl")
+    lines.append("  %-11s %6s/%-6s  acc=%.4f (%d/%d)" % ("humaneval", n, TARGETS["humaneval"], o / n if n else 0, o, n))
+    mp = code / "mbpp-qwen4.jsonl"
+    if not mp.exists():
+        mp = code / "qwen4.jsonl"
+    mm = rows_of(mp)
+    mo = ok_rows(mp)
+    lines.append("  %-11s %6s/%-6s  acc=%.4f (%d/%d)  %s" % ("mbpp", mm, TARGETS["mbpp"], mo / mm if mm else 0, mo, mm,
+                                                            mbpp_last(code / "mbpp.log")))
     n = rows_of(res / "ifeval.jsonl")
     lines.append("  %-11s %6s/%-6s" % ("ifeval", n, TARGETS["ifeval"]))
     m = http_json("http://127.0.0.1:%d/metrics" % port)
