@@ -61,6 +61,17 @@ def ok_rows(path):
     return ok
 
 
+def proc_alive(name):
+    try:
+        import psutil
+        for p in psutil.process_iter(['name']):
+            if (p.info.get('name') or '').lower() == name.lower():
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def mbpp_last(log):
     if not log.exists():
         return ""
@@ -105,7 +116,13 @@ def block(res, label, port):
     lt = ((http_json("http://127.0.0.1:%d/v1/status" % port) or {}).get("last_timings") or {})
     # у nemotron --http нет /metrics: жив ли — по /v1/models; занятый запросом сервер отвечает не сразу
     v1 = True if m else bool(http_json("http://127.0.0.1:%d/v1/models" % port, timeout=5))
-    status = "жив" if m else ("жив (метрик нет у nemotron)" if v1 else "НЕ ОТВЕЧАЕТ (или занят запросом)")
+    if m:
+        status = "жив"
+    elif v1:
+        status = "жив (метрик нет у nemotron)"
+    else:
+        alive = proc_alive("strata-nemotron.exe" if port == 8198 else "strata.exe")
+        status = "жив, ЗАНЯТ запросом (HTTP не отвечает)" if alive else "НЕ ОТВЕЧАЕТ (процесса движка нет)"
     print("== %s  порт %s  %s" % (label, port, status), flush=True)
     if m:
         print("   движок: kv=%s kv_resident=%s spec=%s prefill_cap=%s | live: %s/%s gen=%s tok_s=%s pp=%s elapsed=%ss" % (
