@@ -22,6 +22,8 @@ bench/   benchmarks and their self-test
   serve_qwen4.py      qwen4 W23 serve launcher: --exe/--log/--ctx; --spec 2 --suffix-draft 3 --lookup-max-t 12;
                       --expert-cache auto --prefill 2048 --ple-io direct
   tests_quality.py    offline tests of quality_eval/ifeval_eval parsers
+  w23_triage.py       W23 wrong-row classifier: ok / trunc_window / trunc_maxnew / wrong_value /
+                      parse_fail / empty / http_error / timeout; --queue writes the re-run list
   extra/new_bench_2026-12-06.py   MBPP (974) / GSM8K executor: --suite, --max-new, --thinking, resume by rows
 build/
   build_strata_nommq_2026-11-19.ps1  CUDA build (q4lite + q36 targets), modes preflight|selftest|configure|build|gate|all
