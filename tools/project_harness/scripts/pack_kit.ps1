@@ -308,6 +308,11 @@ if (-not $CudaBin) {
     if (Test-Path -LiteralPath $bmPath) {
         $CudaBin = (Read-JsonNoBom $bmPath "build-measure").cuda
         if ($CudaBin) { $CudaBin = Join2 $CudaBin "bin" }
+        # В официальной установке CUDA 13.3 на Windows runtime-DLL лежат в bin\x64, а не в bin.
+        if ($CudaBin -and -not (Test-Path -LiteralPath (Join2 $CudaBin "cublas64_13.dll")) -and
+            (Test-Path -LiteralPath (Join2 $CudaBin "x64\cublas64_13.dll"))) {
+            $CudaBin = Join2 $CudaBin "x64"
+        }
     }
 }
 if (-not $Stage) { $Stage = Join2 $root "dist\stage\gpu-infer-kit" }

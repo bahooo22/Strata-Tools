@@ -63,7 +63,7 @@ the base. Generation is not bit-exact (fp16 K/V) — a deliberate price for spee
 ## Hardware and software
 
 - CPU i7-4790K, 32 GB DDR3, GPU RTX 3060 Ti 8 GB (`10de:2489`); Windows 11;
-- CUDA 13.3 at `F:\CUDA\cuda-13.3`, Visual Studio 18 Professional on `F:`;
+- CUDA 13.3 at `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3`, Visual Studio 18 Professional on `F:`;
 - Python and packages — `..\engine\.venv`; cmake/ninja from the venv;
 - models — `D:\Strata\models`; tokenizer packs — `D:\Strata\packs`.
 

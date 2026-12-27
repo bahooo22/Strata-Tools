@@ -6,13 +6,13 @@ rem пройден); при 32 — 866.55 / 18.77 при запасе 1628 Ми�
 rem На прежнем бинаре -ub 8192+pinned: 831.7-834.7 / 20.3-20.5 (4096: 800.5/18.9;
 rem mmap: 585.6-654.6; -ub 2048 на +951: 598.0/19.25; -ub 128: 133 tok/s).
 setlocal
-set "CUDA_DIR=F:\CUDA\cuda-13.3"
+set "CUDA_DIR=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3"
 set "ROOT=%~dp0.."
 set "SERVER=%ROOT%\..\llama-master\build-master\bin\llama-server.exe"
 set "MODEL=D:\Strata\models\katcoder\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf"
 if not exist "%SERVER%" (echo [FAIL] llama-server.exe not found & exit /b 1)
 if not exist "%MODEL%" (echo [FAIL] model not found: %MODEL% & exit /b 1)
-set "PATH=%CUDA_DIR%\bin;%PATH%"
+set "PATH=%CUDA_DIR%\bin\x64;%CUDA_DIR%\bin;%PATH%"
 "%SERVER%" -m "%MODEL%" -c 131072 --n-cpu-moe 32 -ngl 99 ^
   -ctk q4_0 -ctv q4_0 -fa on -ub 8192 -b 2048 --load-mode none ^
   --host 127.0.0.1 --port 8081 -t 6 -tb 8 --alias kat-iq4xs-128k

@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]   # Strata-3060Ti
 HARNESS = ROOT / "harness"
 ENGINE = ROOT / "engine"
 PY = ENGINE / ".venv" / "Scripts" / "python.exe"
-CUDA_BIN = r"F:\CUDA\cuda-13.3\bin"
+CUDA_BIN = r"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3\bin\x64"
 LOG_DIR = HARNESS / "logs"
 _HCACHE: dict[int, tuple[float, bool]] = {}
 

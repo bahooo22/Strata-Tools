@@ -16,6 +16,13 @@ bench/   benchmarks and their self-test
   accept_sync7f.py    upstream-merge acceptance: parity smoke (answers vs baseline), --tests runs ctest
   accept_3c.py        same, pinned to a concrete candidate/base pair (edit the paths at the top)
   measures_selftest.py  offline parser tests + `--live` end-to-end smoke (2 tasks, finish=stop, non-empty)
+  quality_eval.py     W23 grid: mmlu / hellaswag / arc / winogrande / truthfulqa / gsm8k / math500
+                      (official parquet data, letter/answer parse, --start resume by row count, --thinking off)
+  ifeval_eval.py      W23 IFEval: 541 instruction prompts, deterministic checkers, resume, thinking knobs
+  serve_qwen4.py      qwen4 W23 serve launcher: --exe/--log/--ctx; --spec 2 --suffix-draft 3 --lookup-max-t 12;
+                      --expert-cache auto --prefill 2048 --ple-io direct
+  tests_quality.py    offline tests of quality_eval/ifeval_eval parsers
+  extra/new_bench_2026-12-06.py   MBPP (974) / GSM8K executor: --suite, --max-new, --thinking, resume by rows
 build/
   build_strata_nommq_2026-11-19.ps1  CUDA build (q4lite + q36 targets), modes preflight|selftest|configure|build|gate|all
   build_sync7f_tests_on.bat          parity-test build (STRATA_BUILD_TESTS=ON) for gemm_w16/iq_multi/down_ref/native_grouped
@@ -26,6 +33,12 @@ merge/
 ```
 
 ## Rules of the road (learned the hard way)
+- **Single source of truth**: every measure/test harness of the fork lives in this repository (bench/, tools/);
+  working copies in `glm/scripts`, `glm/<date>_session/`, `engine/docs/tools` are sync copies only — after any
+  change the canonical file here is updated and committed. `glm/scripts/collect_tools.py` refreshes `tools/`.
+- **W23 quality grid is short-prompt**: with `thinking off` and `--max-new 8192` the useful part of every answer
+  fits in ~1.8k tokens, so `--ctx 4096` is enough; the server clamps `max_tokens` to `ctx - prompt - headroom`
+  and looped answers hit that cap (`finish=length`) at ~40 s instead of ~93 s at 8192/32768.
 - **Stop markers are mandatory**: q4lite/q36 do not stop on `<|im_end|>` by themselves. Always send
   `"stop": ["<|im_end|>", "<|im_start|>"]` and cut the completion at the first marker; otherwise you execute
   garbage after the answer (MATH 11/50 -> 43/50 after the fix).

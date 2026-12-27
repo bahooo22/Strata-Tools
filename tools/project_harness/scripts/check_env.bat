@@ -1,7 +1,7 @@
 @echo off
 setlocal
 set "VS_DIR=F:\Program Files\Microsoft Visual Studio\18\Professional"
-set "CUDA_DIR=F:\CUDA\cuda-13.3"
+set "CUDA_DIR=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3"
 set "ROOT=%~dp0.."
 set "ENGINE=%ROOT%\..\engine"
 set "STRATA_DIR=%ENGINE%"
@@ -16,7 +16,7 @@ if not exist "%CUDA_DIR%\bin\nvcc.exe" (echo [FAIL] nvcc not found in %CUDA_DIR%
 "%CUDA_DIR%\bin\nvcc.exe" --version | findstr /C:"release"
 
 echo === CMake / Ninja ===
-set "PATH=%CUDA_DIR%\bin;%STRATA_DIR%\.venv\Scripts;%PATH%"
+set "PATH=%CUDA_DIR%\bin\x64;%CUDA_DIR%\bin;%STRATA_DIR%\.venv\Scripts;%PATH%"
 where cmake >nul 2>&1 && (cmake --version | findstr /B /C:"cmake version") || (echo [FAIL] cmake & exit /b 1)
 where ninja >nul 2>&1 && (ninja --version) || (echo [FAIL] ninja & exit /b 1)
 

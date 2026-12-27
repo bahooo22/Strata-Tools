@@ -2,14 +2,14 @@
 rem Build strata and strata-q36 for sm_86 (RTX 3060 Ti). Nothing is written to C:.
 setlocal
 set "VS_DIR=F:\Program Files\Microsoft Visual Studio\18\Professional"
-set "CUDA_DIR=F:\CUDA\cuda-13.3"
+set "CUDA_DIR=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3"
 set "ROOT=%~dp0.."
 set "STRATA_DIR=%ROOT%\..\engine"
 set "LLAMA=%ROOT%\..\llama.cpp"
 
 call "%VS_DIR%\VC\Auxiliary\Build\vcvars64.bat"
 if errorlevel 1 exit /b 1
-set "PATH=%CUDA_DIR%\bin;%STRATA_DIR%\.venv\Scripts;%PATH%"
+set "PATH=%CUDA_DIR%\bin\x64;%CUDA_DIR%\bin;%STRATA_DIR%\.venv\Scripts;%PATH%"
 set "CMAKE=%STRATA_DIR%\.venv\Scripts\cmake.exe"
 if not exist "%CMAKE%" set "CMAKE=cmake"
 

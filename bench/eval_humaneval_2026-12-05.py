@@ -23,9 +23,29 @@ HERE = pathlib.Path(__file__).parent
 DATA = pathlib.Path(r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-05_session/upstream-merge-71/evals/HumanEval.jsonl")
 
 
-def ask(port, prompt, max_new, timeout=600):
+def think_fields(effort, budget):
+    """--thinking: off -> enable_thinking false; on/high -> the template default (no knobs); low/xhigh -> reasoning_effort;
+    --thinking-budget N>0 -> reasoning_budget_tokens (a numeric cap that overrides a level's preset where read)."""
+    e = (effort or "on").strip().lower()
+    d = {}
+    if e in ("off", "none", "disabled", "false"):
+        d["chat_template_kwargs"] = {"enable_thinking": False}
+    elif e in ("on", "high", "true"):
+        pass   # the template default: thinking on, high
+    elif e in ("low", "xhigh"):
+        d["chat_template_kwargs"] = {"reasoning_effort": e}
+    else:
+        raise SystemExit("unknown --thinking %r: use off, on, low, high or xhigh" % effort)
+    if budget and budget > 0:
+        d["reasoning_budget_tokens"] = int(budget)
+    return d
+
+
+def ask(port, prompt, max_new, timeout=600, extra=None):
     body = {"messages": [{"role": "user", "content": prompt}], "max_tokens": max_new, "temperature": 0,
             "stop": ["<|im_end|>", "<|im_start|>"]}
+    if extra:
+        body.update(extra)
     data = json.dumps(body).encode()
     req = urllib.request.Request("http://127.0.0.1:%d/v1/chat/completions" % port, data=data,
                                  headers={"Content-Type": "application/json"})
@@ -85,7 +105,10 @@ def main() -> int:
     ap.add_argument("--tag", default="humaneval")
     ap.add_argument("--resume", default="", help="existing jsonl to keep; its task ids are skipped")
     ap.add_argument("--data", default="", help="dataset jsonl (default: the session's HumanEval.jsonl; HumanEval+ works too)")
+    ap.add_argument("--thinking", default="on", help="off | on | low | high | xhigh (default on: thinking, as the grid ran)")
+    ap.add_argument("--thinking-budget", type=int, default=0, help="reasoning_budget_tokens cap (0 = none)")
     a = ap.parse_args()
+    extra = think_fields(a.thinking, a.thinking_budget)
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     data = pathlib.Path(a.data) if a.data else DATA
@@ -102,14 +125,15 @@ def main() -> int:
     for i, task in enumerate(tasks, 1):
         started = time.time()
         try:
-            text, usage, finish = ask(a.port, task["prompt"], a.max_new)
+            text, usage, finish = ask(a.port, task["prompt"], a.max_new, extra=extra)
             ok, err, code = run_case(task, text)
         except Exception as e:
             ok, err, code, text, usage = False, "%s: %s" % (type(e).__name__, e), "", "", {}
         rows.append({"task": task["task_id"], "ok": ok, "sec": round(time.time() - started, 1),
                      "completion_tokens": usage.get("completion_tokens"), "err": err if not ok else "",
                      "answer": text, "code": code, "finish": finish,
-                     "truncated": bool(finish == "length" and "<|im_end|>" not in text)})
+                     "truncated": bool(finish == "length" and "<|im_end|>" not in text),
+                      "thinking": a.thinking, "thinking_budget": a.thinking_budget})
         print(json.dumps({"i": i, "n": len(tasks), "task": task["task_id"], "ok": ok,
                           "sec": rows[-1]["sec"]}, ensure_ascii=False), flush=True)
         print("  [%s %s] %s" % ("OK" if ok else "FAIL", task["task_id"], text[:700].replace("\r", "")), flush=True)
@@ -117,7 +141,7 @@ def main() -> int:
                                               encoding="utf-8")
     passed = sum(1 for r in rows if r["ok"])
     summary = {"tag": a.tag, "passed": passed, "total": len(rows), "pass_at_1": round(passed / max(len(rows), 1), 4),
-               "wall_s": round(time.time() - t0, 1), "max_new": a.max_new}
+               "wall_s": round(time.time() - t0, 1), "max_new": a.max_new, "thinking": a.thinking, "thinking_budget": a.thinking_budget}
     (out / (a.tag + "-summary.json")).write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))
     return 0

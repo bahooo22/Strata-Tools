@@ -16,13 +16,13 @@ rem   1) этот bat, потом  curl -s http://127.0.0.1:8081/v1/models  -> a
 rem   2) harness/scripts/sum_moe_cache.py по логу: слоты экспертов не «0 of 256»
 rem   3) промер pp/tg штатной командой профиля (gateway), не ручным curl
 setlocal
-set "CUDA_DIR=F:\CUDA\cuda-13.3"
+set "CUDA_DIR=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3"
 set "ROOT=%~dp0.."
 set "SERVER=%ROOT%\..\llama-master\build-master\bin\llama-server.exe"
 set "MODEL=D:\Strata\models\katcoder\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf"
 if not exist "%SERVER%" (echo [FAIL] llama-server.exe not found & exit /b 1)
 if not exist "%MODEL%" (echo [FAIL] model not found: %MODEL% & exit /b 1)
-set "PATH=%CUDA_DIR%\bin;%PATH%"
+set "PATH=%CUDA_DIR%\bin\x64;%CUDA_DIR%\bin;%PATH%"
 "%SERVER%" -m "%MODEL%" -c 98304 --n-cpu-moe 32 -ngl 99 ^
   -ctk q4_0 -ctv q4_0 -fa on -ub 8192 -b 2048 --load-mode none ^
   --host 127.0.0.1 --port 8081 -t 6 -tb 8 --alias kat-iq4xs-96k

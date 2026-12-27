@@ -3,7 +3,7 @@ rem Лесенка окна на KAT IQ4_XS: ctx, резерв VRAM, MMQ_KQ и K
 rem   bench_window.bat <ctx> [reserve_mib] [mmq_kq] [chunk] [cpu_threads] [kv_type]
 rem Полный вывод — logs\window-<ctx>-<reserve>-<mmq>-<kv>.log
 setlocal
-set "CUDA_DIR=F:\CUDA\cuda-13.3"
+set "CUDA_DIR=C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3"
 set "ROOT=%~dp0.."
 set "ENGINE=%ROOT%\..\engine"
 set "MODEL=D:\Strata\models\katcoder\KAT-Coder-V2.5-Dev-35B-A3B-MTP-ABLITERATED.i1-IQ4_XS.gguf"
@@ -23,7 +23,7 @@ if "%KV%"=="" set "KV=q4_0"
 
 if not exist "%EXE%" (echo [FAIL] engine not found: %EXE% & exit /b 1)
 if not exist "%MODEL%" (echo [FAIL] model not found: %MODEL% & exit /b 1)
-set "PATH=%CUDA_DIR%\bin;%PATH%"
+set "PATH=%CUDA_DIR%\bin\x64;%CUDA_DIR%\bin;%PATH%"
 set "STRATA_MMQ_KQ=%MMQ%"
 if not exist "%ROOT%\logs" mkdir "%ROOT%\logs"
 set "LOG=%ROOT%\logs\window-%CTX%-%RESERVE%-%MMQ%-%KV%.log"

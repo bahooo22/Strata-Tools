@@ -1,0 +1,104 @@
+version: 1
+
+repowiki:
+  notes:
+    - text: >-
+        Единый реестр фич форка существует как снимок: feature-registry-site/data/feature-registry.json
+        (схема strata-feature-registry-v1, 25 записей - 12 qwen35moe, 5 qwen4exp, 8 nemotron) и
+        человекочитаемая таблица feature-registry-site/FEATURE-REGISTRY.md. Обе страницы и любые
+        формулировки реестра вести по-русски; ключи и идентификаторы оставлять кодом.
+      author: strata-w25
+    - text: >-
+        Статус-борд объединяет три машинных реестра: 25 фич из вызовов ledger, 28 записей
+        tmp/wt-w25-1225/docs/IMPROVEMENT_REGISTRY.md (11 из них называют фичу по имени или рычагу) и 74 задачи
+        tmp/wt-w25-1225/docs/workflow/state.json с гейтами G0-G3/MERGED/CLEANUP/ARCHIVED и вердиктами N (25 называют
+        фичу). Страница реестра показывает все три грани и способ их пересъёмки, а не только таблицу фич.
+      author: strata-w25
+    - text: >-
+        Источник имён и условий регистрации - вызовы strata::core::feature() в живущих движках
+        (tmp/wt-w25-1225/engine/src/qwen35/q36_engine.cu, tmp/wt-w25-1225/engine/src/program/generate.cpp,
+        tmp/wt-w25-1225/engine/src/nemotron/gpu/init.cu); волна, рычаг и обоснование берутся из таблиц
+        "Волна -> запись ledger" в tmp/wt-w25-1225/docs/FEATURE-MAP.md. Реестр генерируется скриптом
+        feature-registry-site/tools/w25_feature_registry.py и вручную не правится.
+      author: strata-w25
+    - text: >-
+        Feature ledger живёт только в worktree tmp/wt-w25-1225 (заголовок
+        tmp/wt-w25-1225/engine/include/strata/core/feature_ledger.hpp, реализация
+        tmp/wt-w25-1225/engine/src/core/feature_ledger.cpp): в основном checkout репозитория его ещё нет,
+        поэтому страницы реестра нельзя строить по основному checkout - там записи отсутствуют физически.
+      author: strata-w25
+    - text: >-
+        Печать баннера [feature] <имя>: on|off|degraded идёт строго в stderr, потому что stdout
+        занят протоколом READY/ERR служб serve/server (tmp/wt-w25-1225/engine/src/nemotron/serve/serve.cpp,
+        tmp/wt-w25-1225/engine/src/nemotron/http/server.cpp); точки вызова print_feature_banner() -
+        q36_engine.cu:5756, generate.cpp:14388, serve.cpp:57, server.cpp:171. Разделитель ASCII,
+        так как stderr в Windows кодируется cp866.
+      author: strata-w25
+    - text: >-
+        Статус по умолчанию в реестре означает вывод баннера при запуске без флагов и переменных
+        окружения; degraded возможен только когда рычаг задан, но маршрут не вооружён, а cond -
+        когда результат зависит от сборки или железа. Столбец "на прогоне" остаётся "ждёт G4",
+        пока приёмка G4 не снята: выдумывать замеренные скорости и статусы прогонов запрещено.
+      author: strata-w25
+    - text: >-
+        Сознательно не внесено в реестр: q4.kv-fp8, q4.mono-moe, q4.w8a8 (флаги prefill-библиотеки),
+        nemo.f16lo (W4, читается в fa.cuh) и волны без переключателя (W15, W1, S3, START-HERE,
+        служебные). Сверка кода и карты машинная: расхождений в обе стороны на снимке нет.
+      author: strata-w25
+  documents:
+    - title: "Feature registry (status board)"
+      goal: >-
+        Страница-борд единого реестра фич форка: таблица всех записей feature ledger по трём движкам
+        с колонками имя, волна, рычаг, статус по умолчанию, что включается, место регистрации и
+        статус на прогоне; легенда on/off/cond/degraded и блок сверки кода с картой FEATURE-MAP.
+        На борде показаны и две смежные грани: строки tmp/wt-w25-1225/docs/IMPROVEMENT_REGISTRY.md и задачи
+        tmp/wt-w25-1225/docs/workflow/state.json с гейтами и вердиктами, сопоставленные с фичами по токену имени или рычага.
+      parent: ""
+      hints: >-
+        Брать из feature-registry-site/data/feature-registry.json и feature-registry-site/FEATURE-REGISTRY.md;
+        не переформулировать рычаги и статусы по памяти, не добавлять записи, которых нет в снимке.
+    - title: "Feature ledger API and banner seams"
+      goal: >-
+        Как устроен ledger: enum FeatureStatus, перегрузки feature(), замена записи по имени,
+        feature_count()/feature_line_at(), печать баннера в stderr и точки вызова в каждом движке.
+      parent: "Feature registry (status board)"
+      hints: >-
+        Читать tmp/wt-w25-1225/engine/include/strata/core/feature_ledger.hpp,
+        tmp/wt-w25-1225/engine/src/core/feature_ledger.cpp и вызовы strata::core::feature() в движках.
+    - title: "Regenerating the registry snapshot"
+      goal: >-
+        Порядок пересъёмки реестра и статуса-борда: запуск генератора над worktree, получение JSON/MD,
+        сборка данных сайта и инлайн-фрагмента, проверка сверки in_code_not_in_map и in_map_not_in_code.
+        Сборщик данных принимает третьим аргументом tmp/wt-w25-1225/docs/IMPROVEMENT_REGISTRY.md, четвёртым -
+        tmp/wt-w25-1225/docs/workflow/state.json; без них грани улучшений и задач в снимок не попадают.
+      parent: "Feature registry (status board)"
+      hints: >-
+        Скрипты feature-registry-site/tools/w25_feature_registry.py, w25_site_data.py, w25_site_inline.py;
+        в feature-registry-site/NOTE-board.md описаны команды и проверенные меры локального превью.
+    - title: "Feature board site bundle"
+      goal: >-
+        Описание статического бандла статуса-борда: разметка, фасеты (движок, статус по умолчанию,
+        волна), поиск, сортировка, раскрытие деталей записи и переменные оформления --site-*,
+        потребляемые стилями; состояние готовности к публикации как Qoder Site.
+      parent: "Feature registry (status board)"
+      hints: >-
+        Файлы feature-registry-site/index.html, feature-registry-site/styles.css,
+        feature-registry-site/app.js, feature-registry-site/data/registry.js и собранный
+        вывод feature-registry-site/dist/index.html; публикация не выполнена - операции Sites
+        в фоновом goal-сеансе отвечают local_session_required.
+
+knowledgecard:
+  notes:
+    - text: >-
+        Модуль "feature ledger and registry" включает tmp/wt-w25-1225/engine/include/strata/core
+        (заголовок ledger), tmp/wt-w25-1225/engine/src/core/feature_ledger.cpp, карты
+        tmp/wt-w25-1225/docs/FEATURE-MAP.md и снимок с бордом в feature-registry-site/. Точки
+        регистрации относятся движковым модулям: qwen35moe - tmp/wt-w25-1225/engine/src/qwen35,
+        qwen4exp - tmp/wt-w25-1225/engine/src/program, nemotron - tmp/wt-w25-1225/engine/src/nemotron.
+      author: strata-w25
+    - text: >-
+        Границы и запреты: не относить к ledger'у флаги prefill-библиотеки (q4.kv-fp8, q4.mono-moe,
+        q4.w8a8) и чтение f16lo в fa.cuh; не переносить печать баннера в stdout; не считать записью
+        строку лога knobs: - баннер называет значение, ledger называет вооружённость маршрута;
+        не переносить карточки реестра в основной checkout engine/, где исходники ledger'а нет.
+      author: strata-w25

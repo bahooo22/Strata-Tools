@@ -186,7 +186,7 @@ def selftest() -> int:
           f"вход {empty_in!r} -> {win_argv(empty_in)}")
     # round-trip: то, что мы собрали списком, subprocess обязана передать компилятору теми же
     # токенами; расхождение = компилятор получит другой командной строкой, чем CMake.
-    toks = [r'F:\CUDA\cuda-13.3\bin\nvcc.exe', '-DVER="0.1.59.1"', "-Xcompiler= /EHsc",
+    toks = [r'C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3\bin\nvcc.exe', '-DVER="0.1.59.1"', "-Xcompiler= /EHsc",
             r"-IC:\Projects\engine\include", "-c", "iq_kernels.cu", "-o", r"a b\c.obj"]
     back = win_argv(subprocess.list2cmdline(toks))
     ok8 = back == toks

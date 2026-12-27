@@ -19,6 +19,7 @@ import sys
 GLM = r"E:/eXample/Documents/Source/Github/_work_with_llm/glm"
 SES = os.path.join(GLM, "2026-11-26_session")
 SES29 = os.path.join(GLM, "2026-11-29_session")
+SES1215 = os.path.join(GLM, "2026-12-15_session", "xsw-maintainer-reply")
 LEAK = r"E:/eXample/Documents/Source/Github/leakcheck/leakcheck.py"
 MEM = os.path.expanduser(r"~\.qoder\memory")
 PMEM = os.path.expanduser(r"~\.qoder\projects\E--eXample-Documents-Source-Github-Fork-xswitcher\memory")
@@ -39,6 +40,22 @@ NAMED = [os.path.join(SES, "pr-bodies", "pr%d.md" % i) for i in range(1, 6)] + [
     # Ход 29.11: журнал проверки состояния и текст ответа в чате - оба пишутся по-русски.
     os.path.join(SES29, "state-check-2026-11-29.md"),
     os.path.join(SES29, "chat-summary-2026-11-29.md"),
+    # Ход 15.12: разбор ответа мейнтейнера - цитаты, таблицы замеров, выводы по форме PR.
+    os.path.join(SES1215, "answer-2026-12-14.md"),
+    os.path.join(SES1215, "chat-answer-2026-12-15.md"),
+    # Ход 15.12 (шаг 3 плана): тексты автору, тело PR и три тела коммитов - всё русско-английская проза.
+    os.path.join(SES1215, "question-to-author.md"),
+    os.path.join(SES1215, "pr-body-wipe.md"),
+    os.path.join(SES1215, "msg-wipe-body.txt"),
+    os.path.join(SES1215, "msg-e7a91a1.txt"),
+    os.path.join(SES1215, "msg-verify-body.txt"),
+    os.path.join(SES1215, "msg-45734bd.txt"),
+    os.path.join(SES1215, "msg-verify-fix-body.txt"),
+    os.path.join(SES1215, "msg-88d3aed.txt"),
+    os.path.join(SES1215, "msg-verify-harden-body.txt"),
+    os.path.join(SES1215, "msg-dd9607b.txt"),
+    # Живой статус-борд плана: правится тем же ходом, что снимает мерку, и тоже русский текст.
+    r"C:/Users/eXample/.qoder/plans/solemn-ledge-sparrow.md",
     # Страховка канона перед переносом run id: русский текст и там, и в исходнике.
     os.path.join(SES, "measures", "hashes-before-run-lines-1127.txt"),
     # Чекер правился этим ходом: новые русские комментарии и формулировки находок - тоже носитель.
@@ -150,7 +167,17 @@ MEASURE_STEMS = ["D85-publish-check-d84", "D86-leakcheck-final", "D87-container-
                  "D229-live-state-1129", "D230-issue-fixes-in-series",
                  "D231-fork-actions-prs", "D233-dist-artifact",
                  # Снимки этого же хода, снятые до правки памяти: пересъёмка обязана проверять и их.
-                 "D234-leakcheck-final-6", "D234-stdout"]
+                 "D234-leakcheck-final-6", "D234-stdout",
+                 # Ход 15.12: пересъёмка живого состояния (его ответ в #16) и снимки сканов между правками памяти.
+                 "D235-leakcheck-final-7", "D235-stdout", "D240-live-state-1215",
+                 "D243-wipe-carrier-1215", "D244-verify-static-gates",
+                 "D245-carrier-no-go-gates",
+                 "D246-carrier-compilability-no-go",
+                 "D247-live-state-recheck-1215",
+                 "D248-carrier-types-and-locals",
+                 "D249-plan-completion-audit",
+                 "D250-gate-dependency-coverage",
+                 "D251-gate-shell-hardening"]
 MEASURES = [os.path.join(SES, "measures", s + ".txt") for s in MEASURE_STEMS]
 
 

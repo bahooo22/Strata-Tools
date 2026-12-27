@@ -28,7 +28,7 @@
 [CmdletBinding()]
 param(
     [string]$Arch = "86;89;120",
-    [string]$Cuda = "F:\CUDA\cuda-13.3",
+    [string]$Cuda = "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3",
     [string]$Vs = "F:\Program Files\Microsoft Visual Studio\18\Professional",
     [string]$Out = "",
     [string]$Engines = "strata",
@@ -557,9 +557,8 @@ $outFile = Join2 $Out ("build-measure{0}.json" -f $sfx)
 $nvcc = Join2 $Cuda "bin\nvcc.exe"
 if (-not (Test-Path $nvcc)) { Write-Host "ОТКАЗ: не найден ${nvcc}: параметр -Cuda должен указывать на набор CUDA"; exit 2 }
 
-# cuobjdump нужен, чтобы доказать архитектуры фактом, а не обещанием. В наборе CUDA на F: его
-# может не быть (у стенда F:\CUDA\cuda-13.3 даёт nvcc.exe, а cuobjdump.exe лежит только в
-# "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.3\bin"), и прежняя строка
+# cuobjdump нужен, чтобы доказать архитектуры фактом, а не обещанием. В некоторых наборах CUDA
+# рядом с nvcc.exe его может не быть, и прежняя строка
 # `$cuobj = Join2 $Cuda "bin\cuobjdump.exe"` без проверки молча отдавала несуществующий путь:
 # вызов падал, cubin оставался пустым списком, и «доказательство» выглядело как прогон.
 # Ищем по очереди: -Cuda, PATH, затем все наборы в типовых каталогах установки.
@@ -567,7 +566,7 @@ $cuobj = ""
 $cuCandidates = @((Join2 $Cuda "bin\cuobjdump.exe"))
 $fromPath = Get-Command cuobjdump -ErrorAction SilentlyContinue
 if ($fromPath) { $cuCandidates += $fromPath.Source }
-foreach ($base in @("F:\CUDA", "C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA")) {
+foreach ($base in @("C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA")) {
     if (-not (Test-Path $base)) { continue }
     foreach ($kit in (Get-ChildItem -Path $base -Directory -ErrorAction SilentlyContinue)) {
         $cuCandidates += (Join2 $kit.FullName "bin\cuobjdump.exe")
@@ -600,7 +599,7 @@ $python = Join2 $root "engine\.venv\Scripts\python.exe"
 # («unable to find a build program corresponding to "Ninja"»), и она приходит как NativeCommandError
 # вместо внятного отказа. Каталог подложки в PATH - и причина становится нашей формулировкой.
 $venvBin = Join2 $root "engine\.venv\Scripts"
-if (Test-Path $venvBin) { $env:PATH = "$venvBin;$(Join2 $Cuda 'bin');" + $env:PATH }
+if (Test-Path $venvBin) { $env:PATH = "$venvBin;$(Join2 $Cuda 'bin\x64');$(Join2 $Cuda 'bin');" + $env:PATH }
 if (-not (Get-Command ninja -ErrorAction SilentlyContinue)) {
     Write-Host "ОТКАЗ: ninja не найден (искали в $venvBin и в PATH): без него генератор Ninja не работает"
     exit 2

@@ -35,15 +35,14 @@ import time
 import urllib.error
 import urllib.request
 
-CUDA = pathlib.Path(r"F:/CUDA/cuda-13.3/bin")
+CUDA = pathlib.Path(r"C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v13.3/bin")
 ROOT = pathlib.Path(r"C:/Projects/Strata-3060Ti/engine")
 TERMINAL = ROOT / "terminal"
 
 MODELS = {
     "abiray": {"engine": "qwen4", "pack": r"D:/Strata/packs/qwen4-abiray-iq4",
                "trunk": r"D:/Strata/qwen4/trunk-abiray-iq4.gguf",
-               "ple": r"D:/Strata/models/Abiray/Qwen4-35B-A3B-Uncensored-i1-IQ4_XS.gguf", "arch": "qwen4exp_q4_lite",
-               "tokenizer": r"D:/Strata/packs/qwen4-abiray-iq4/tokenizer"},
+               "ple": r"D:/Strata/models/Abiray/Qwen4-35B-A3B-Uncensored-i1-IQ4_XS.gguf", "arch": "qwen4exp_q4_lite"},
     "heretic": {"engine": "qwen4", "pack": r"D:/Strata/packs/qwen4-heretic-iq4",
                 "trunk": r"C:/qwen4/trunk-heretic-iq4.gguf",
                 "ple": r"D:/Strata/models/mondk/Qwen4-35B-A3B-Heretic-IQ4_XS.gguf", "arch": "qwen4exp_q4_lite"},
@@ -157,7 +156,7 @@ def start_server(a, tag: str, out: pathlib.Path) -> subprocess.Popen:
         kv = "fp16" if a.window == "32k" else "q4_0"
         args = ["--pack", m["pack"], "--native", m["trunk"], "--native-dense-gguf", m["trunk"], "--ple-gguf", m["ple"],
                 "--expert-profile", r"C:/Projects/Strata-3060Ti/tmp/qwen4-profile.bin", "--expert-cache", "auto", "--mmap-experts", "--resident-cpu-experts",
-                "--spec", "2", "--prefill", a.prefill, "--ple-io", "direct", "--max-context", str(WINDOWS[a.window]),
+                "--spec", "2", "--prefill", os.environ.get("CTX_PREFILL", a.prefill), "--ple-io", "direct", "--max-context", str(WINDOWS[a.window]),
                 "--kv", kv]
         if a.window != "32k":
             args += ["--vram-reserve-mib", "512"]
@@ -168,7 +167,8 @@ def start_server(a, tag: str, out: pathlib.Path) -> subprocess.Popen:
         exe = a.exe or Q36_EXE
         args = ["--native", m["native"], "--max-context", str(WINDOWS[a.window]), "--chunk", "128", "--batch", "1",
                 "--prefill", "2048", "--mtp", "0", "--draft-vocab", "8192", "--kv-type", "q4_0",
-                "--vram-reserve-mib", "512", "--att-mb", "256", "--super-chunk", m["super_chunk"]]
+                "--vram-reserve-mib", "512", "--att-mb", "256",
+                "--super-chunk", os.environ.get("CTX_SUPER_CHUNK") or str(m.get("super_chunk", 4))]
         if a.window != "32k":
             args += ["--no-graph"]
         cfg = {"exe": exe, "cwd": str(pathlib.Path(exe).parent), "args": args, "tokenizer": Q36_TOKENIZER,

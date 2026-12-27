@@ -29,7 +29,8 @@ for p in DST.rglob("*"):
 
 STRATA = re.compile(r"strata|qwen4|qwen36|q36|q4lite|q4_lite|dflash2|df2|qwen3\.6|iq4_xs|iq2_|iq3_|super-chunk|"
                     r"humaneval|mbpp|gsm8k|math500|ctx_bench|general_bench|heplus|refusal|bench|accept|merge|workflow|"
-                    r"build_strata|native.expert|expert.cache|kv.resident|ple.gguf", re.I)
+                    r"build_strata|native.expert|expert.cache|kv.resident|ple.gguf|"
+                    r"nemotron|nemo_|nem_|w13_|w25_|refactor_|up4_", re.I)
 
 
 def keep(path: pathlib.Path) -> bool:
@@ -64,6 +65,8 @@ def main():
             if not f.is_file():
                 continue
             rel = f.relative_to(src)
+            if name == "project_tmp" and len(rel.parts) > 2:
+                continue
             if "__pycache__" in rel.parts or ".git" in rel.parts:
                 continue
             if not keep(f):
