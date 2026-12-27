@@ -103,7 +103,10 @@ def block(res, label, port):
     live = (m or {}).get("live") or {}
     eng = (m or {}).get("engine") or {}
     lt = ((http_json("http://127.0.0.1:%d/v1/status" % port) or {}).get("last_timings") or {})
-    print("== %s  порт %s  %s" % (label, port, "жив" if m else "НЕ ОТВЕЧАЕТ"), flush=True)
+    # у nemotron --http нет /metrics: жив ли — по /v1/models; занятый запросом сервер отвечает не сразу
+    v1 = True if m else bool(http_json("http://127.0.0.1:%d/v1/models" % port, timeout=5))
+    status = "жив" if m else ("жив (метрик нет у nemotron)" if v1 else "НЕ ОТВЕЧАЕТ (или занят запросом)")
+    print("== %s  порт %s  %s" % (label, port, status), flush=True)
     if m:
         print("   движок: kv=%s kv_resident=%s spec=%s prefill_cap=%s | live: %s/%s gen=%s tok_s=%s pp=%s elapsed=%ss" % (
             eng.get("kv"), eng.get("kv_resident"), eng.get("spec"), eng.get("prefill_cap"),
@@ -140,7 +143,8 @@ def main():
 
 def tail_lines():
     logs = {"qwen4-очередь": r"F:/tmp/w23-queue-1226.log", "nemotron-очередь": r"F:/tmp/w23-nemotron-queue.log",
-            "сторож": r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-26_session/w23-watch.log"}
+            "сторож": r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-26_session/w23-watch.log",
+            "nemotron-сервер": r"E:/eXample/Documents/Source/Github/_work_with_llm/glm/2026-12-24_session/w23-quality/serve_nemotron.log"}
     for name, p in logs.items():
         try:
             data = pathlib.Path(p).read_text(encoding="utf-8", errors="replace").splitlines()
