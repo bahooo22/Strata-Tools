@@ -2,9 +2,9 @@
 # Драйвер этапа nemotron финальной сетки W23 (после завершения очереди qwen4 на 8197).
 # Тот же набор и обвязка, что у qwen4: quality_eval (arc, winogrande, truthfulqa, mmlu, hellaswag,
 # gsm8k, math500), HumanEval (max_new 28672), MBPP (974), IFEval (541, max_new 28672).
-# Сервер: strata-nemotron.exe --http 8198 --max-ctx 12288. 27.12: прямой --http-движок не клампит max_tokens
-# (в отличие от serve.server у qwen4): quality_eval шлёт max_tokens=8192, при ctx 2048 это HTTP 400;
-# минимум рабочего окна = 8192 + max prompt (mmlu 1054) ≈ 9.3k -> 12288.
+# Сервер: strata-nemotron.exe --http 8198 --max-ctx 2048 (28.12: договорённость — быстрое окно 2048, thinking off).
+# После патча c2a3b343c сервер клампит max_tokens до max_ctx - prompt (как serve.server qwen4), поэтому
+# quality_eval с max_tokens=8192 проходит без 400 и упирается в окно (finish=length ~1900 ток.).
 # KV fp8 (дефолт W20), финальная сборка F:/tmp/build-main-1226. Идемпотентен: resume по числу строк.
 set -u
 PORT="${1:-8198}"
@@ -40,7 +40,7 @@ ensure_server() {
   nemo_alive && return 0
   say "starting nemotron server on $PORT"
   PATH="F:/CUDA/cuda-13.3/bin:F:/CUDA/cuda-13.3/bin/x64:$PATH" \
-    STRATA_NEMO_KV_MIX=fp8 STRATA_NEMOTRON_HTTP_BATCH=1024 nohup "$EXE" --model "$GGUF" --http "$PORT" --max-ctx 12288 --vram-frac 0.96 > "$LOG" 2>&1 &
+    STRATA_NEMO_KV_MIX=fp8 STRATA_NEMOTRON_HTTP_BATCH=1024 nohup "$EXE" --model "$GGUF" --http "$PORT" --max-ctx 2048 --vram-frac 0.96 > "$LOG" 2>&1 &
   for _ in $(seq 1 60); do
     nemo_alive && { say "nemotron server up"; return 0; }
     sleep 5
