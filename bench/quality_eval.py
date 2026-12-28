@@ -189,6 +189,8 @@ def main():
     ap.add_argument("--timeout", type=int, default=900)
     ap.add_argument("--thinking", default="off", help="off | on | low | high | xhigh (default off, as the grid ran)")
     ap.add_argument("--thinking-budget", type=int, default=0, help="reasoning_budget_tokens cap (0 = none)")
+    ap.add_argument("--workers", type=int, default=1,
+                    help="parallel requests in flight (server must run STRATA_NEMOTRON_SEQS>1); results stay in item order")
     a = ap.parse_args()
     extra = think_fields(a.thinking, a.thinking_budget)
     out = pathlib.Path(a.out)
@@ -199,14 +201,35 @@ def main():
         pp_vals, tg_vals = [], []
         t0 = time.time()
         fres = open(out / (tname + ".jsonl"), "a", encoding="utf-8")
-        for i, prompt, gold, mnew, kind, allowed in fn():
-            if i < a.start:
+        items = []
+        for it in fn():
+            if it[0] < a.start:
                 continue
-            if a.limit and i >= a.limit:
+            if a.limit and it[0] >= a.limit:
                 break
-            if a.max_new_cap:
-                mnew = min(mnew, a.max_new_cap)
-            text, reasoning, finish, usage, timings, err = ask(a.port, prompt, mnew, a.timeout, extra=extra)
+            items.append(it)
+        if a.workers > 1:
+            from collections import deque
+            from concurrent.futures import ThreadPoolExecutor
+            _pool = ThreadPoolExecutor(max_workers=a.workers)
+            _inflight = deque()
+            _pos = 0
+
+            def _next_result():
+                nonlocal _pos
+                while _pos < len(items) and len(_inflight) < a.workers * 2:
+                    _it = items[_pos]
+                    _mnew = min(_it[3], a.max_new_cap) if a.max_new_cap else _it[3]
+                    _inflight.append((_pool.submit(ask, a.port, _it[1], _mnew, a.timeout, extra=extra), _it))
+                    _pos += 1
+                return _inflight.popleft()
+        for i, prompt, gold, mnew, kind, allowed in items:
+            if a.workers > 1:
+                text, reasoning, finish, usage, timings, err = _next_result()[0].result()
+            else:
+                if a.max_new_cap:
+                    mnew = min(mnew, a.max_new_cap)
+                text, reasoning, finish, usage, timings, err = ask(a.port, prompt, mnew, a.timeout, extra=extra)
             if kind == "letter":
                 pred = pick_letter(text, set(allowed))
                 good = pred == gold
@@ -231,6 +254,8 @@ def main():
                 mt = sum(tg_vals) / len(tg_vals) if tg_vals else 0
                 print("%s %s: %d/%d acc=%.4f (%.1fs) pp=%.0f tg=%.1f" % (a.model, tname, ok, n, ok / float(n),
                                                                         time.time() - t0, mp, mt), flush=True)
+        if a.workers > 1:
+            _pool.shutdown()
         fres.close()
         rec = {"model": a.model, "test": tname, "n": n, "ok": ok, "acc": round(ok / float(n), 4) if n else None,
                "wall_s": round(time.time() - t0, 1),
